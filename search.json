@@ -88,7 +88,7 @@
     "href": "sessions/index.html",
     "title": "Sessions",
     "section": "",
-    "text": "0. Welcome\n6 November 2026\nMaterial → · Slides →\n\n\n1. How to Study\n6 November 2026\nMaterial → · Slides →\n\n\n2. Introduction & Scientific Method\n13 November 2026\nMaterial → · Slides →\n\n\n3. DNA\n20 November 2026\nMaterial → · Slides →\n\n\n4. DNA Extraction (Lab)\n27 November 2026\nMaterial → · Slides →\n\n\n5. Biology Central Dogma\nComing soon — 4 December 2026\n\n\n6. Biotech I\nComing soon — 11 December 2026\n\n\n7. Bioinformatics\nComing soon — 18 December 2026\n\n\n8. Forensic DNA\nComing soon — 8 January 2027\n\n\n9. Life on Earth\nComing soon — 15 January 2027\n\n\n10. Weird Plants\nComing soon — 22 January 2027",
+    "text": "0. Welcome\n6 November 2026\nMaterial → · Slides →\n\n\n1. How to Study\n6 November 2026\nMaterial → · Slides →\n\n\n2. Introduction & Scientific Method\n13 November 2026\nMaterial → · Slides →\n\n\n3. DNA\n20 November 2026\nMaterial → · Slides →\n\n\n4. DNA Extraction (Lab)\n27 November 2026\nMaterial → · Slides →\n\n\n5. Biology Central Dogma\n4 December 2026\nMaterial → · Slides →\n\n\n6. Biotech I\nComing soon — 11 December 2026\n\n\n7. Bioinformatics\nComing soon — 18 December 2026\n\n\n8. Forensic DNA\nComing soon — 8 January 2027\n\n\n9. Life on Earth\nComing soon — 15 January 2027\n\n\n10. Weird Plants\nComing soon — 22 January 2027",
     "crumbs": [
       "Home",
       "Sessions",
@@ -698,6 +698,209 @@
     "text": "Recap\n\nPrepare your body and mind: sleep, exercise, water, healthy snacks\nMultitasking is switching; attention can only be on one thing at a time\nRe-reading and cramming feel productive but work poorly\nSix strategies: retrieval practice, spaced practice, dual coding, interleaving, concrete examples, elaboration\nNotebookLM can be a study partner, as long as you do the thinking"
   },
   {
+    "objectID": "sessions/05-central-dogma/slides.html#warm-up-review-of-session-4-live-quiz",
+    "href": "sessions/05-central-dogma/slides.html#warm-up-review-of-session-4-live-quiz",
+    "title": "From DNA to Protein",
+    "section": "Warm-up: Review of Session 4 — Live Quiz",
+    "text": "Warm-up: Review of Session 4 — Live Quiz\n\n\n\n\nScan the QR code to join the live quiz on DNA Extraction (10 questions).\nOpen the quiz\n\n\nEvery lesson starts with an assessment of the previous class. Display the QR code, run the quiz, then discuss the answers before moving on."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#session-4-worksheet-lets-correct-it",
+    "href": "sessions/05-central-dogma/slides.html#session-4-worksheet-lets-correct-it",
+    "title": "From DNA to Protein",
+    "section": "Session 4 Worksheet: Let’s Correct It",
+    "text": "Session 4 Worksheet: Let’s Correct It\n\n\n\n\n\nTake out your worksheet DNA Extraction Lab and a pen of a different colour.\n\nTrue or False (1–5)\nMatching (1–8)\nThe language of protocols (a–c)\nThe order of the protocol\nYour experiment: banana or strawberry?\n\n\n\nStudents mark their own answers with a different colour pen. Ask a student to say the answer and WHY before revealing it. Answer key: material/dna-extraction-worksheet-solutions.pdf in session 4."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#worksheet-true-or-false",
+    "href": "sessions/05-central-dogma/slides.html#worksheet-true-or-false",
+    "title": "From DNA to Protein",
+    "section": "Worksheet — True or False",
+    "text": "Worksheet — True or False\n\n\n\n\n\n\n\n\n#\nStatement\nAnswer\n\n\n\n\n1\nSoap is used to break the cell wall.\nFalse → soap dissolves the membranes; grinding breaks the wall\n\n\n2\nSalt helps to pull the proteins away from the DNA.\nTrue\n\n\n3\nDNA dissolves easily in ethanol.\nFalse → DNA dissolves in water, not in ethanol\n\n\n4\nThe liquid that passes through a filter is called the filtrate.\nTrue\n\n\n5\nThe white strands in the tube are a single DNA molecule.\nFalse → millions of molecules clumped together"
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#worksheet-matching",
+    "href": "sessions/05-central-dogma/slides.html#worksheet-matching",
+    "title": "From DNA to Protein",
+    "section": "Worksheet — Matching",
+    "text": "Worksheet — Matching\n\n\n\n\n\n\n\n\n#\nTerm\nAnswer\n\n\n\n\n1\nextraction solution\nh — a mixture of water, salt and soap used to break open cells\n\n\n2\ndetergent\ne — a substance, like soap, that dissolves fats and membranes\n\n\n3\nfiltrate\ng — the liquid that passes through a filter\n\n\n4\nresidue\nb — the solid pieces left in a filter\n\n\n5\nprecipitation\nf — when a dissolved substance comes out of a solution as a solid\n\n\n6\nlysis\nd — breaking open cells\n\n\n7\nmortar\nc — a bowl in which a sample is ground with a pestle\n\n\n8\nprotocol\na — a set of written instructions for an experiment, step by step"
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#worksheet-protocols",
+    "href": "sessions/05-central-dogma/slides.html#worksheet-protocols",
+    "title": "From DNA to Protein",
+    "section": "Worksheet — Protocols",
+    "text": "Worksheet — Protocols\n\n\nThe imperative\n\nStir the solution gently.\nThrow away the filter with the solid pieces.\nLeave the tube still for two minutes.\n\n\nThe order of the protocol\n\n\nMake the extraction solution\nWeigh the fruit\nGrind the fruit\nAdd the solution and mix gently\nFilter, collect the filtrate\nTransfer 3 ml into a clean tube\nPour 8 ml of ice-cold ethanol\nObserve the white strands\n\n\n\n\nNumbers in the order printed on the worksheet: 5, 2, 7, 1, 8, 3, 6, 4."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#worksheet-your-experiment",
+    "href": "sessions/05-central-dogma/slides.html#worksheet-your-experiment",
+    "title": "From DNA to Protein",
+    "section": "Worksheet — Your Experiment",
+    "text": "Worksheet — Your Experiment\n\nWhich fruit gave more DNA? Was your hypothesis supported?\nIndependent variable: type of fruit\nDependent variable: amount of DNA we see\nControlled variables: mass of fruit, volumes, ethanol temperature, waiting time\n\n\n\n\n\n\n\n\nNote\n\n\nStrawberries have 8 copies of each chromosome, bananas 3. Strawberries are also very soft and easy to break.\n\n\n\n\n\nCollect the class results. Ask: is “the amount we see” a precise measurement? How could we improve it?"
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#a-recipe-that-never-leaves-the-library",
+    "href": "sessions/05-central-dogma/slides.html#a-recipe-that-never-leaves-the-library",
+    "title": "From DNA to Protein",
+    "section": "A Recipe That Never Leaves the Library",
+    "text": "A Recipe That Never Leaves the Library\n\nYour DNA stays in the nucleus\nProteins are built outside the nucleus, on ribosomes\n\n\n\n\n\n\n\nTip\n\n\nThink (1 minute, in pairs): a precious cookbook cannot leave the library, but you want to cook at home. What do you do?\n\n\n\n\nYou copy the recipe you need. The cell’s copy is called messenger RNA (mRNA).\n\n\nLink to the cookbook analogy of session 3: genome = cookbook, chromosome = chapter, gene = recipe, protein = dish. Today we learn how the cell goes from the recipe to the dish."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#the-central-dogma",
+    "href": "sessions/05-central-dogma/slides.html#the-central-dogma",
+    "title": "From DNA to Protein",
+    "section": "The Central Dogma",
+    "text": "The Central Dogma\n\nGenetic information flows from DNA to RNA to protein.\n\nVocabulary: to transcribe = to copy in the same “language” (nucleotides). To translate = to change language (from nucleotides to amino acids).\n\n\nFrancis Crick named the central dogma in 1958. His key claim: once information has passed into protein, it cannot go back into nucleic acid. Replication was covered in session 3; today is about the other two arrows."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#dna-and-rna-spot-the-differences",
+    "href": "sessions/05-central-dogma/slides.html#dna-and-rna-spot-the-differences",
+    "title": "From DNA to Protein",
+    "section": "DNA and RNA: Spot the Differences",
+    "text": "DNA and RNA: Spot the Differences\n\n\nShow the diagram and let students find the differences before reading the text. Uracil (U) takes the place of thymine and pairs with A. Ribose has one more oxygen atom than deoxyribose (session 3: “deoxy”)."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#three-kinds-of-rna",
+    "href": "sessions/05-central-dogma/slides.html#three-kinds-of-rna",
+    "title": "From DNA to Protein",
+    "section": "Three Kinds of RNA",
+    "text": "Three Kinds of RNA\n\n\n\n\n\n\n\n\nRNA\nName\nJob\n\n\n\n\nmRNA\nmessenger RNA\ncarries the instructions from the gene to the ribosome\n\n\ntRNA\ntransfer RNA\nbrings the right amino acid\n\n\nrRNA\nribosomal RNA\nbuilds the ribosome, together with proteins\n\n\n\n\nThere are many other kinds of RNA, some of which switch genes on and off. These three are the ones needed to make a protein."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#transcription-dna-rna",
+    "href": "sessions/05-central-dogma/slides.html#transcription-dna-rna",
+    "title": "From DNA to Protein",
+    "section": "Transcription: DNA → RNA",
+    "text": "Transcription: DNA → RNA\n\nThe enzyme RNA polymerase copies one gene into mRNA.\n\nOnly one of the two strands, the template strand, is read. The other is the coding strand: it has the same sequence as the mRNA, with T instead of U. The polymerase reads the template 3’ to 5’ and builds the RNA 5’ to 3’, like DNA polymerase in session 3."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#three-steps",
+    "href": "sessions/05-central-dogma/slides.html#three-steps",
+    "title": "From DNA to Protein",
+    "section": "Three Steps",
+    "text": "Three Steps\n\n\n\n\n\n\n\nStep\nWhat happens\n\n\n\n\n1. Initiation\nRNA polymerase, helped by transcription factors, binds to the promoter (often containing the sequence TATA) and opens the double helix\n\n\n2. Elongation\nthe polymerase moves along the template strand and adds RNA nucleotides one by one, in the 5’ → 3’ direction\n\n\n3. Termination\nthe polymerase reaches a terminator signal, releases the RNA, and the DNA closes again\n\n\n\n\nVocabulary: promoter — the “start here” sign in front of a gene.\n\n\nTranscription factors help to decide WHICH genes are read. All our cells have the same DNA, but a liver cell and a neuron transcribe different genes (session 3)."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#transcription-try-it",
+    "href": "sessions/05-central-dogma/slides.html#transcription-try-it",
+    "title": "From DNA to Protein",
+    "section": "Transcription — Try It",
+    "text": "Transcription — Try It\nPairing rule for RNA: A → U, T → A, G → C, C → G\nTemplate strand: 3’– T A C G G A T T C A G T –5’\nWhat is the mRNA?\n\nmRNA: 5’– A U G C C U A A G U C A –3’\n\n\nAnd the coding strand of the DNA? 5’– A T G C C T A A G T C A –3’\n\n\nGive students one minute. Common mistake: writing T in the RNA, or pairing A with T. The coding strand is identical to the mRNA, except T instead of U."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#before-leaving-the-nucleus-splicing",
+    "href": "sessions/05-central-dogma/slides.html#before-leaving-the-nucleus-splicing",
+    "title": "From DNA to Protein",
+    "section": "Before Leaving the Nucleus: Splicing",
+    "text": "Before Leaving the Nucleus: Splicing\n\nIn eukaryotes, introns are cut out and exons are joined together.\n\nMemory trick: EXons are EXpressed (and EXit the nucleus); INtrons stay IN. Recall the pop-up of session 3: introns are about a quarter of our genome, coding exons about 1.5 %. The cap and the poly-A tail protect the mRNA and help it to be translated. Bacteria have no nucleus and, as a rule, no splicing."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#one-gene-many-proteins",
+    "href": "sessions/05-central-dogma/slides.html#one-gene-many-proteins",
+    "title": "From DNA to Protein",
+    "section": "One Gene, Many Proteins",
+    "text": "One Gene, Many Proteins\nA gene has exons 1 · 2 · 3 · 4. The cell can join them in different ways:\n\n\n\n\n\n\n\nmRNA\nResult\n\n\n\n\n1 · 2 · 3 · 4\nprotein A\n\n\n1 · 2 · 4\nprotein B\n\n\n1 · 3 · 4\nprotein C\n\n\n\n\n\n\n\n\n\nTip\n\n\nThink: humans have only about 20,000 protein-coding genes. How can we make many more kinds of proteins?\n\n\n\n\nAlternative splicing: most human genes can be spliced in more than one way.\n\n\nLink to session 3, “Is the human at the top?”: wheat has many more genes than us. Gene number is not everything. More than 90 % of human genes with several exons show alternative splicing."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#reading-in-threes",
+    "href": "sessions/05-central-dogma/slides.html#reading-in-threes",
+    "title": "From DNA to Protein",
+    "section": "Reading in Threes",
+    "text": "Reading in Threes\n\nRNA has 4 bases, proteins are made of 20 amino acids\nHow many bases are needed to name one amino acid?\n\n\n\n\n\nLetters per “word”\nPossible words\n\n\n\n\n1\n4\n\n\n2\n16\n\n\n3\n64 → enough!\n\n\n\n\n\nA group of three bases is a codon.\n\n\nA nice mathematical argument (4 to the power n must be at least 20). Experiments in 1961 confirmed it: Crick and Brenner showed that the code is read in threes, and Nirenberg and Matthaei decoded the first codon (UUU = phenylalanine)."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#the-codon-chart",
+    "href": "sessions/05-central-dogma/slides.html#the-codon-chart",
+    "title": "From DNA to Protein",
+    "section": "The Codon Chart",
+    "text": "The Codon Chart\n\n\n\n\n\n\n\n\n\n\n1st base\n2nd base\n\n\nU\nC\nA\nG\n\n\nU\nUUU Phe (F)\nUUC Phe (F)\nUUA Leu (L)\nUUG Leu (L)\nUCU Ser (S)\nUCC Ser (S)\nUCA Ser (S)\nUCG Ser (S)\nUAU Tyr (Y)\nUAC Tyr (Y)\nUAA stop\nUAG stop\nUGU Cys (C)\nUGC Cys (C)\nUGA stop\nUGG Trp (W)\n\n\nC\nCUU Leu (L)\nCUC Leu (L)\nCUA Leu (L)\nCUG Leu (L)\nCCU Pro (P)\nCCC Pro (P)\nCCA Pro (P)\nCCG Pro (P)\nCAU His (H)\nCAC His (H)\nCAA Gln (Q)\nCAG Gln (Q)\nCGU Arg (R)\nCGC Arg (R)\nCGA Arg (R)\nCGG Arg (R)\n\n\nA\nAUU Ile (I)\nAUC Ile (I)\nAUA Ile (I)\nAUG Met (M) start\nACU Thr (T)\nACC Thr (T)\nACA Thr (T)\nACG Thr (T)\nAAU Asn (N)\nAAC Asn (N)\nAAA Lys (K)\nAAG Lys (K)\nAGU Ser (S)\nAGC Ser (S)\nAGA Arg (R)\nAGG Arg (R)\n\n\nG\nGUU Val (V)\nGUC Val (V)\nGUA Val (V)\nGUG Val (V)\nGCU Ala (A)\nGCC Ala (A)\nGCA Ala (A)\nGCG Ala (A)\nGAU Asp (D)\nGAC Asp (D)\nGAA Glu (E)\nGAG Glu (E)\nGGU Gly (G)\nGGC Gly (G)\nGGA Gly (G)\nGGG Gly (G)\n\n\n\n\n3rd base: the last letter of each codon\n\nHow to read it: first base = row, second base = column, third base = line inside the box. Practise: AUG (Met, start), GGC (Gly), UGG (Trp), UAA (stop). The single letter in brackets is the one-letter code used by scientists; it is needed for the activity."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#rules-of-the-code",
+    "href": "sessions/05-central-dogma/slides.html#rules-of-the-code",
+    "title": "From DNA to Protein",
+    "section": "Rules of the Code",
+    "text": "Rules of the Code\n\n\n\nStart codon: AUG (methionine)\nStop codons: UAA, UAG, UGA\nRedundant: several codons can mean the same amino acid\nNot ambiguous: one codon means only one amino acid\n(Almost) universal: bacteria, plants and humans share it\n\n\nTry it: translate\nAUG UUU GGC AAA UAA\n\nMet – Phe – Gly – Lys – stop\n\n\n\n\n\n\n\nNote\n\n\nThe universal code is why bacteria can make human insulin.\n\n\n\n\n\n61 codons code for amino acids, 3 are stop codons. There are a few small exceptions, for example in mitochondria. Insulin for people with diabetes has been produced in bacteria or yeast since the early 1980s: we will see how in the biotech sessions."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#how-to-read-a-codon-chart-video",
+    "href": "sessions/05-central-dogma/slides.html#how-to-read-a-codon-chart-video",
+    "title": "From DNA to Protein",
+    "section": "How to Read a Codon Chart: Video",
+    "text": "How to Read a Codon Chart: Video\n\n\nAmoeba Sisters, “How to Read a Codon Chart”. Optional if time is short: it is also listed on the material page."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#translation-rna-protein",
+    "href": "sessions/05-central-dogma/slides.html#translation-rna-protein",
+    "title": "From DNA to Protein",
+    "section": "Translation: RNA → Protein",
+    "text": "Translation: RNA → Protein\n\nEach tRNA has an anticodon that pairs with a codon of the mRNA.\n\nFollow the picture: the ribosome holds the mRNA; a tRNA with the complementary anticodon enters with its amino acid; the amino acid is joined to the chain; the ribosome moves one codon forward and the empty tRNA leaves. The bond between amino acids is the peptide bond."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#three-steps-again",
+    "href": "sessions/05-central-dogma/slides.html#three-steps-again",
+    "title": "From DNA to Protein",
+    "section": "Three Steps Again",
+    "text": "Three Steps Again\n\n\n\n\n\n\n\nStep\nWhat happens\n\n\n\n\n1. Initiation\nthe small ribosomal subunit binds the mRNA; the first tRNA (methionine) pairs with AUG; the large subunit joins\n\n\n2. Elongation\nthe ribosome moves codon by codon; tRNAs bring amino acids, which are linked into a polypeptide chain\n\n\n3. Termination\nat a stop codon no tRNA fits: a release factor frees the protein and the ribosome comes apart\n\n\n\nThe chain then folds into a 3D shape: the shape decides the job.\n\nBacterial ribosomes are a bit different from ours, so several antibiotics (for example tetracyclines) can block them without blocking our own: a useful application of this knowledge."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#protein-synthesis-video",
+    "href": "sessions/05-central-dogma/slides.html#protein-synthesis-video",
+    "title": "From DNA to Protein",
+    "section": "Protein Synthesis: Video",
+    "text": "Protein Synthesis: Video\n\n\nAmoeba Sisters, “Protein Synthesis: Transcription and Translation”. Before playing, give two questions: where does each process happen? Which three kinds of RNA are involved?"
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#activity-decode-the-secret-word",
+    "href": "sessions/05-central-dogma/slides.html#activity-decode-the-secret-word",
+    "title": "From DNA to Protein",
+    "section": "Activity: Decode the Secret Word",
+    "text": "Activity: Decode the Secret Word\nWork in pairs. Transcribe, then translate, using the one-letter codes. Ignore the first M (start).\n\n\n\n\n\n\n\nPair\nDNA template strand (3’ → 5’)\n\n\n\n\nA\nTAC CCA CTC TTA CTT ACT\n\n\nB\nTAC GAC TAA AAG CTT ATC\n\n\nC\nTAC AGA ACA TAG CTT TTG ACG CTC ATT\n\n\n\n\nA: GENE · B: LIFE · C: SCIENCE\n\n\n5 to 8 minutes; the codon chart is on the worksheet, part E. A: AUG GGU GAG AAU GAA UGA. B: AUG CUG AUU UUC GAA UAG. C: AUG UCU UGU AUC GAA AAC UGC GAG UAA. Fast pairs invent their own word and swap with another pair (available letters: A C D E F G H I K L M N P Q R S T V W Y)."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#when-one-letter-changes",
+    "href": "sessions/05-central-dogma/slides.html#when-one-letter-changes",
+    "title": "From DNA to Protein",
+    "section": "When One Letter Changes",
+    "text": "When One Letter Changes\nThe beginning of the human β-globin gene (part of haemoglobin), coding strand:\n\n\n\n\n\n\n\nNormal DNA\nATG GTG CAT CTG ACT CCT GAG GAG AAG\n\n\nNormal protein\nMet Val His Leu Thr Pro Glu Glu Lys\n\n\nMutated DNA\nATG GTG CAT CTG ACT CCT GTG GAG AAG\n\n\nMutated protein\nMet Val His Leu Thr Pro ? Glu Lys\n\n\n\n\nVal instead of Glu: this single change causes sickle-cell disease.\n\n\n\n\n\n\n\nTip\n\n\nThink: would a change from GAG to GAA matter?\n\n\n\n\nRecall session 3: one copy protects against malaria. GAG to GAA: both code for glutamate, so the protein does not change (a silent mutation, thanks to redundancy). Scientists usually count this as position 6 because the first methionine is removed from the finished protein."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#can-information-go-backwards",
+    "href": "sessions/05-central-dogma/slides.html#can-information-go-backwards",
+    "title": "From DNA to Protein",
+    "section": "Can Information Go Backwards?",
+    "text": "Can Information Go Backwards?\n\nSome viruses, such as HIV, copy their RNA into DNA\nTheir enzyme is reverse transcriptase\nBut information never goes from protein back to DNA or RNA\n\n\n\n\n\n\n\nNote\n\n\nmRNA vaccines give our cells a temporary message: our ribosomes make a viral protein, and the immune system learns to recognise it. The mRNA does not change our DNA.\n\n\n\n\nReverse transcription was discovered in 1970 (Temin and Baltimore, Nobel Prize 1975). It does not contradict Crick’s central dogma, which only forbids information leaving protein. A good example of how the popular version “DNA to RNA to protein” is a simplification. The mRNA vaccine work of Karikó and Weissman won the 2023 Nobel Prize."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#the-language-of-processes",
+    "href": "sessions/05-central-dogma/slides.html#the-language-of-processes",
+    "title": "From DNA to Protein",
+    "section": "The Language of Processes",
+    "text": "The Language of Processes\n\n\nScientists describe processes with the passive: be + past participle.\n\nDNA is transcribed into mRNA.\nIntrons are removed.\nAmino acids are joined together.\n\n\nRewrite in the passive:\n\nThe ribosome reads the mRNA.\nThe tRNA brings an amino acid.\nA release factor frees the protein.\n\n\n→ The mRNA is read by the ribosome. → An amino acid is brought by the tRNA. → The protein is freed by a release factor.\n\n\n\nLink to session 4: protocols use the imperative (instructions); descriptions of processes often use the passive, because what happens matters more than who does it."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#recap",
+    "href": "sessions/05-central-dogma/slides.html#recap",
+    "title": "From DNA to Protein",
+    "section": "Recap",
+    "text": "Recap\n\n\n\n\n\n\n\n\n\nTranscription\nTranslation\n\n\n\n\nFrom → to\nDNA → mRNA\nmRNA → protein\n\n\nWhere (eukaryotes)\nnucleus\nribosomes, in the cytoplasm\n\n\nMain player\nRNA polymerase\nribosome and tRNA\n\n\nBuilding blocks\nRNA nucleotides\namino acids\n\n\nStart signal\npromoter\nstart codon AUG\n\n\nStop signal\nterminator\nstop codon\n\n\n\n\nStudents fill the table from memory before each answer is revealed. Return to the death cap question from the start: no mRNA means no new proteins."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#practice-protein-synthesis",
+    "href": "sessions/05-central-dogma/slides.html#practice-protein-synthesis",
+    "title": "From DNA to Protein",
+    "section": "Practice: Protein Synthesis",
+    "text": "Practice: Protein Synthesis\nTake the handout Protein Synthesis (3 pages) and work in pairs.\n\nDNA → mRNA\nmRNA → tRNA\nCodon → amino acid, with the codon wheel\nAll together: DNA → mRNA → tRNA → amino acids\n\n\n\n\n\n\n\nTip\n\n\nRead each DNA row as the template strand (3’ → 5’). Start the codon wheel from the centre.\n\n\n\n\nPrint material/protein-synthesis-practice.pdf (not on the website). ANSWER KEY. Page 1, DNA to mRNA (blue, turquoise, yellow, pink): UAC AAG UCU; AUC CUA GGC; CGU AUC AAU; CGG GAU UGC. Page 2, mRNA to tRNA (red, green): UAG CCC UAA GUC GAU; ACU AUU CUG UGA UCA. In the green row UGA and UAA are stop codons: in a real cell no tRNA pairs with them, so treat that row as pairing practice only. Codons: AUG Met, GUA Val, UAC Tyr, CAU His, UUA Leu, GGC Gly, UAG stop, UGA stop, CCC Pro, CAG Gln, AAC Asn. Page 3, first table: mRNA CAU UAU GCU AGC UUG; tRNA GUA AUA CGA UCG AAC; amino acids His – Tyr – Ala – Ser – Leu. Second table: mRNA GUC AUG GCA UGC AUA; tRNA CAG UAC CGU ACG UAU; amino acids Val – Met – Ala – Cys – Ile. These short pieces of a gene have no start or stop codon."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#classroom-exercise-from-dna-to-protein",
+    "href": "sessions/05-central-dogma/slides.html#classroom-exercise-from-dna-to-protein",
+    "title": "From DNA to Protein",
+    "section": "Classroom Exercise: From DNA to Protein",
+    "text": "Classroom Exercise: From DNA to Protein\n\n\n\n\n\n\n\n\nWorksheet handed out on paper in class:\n\nTrue or False: correct 5 statements\nMatching: match 8 terms to their definitions\nThe language of processes: the passive\nTranscribe and translate: from DNA to protein\nDecode the secret word, with the codon chart\nThink like a scientist: which mutation is worse?\n\n\n\nHand out material/dna-to-protein-worksheet.pdf before the activity (part E). Answer key: material/dna-to-protein-worksheet-solutions.pdf."
+  },
+  {
     "objectID": "sessions/03-dna/slides.html#warm-up-review-of-session-2-live-quiz",
     "href": "sessions/03-dna/slides.html#warm-up-review-of-session-2-live-quiz",
     "title": "Understanding DNA",
@@ -1126,7 +1329,7 @@
     "href": "quizzes.html",
     "title": "Quizzes & Material",
     "section": "",
-    "text": "All the live quizzes and the classroom material of the course, in one place. Use the quizzes to check yourself again before the exam!\n\n\n\nSession\nQuiz\nClassroom material\n\n\n\n\n1. How to Study\nOpen the quiz →\n—\n\n\n2. Introduction & Scientific Method\nOpen the quiz →\nWorksheet: Exploring the Scientific Method (PDF)\n\n\n3. DNA\nOpen the quiz →\nWorksheet: Exploring DNA (PDF)\n\n\n4. DNA Extraction (Lab)\n—\nWorksheet: DNA Extraction Lab (PDF)",
+    "text": "All the live quizzes and the classroom material of the course, in one place. Use the quizzes to check yourself again before the exam!\n\n\n\nSession\nQuiz\nClassroom material\n\n\n\n\n1. How to Study\nOpen the quiz →\n—\n\n\n2. Introduction & Scientific Method\nOpen the quiz →\nWorksheet: Exploring the Scientific Method (PDF)\n\n\n3. DNA\nOpen the quiz →\nWorksheet: Exploring DNA (PDF)\n\n\n4. DNA Extraction (Lab)\n—\nWorksheet: DNA Extraction Lab (PDF)\n\n\n5. Biology Central Dogma\n—\nWorksheet: From DNA to Protein (PDF)",
     "crumbs": [
       "Home",
       "Quizzes & Material"
@@ -1286,6 +1489,90 @@
       "Home",
       "Sessions",
       "Understanding DNA"
+    ]
+  },
+  {
+    "objectID": "sessions/05-central-dogma/index.html",
+    "href": "sessions/05-central-dogma/index.html",
+    "title": "From DNA to Protein",
+    "section": "",
+    "text": "Open the slides →",
+    "crumbs": [
+      "Home",
+      "Sessions",
+      "From DNA to Protein"
+    ]
+  },
+  {
+    "objectID": "sessions/05-central-dogma/index.html#start-of-class-review-of-session-4-live-quiz",
+    "href": "sessions/05-central-dogma/index.html#start-of-class-review-of-session-4-live-quiz",
+    "title": "From DNA to Protein",
+    "section": "Start of Class: Review of Session 4 — Live Quiz",
+    "text": "Start of Class: Review of Session 4 — Live Quiz\n\n\n\nDNA Extraction — 10 questions\n\nWhich part of the cell is broken by grinding?\nWhy is salt added to the extraction solution?\nWhat happens to DNA in cold ethanol?\n\nOr open the quiz directly →",
+    "crumbs": [
+      "Home",
+      "Sessions",
+      "From DNA to Protein"
+    ]
+  },
+  {
+    "objectID": "sessions/05-central-dogma/index.html#overview",
+    "href": "sessions/05-central-dogma/index.html#overview",
+    "title": "From DNA to Protein",
+    "section": "Overview",
+    "text": "Overview\nThe central dogma of molecular biology describes how genetic information flows from DNA to RNA to protein. In transcription, the enzyme RNA polymerase copies a gene into messenger RNA. In eukaryotes the mRNA is then spliced: introns are removed and exons are joined. In translation, a ribosome reads the mRNA three bases at a time and builds a chain of amino acids, which folds into a protein.",
+    "crumbs": [
+      "Home",
+      "Sessions",
+      "From DNA to Protein"
+    ]
+  },
+  {
+    "objectID": "sessions/05-central-dogma/index.html#key-vocabulary",
+    "href": "sessions/05-central-dogma/index.html#key-vocabulary",
+    "title": "From DNA to Protein",
+    "section": "Key Vocabulary",
+    "text": "Key Vocabulary\n\n\ntranscription — copying a gene from DNA into RNA\nRNA polymerase — the enzyme that builds the RNA copy\npromoter — the DNA sequence where transcription starts\nmessenger RNA (mRNA) — the copy that carries the instructions from the gene to the ribosome\nintron / exon — a part of a gene that is cut out / that stays in the mature mRNA\nsplicing — removing the introns and joining the exons\ntranslation — building a protein from the instructions in the mRNA\nribosome — the cell structure where proteins are made\ncodon — three bases of the mRNA that mean one amino acid, or stop\ntransfer RNA (tRNA) — brings amino acids; its anticodon pairs with a codon\namino acid — the building block of a protein; there are 20",
+    "crumbs": [
+      "Home",
+      "Sessions",
+      "From DNA to Protein"
+    ]
+  },
+  {
+    "objectID": "sessions/05-central-dogma/index.html#the-code-by-numbers",
+    "href": "sessions/05-central-dogma/index.html#the-code-by-numbers",
+    "title": "From DNA to Protein",
+    "section": "The Code by Numbers",
+    "text": "The Code by Numbers\n\n\n\nPossible codons\n64\n\n\nAmino acids\n20\n\n\nStart codon\nAUG (methionine)\n\n\nStop codons\nUAA, UAG, UGA",
+    "crumbs": [
+      "Home",
+      "Sessions",
+      "From DNA to Protein"
+    ]
+  },
+  {
+    "objectID": "sessions/05-central-dogma/index.html#watch-at-home-optional",
+    "href": "sessions/05-central-dogma/index.html#watch-at-home-optional",
+    "title": "From DNA to Protein",
+    "section": "Watch at Home (optional)",
+    "text": "Watch at Home (optional)\n\nDNA vs RNA — Amoeba Sisters\nProtein Synthesis: Transcription and Translation — Amoeba Sisters\nHow to Read a Codon Chart — Amoeba Sisters\nFrom DNA to protein, in 3D — yourgenome",
+    "crumbs": [
+      "Home",
+      "Sessions",
+      "From DNA to Protein"
+    ]
+  },
+  {
+    "objectID": "sessions/05-central-dogma/index.html#classroom-material",
+    "href": "sessions/05-central-dogma/index.html#classroom-material",
+    "title": "From DNA to Protein",
+    "section": "Classroom Material",
+    "text": "Classroom Material\n\nWorksheet: From DNA to Protein (PDF)",
+    "crumbs": [
+      "Home",
+      "Sessions",
+      "From DNA to Protein"
     ]
   },
   {
