@@ -1,5 +1,5 @@
 ---
-title: "Central Dogma"
+title: "From DNA to Protein"
 subtitle: "Session 5 — Scientific English"
 format:
   revealjs:
@@ -12,160 +12,525 @@ format:
 
 ## Warm-up: Review of Session 4 — Live Quiz {.center}
 
-Start of class: scan the QR code on the [session 4 material page](../04-dna-extraction/index.qmd) to join the live quiz on the previous lesson.
+:::: {.columns}
+::: {.column width="45%"}
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=REPLACE_WITH_YOUR_GOOGLE_FORM_LINK" alt="QR code to join the live quiz" width="380" height="380" style="display:block; margin:0 auto;">
+:::
+::: {.column width="55%"}
+Scan the QR code to join the live quiz on **DNA Extraction** (10 questions).
+
+[Open the quiz](REPLACE_WITH_YOUR_GOOGLE_FORM_LINK)
+:::
+::::
 
 ::: {.notes}
 Every lesson starts with an assessment of the previous class. Display the QR code, run the quiz, then discuss the answers before moving on.
 :::
 
-## Central Dogma {.center}
+## Session 4 Worksheet: Let's Correct It {.center}
 
-Understand how genetic information flows from DNA through RNA to create proteins
+<style>
+.reveal .ans { color: #2f6b1f; font-weight: 700; }
+.reveal .seq { font-family: monospace; font-size: 1.15em; letter-spacing: 0.08em; white-space: nowrap; }
+.reveal .codons { border-collapse: collapse; margin: 0 auto; font-size: 19px; line-height: 1.15; }
+.reveal .codons th, .reveal .codons td { border: 2px solid #1d5c9c; padding: 2px 12px; text-align: left; vertical-align: middle; }
+.reveal .codons th { background: #1d5c9c; color: #fff; text-align: center; }
+.reveal .codons .start { color: #2f6b1f; font-weight: 700; }
+.reveal .codons .stop { color: #c1121f; font-weight: 700; }
+</style>
+
+:::: {.columns}
+::: {.column width="40%"}
+![](../04-dna-extraction/img/worksheet-preview.png){width="100%"}
+:::
+::: {.column width="60%"}
+Take out your worksheet **DNA Extraction Lab** and a pen of a different colour.
+
+1. **True or False** (1–5)
+2. **Matching** (1–8)
+3. **The language of protocols** (a–c)
+4. **The order of the protocol**
+5. **Your experiment**: banana or strawberry?
+:::
+::::
 
 ::: {.notes}
-Welcome to the session on Central Dogma. This is an important topic in biology and science. Throughout this session, we'll explore key concepts, look at real-world examples, and think about why this matters.
+Students mark their own answers with a different colour pen. Ask a student to say the answer and WHY before revealing it. Answer key: material/dna-extraction-worksheet-solutions.pdf in session 4.
 :::
 
-## Slide 2
+## Worksheet — True or False {.smaller}
 
+| # | Statement | Answer |
+|---|---|---|
+| 1 | Soap is used to break the cell wall. | [False → soap dissolves the **membranes**; **grinding** breaks the wall]{.fragment .ans} |
+| 2 | Salt helps to pull the proteins away from the DNA. | [True]{.fragment .ans} |
+| 3 | DNA dissolves easily in ethanol. | [False → DNA dissolves in **water**, not in ethanol]{.fragment .ans} |
+| 4 | The liquid that passes through a filter is called the filtrate. | [True]{.fragment .ans} |
+| 5 | The white strands in the tube are a single DNA molecule. | [False → **millions** of molecules clumped together]{.fragment .ans} |
 
-![](img/slide02_img0.png){width="70%" fig-align="center"}
+: {tbl-colwidths="[5,48,47]"}
 
-## Slide 3
+## Worksheet — Matching {.smaller}
 
-- TRANSCRIPTION
+| # | Term | Answer |
+|---|---|---|
+| 1 | extraction solution | [**h** — a mixture of water, salt and soap used to break open cells]{.fragment .ans} |
+| 2 | detergent | [**e** — a substance, like soap, that dissolves fats and membranes]{.fragment .ans} |
+| 3 | filtrate | [**g** — the liquid that passes through a filter]{.fragment .ans} |
+| 4 | residue | [**b** — the solid pieces left in a filter]{.fragment .ans} |
+| 5 | precipitation | [**f** — when a dissolved substance comes out of a solution as a solid]{.fragment .ans} |
+| 6 | lysis | [**d** — breaking open cells]{.fragment .ans} |
+| 7 | mortar | [**c** — a bowl in which a sample is ground with a pestle]{.fragment .ans} |
+| 8 | protocol | [**a** — a set of written instructions for an experiment, step by step]{.fragment .ans} |
 
-## Slide 4
+: {tbl-colwidths="[6,26,68]"}
 
-- Transcription is the process by which information encoded in DNA 
-is converted into RNA
-- TRANSCRIPTION
-- It plays a crucial role in 
-gene expression and protein synthesis.
+## Worksheet — Protocols {.smaller}
 
-## Slide 5
+:::: {.columns}
+::: {.column width="50%"}
+**The imperative**
 
-- It is a type of nucleic acid
-It plays a crucial role in various cellular processes
-Particularly in the flow of genetic information within a cell
+a. [*Stir* the solution gently.]{.fragment .ans}
 
-![](img/slide05_img0.png){width="70%" fig-align="center"}
+b. [*Throw away* the filter with the solid pieces.]{.fragment .ans}
 
-## Slide 6
+c. [*Leave* the tube still for two minutes.]{.fragment .ans}
+:::
+::: {.column width="50%"}
+**The order of the protocol**
 
+::: {.fragment .ans}
+1. Make the extraction solution
+2. Weigh the fruit
+3. Grind the fruit
+4. Add the solution and mix gently
+5. Filter, collect the filtrate
+6. Transfer 3 ml into a clean tube
+7. Pour 8 ml of ice-cold ethanol
+8. Observe the white strands
+:::
+:::
+::::
 
-![](img/slide06_img0.png){width="70%" fig-align="center"}
+::: {.notes}
+Numbers in the order printed on the worksheet: 5, 2, 7, 1, 8, 3, 6, 4.
+:::
 
-## Slide 7
+## Worksheet — Your Experiment
 
+- Which fruit gave **more** DNA? Was your hypothesis supported?
+- **Independent** variable: [type of fruit]{.fragment .ans}
+- **Dependent** variable: [amount of DNA we see]{.fragment .ans}
+- **Controlled** variables: [mass of fruit, volumes, ethanol temperature, waiting time]{.fragment .ans}
 
-## Slide 8
+::: {.fragment}
+::: {.callout-note}
+Strawberries have **8** copies of each chromosome, bananas **3**. Strawberries are also very soft and easy to break.
+:::
+:::
 
-- Key Players in Transcription
-- DNA: Double-stranded helix containing genetic instructions
-RNA Polymerase: Enzyme responsible for synthesizing RNA from DNA template
+::: {.notes}
+Collect the class results. Ask: is "the amount we see" a precise measurement? How could we improve it?
+:::
 
-## Slide 9
+# Today: From DNA to Protein {background-color="#1d5c9c"}
 
+::: {.notes}
+Hook: the death cap mushroom (Amanita phalloides) contains a poison, alpha-amanitin, that blocks RNA polymerase II, the enzyme that makes messenger RNA. Cells can no longer make new proteins, and the liver fails. Ask: why is it so dangerous to stop a cell from copying its genes? Write guesses on the board and return to them at the recap.
+:::
 
-## Slide 10
+## A Recipe That Never Leaves the Library
 
+- Your **DNA** stays in the **nucleus**
+- Proteins are built **outside** the nucleus, on **ribosomes**
 
-## Slide 11
+::: {.callout-tip}
+**Think (1 minute, in pairs):** a precious cookbook cannot leave the library, but you want to cook at home. What do you do?
+:::
 
-- TRANSCRIPTION
-- The starting point for transcription is determined by a region on the DNA called the "promoter." The promoter is a specific sequence of nucleotides that signals the RNA polymerase where to begin transcription.
+::: {.fragment}
+You **copy the recipe** you need. The cell's copy is called **messenger RNA** (mRNA).
+:::
 
-![](img/slide11_img0.png){width="70%" fig-align="center"}
+::: {.notes}
+Link to the cookbook analogy of session 3: genome = cookbook, chromosome = chapter, gene = recipe, protein = dish. Today we learn how the cell goes from the recipe to the dish.
+:::
 
-## Slide 12
+## The Central Dogma
 
-- TRANSCRIPTION
-- Here are the key steps in transcription initiation:
-Recognition of the Promoter: The RNA polymerase, along with other regulatory proteins called transcription factors, recognizes and binds to the promoter region on the DNA.
+![](img/central-dogma.svg){width="95%" fig-align="center" fig-alt="DNA is copied by replication; DNA is transcribed into RNA in the nucleus; RNA is translated into protein on the ribosome"}
 
-![](img/slide12_img0.png){width="70%" fig-align="center"}
+Genetic information flows from **DNA** to **RNA** to **protein**.
 
-## Slide 13
+::: {.vocab-box}
+**Vocabulary:** *to transcribe* = to copy in the same "language" (nucleotides). *To translate* = to change language (from nucleotides to amino acids).
+:::
 
-- TRANSCRIPTION
-- The promoter sequence typically includes specific nucleotide sequences, such as the TATA box in eukaryotes, which helps in positioning the RNA polymerase.
+::: {.notes}
+Francis Crick named the central dogma in 1958. His key claim: once information has passed into protein, it cannot go back into nucleic acid. Replication was covered in session 3; today is about the other two arrows.
+:::
 
-![](img/slide13_img0.png){width="70%" fig-align="center"}
+## DNA and RNA: Spot the Differences
 
-## Slide 14
+![](img/dna-vs-rna.svg){width="92%" fig-align="center" fig-alt="DNA has two strands, deoxyribose, bases A T G C and stays in the nucleus. RNA has one strand, ribose, bases A U G C, is short-lived and can leave the nucleus"}
 
-- TRANSCRIPTION
-- Here are the key steps in transcription initiation:
-Formation of Transcription Initiation Complex: The binding of RNA polymerase and transcription factors at the promoter forms the transcription initiation complex. This complex marks the starting point for RNA synthesis.
+::: {.notes}
+Show the diagram and let students find the differences before reading the text. Uracil (U) takes the place of thymine and pairs with A. Ribose has one more oxygen atom than deoxyribose (session 3: "deoxy").
+:::
 
-![](img/slide14_img0.png){width="70%" fig-align="center"}
+## Three Kinds of RNA
 
-## Slide 15
+| RNA | Name | Job |
+|---|---|---|
+| **mRNA** | messenger RNA | carries the instructions from the gene to the ribosome |
+| **tRNA** | transfer RNA | brings the right **amino acid** |
+| **rRNA** | ribosomal RNA | builds the **ribosome**, together with proteins |
 
-- TRANSCRIPTION
-- Here are the key steps in transcription initiation:
-Unwinding of DNA: The transcription initiation complex helps in unwinding the DNA double helix at the promoter site, exposing a small stretch of DNA for RNA synthesis.
+: {tbl-colwidths="[14,24,62]"}
 
-![](img/slide15_img0.png){width="70%" fig-align="center"}
+::: {.notes}
+There are many other kinds of RNA, some of which switch genes on and off. These three are the ones needed to make a protein.
+:::
 
-## Slide 16
+# 1. Transcription {background-color="#1d5c9c"}
 
-- TRANSCRIPTION
-- Here are the key steps in transcription initiation:
-Start of RNA Synthesis: Once the DNA is unwound, the RNA polymerase begins synthesizing RNA in the 5' to 3' direction, using one of the DNA strands as a template. The RNA polymerase adds complementary RNA nucleotides to the growing RNA chain.
+## Transcription: DNA → RNA
 
-![](img/slide16_img0.png){width="70%" fig-align="center"}
+![](img/transcription.svg){width="92%" fig-align="center" fig-alt="RNA polymerase opens the DNA double helix and builds a new mRNA strand complementary to the template strand"}
 
-## Slide 17
+The enzyme **RNA polymerase** copies **one gene** into **mRNA**.
 
+::: {.notes}
+Only one of the two strands, the template strand, is read. The other is the coding strand: it has the same sequence as the mRNA, with T instead of U. The polymerase reads the template 3' to 5' and builds the RNA 5' to 3', like DNA polymerase in session 3.
+:::
 
-![](img/slide17_img0.png){width="70%" fig-align="center"}
+## Three Steps {.smaller}
 
-## Slide 18
+| Step | What happens |
+|---|---|
+| **1. Initiation** | RNA polymerase, helped by **transcription factors**, binds to the **promoter** (often containing the sequence *TATA*) and opens the double helix |
+| **2. Elongation** | the polymerase moves along the template strand and adds RNA nucleotides one by one, in the **5' → 3'** direction |
+| **3. Termination** | the polymerase reaches a **terminator** signal, releases the RNA, and the DNA closes again |
 
-- TRANSLATION
+: {tbl-colwidths="[22,78]"}
 
-## Slide 19
+::: {.vocab-box}
+**Vocabulary:** *promoter* — the "start here" sign in front of a gene.
+:::
 
-- Translation refers to the process by which information encoded in messenger RNA (mRNA) is used to synthesize a corresponding protein.
-- TRANSLATION
+::: {.notes}
+Transcription factors help to decide WHICH genes are read. All our cells have the same DNA, but a liver cell and a neuron transcribe different genes (session 3).
+:::
 
-## Slide 20
+## Transcription — Try It
 
-- TRANSLATION
-- Initiation: The process begins with the binding of the small ribosomal subunit to the mRNA. The initiator tRNA, carrying the amino acid methionine, attaches to the start codon (AUG) on the mRNA. The large ribosomal subunit then joins, forming a functional ribosome.
+Pairing rule for RNA: **A → U**, **T → A**, **G → C**, **C → G**
 
-## Slide 21
+Template strand: [3'– T A C G G A T T C A G T –5']{.seq}
 
-- TRANSLATION
-- Elongation: During elongation, the ribosome moves along the mRNA, reading the codons in groups of three (codons are the three-nucleotide sequences on the mRNA that code for specific amino acids). As each codon is read, a corresponding tRNA molecule carries the appropriate amino acid to the ribosome. The amino acids are then joined together to form a growing polypeptide chain.
-- Translation occurs in the ribosomes, which are cellular structures composed of ribosomal RNA (rRNA) and proteins
+What is the mRNA?
 
-## Slide 22
+::: {.fragment}
+mRNA: [5'– A U G C C U A A G U C A –3']{.seq .ans}
+:::
 
-- TRANSLATION
-- Termination: The process continues until a stop codon (UAA, UAG, or UGA) is encountered on the mRNA. When a stop codon is reached, a release factor binds to the ribosome, causing the newly synthesized protein to be released. The ribosomal subunits then dissociate from the mRNA.
+::: {.fragment}
+And the **coding** strand of the DNA? [5'– A T G C C T A A G T C A –3']{.seq .ans}
+:::
 
-## Slide 23
+::: {.notes}
+Give students one minute. Common mistake: writing T in the RNA, or pairing A with T. The coding strand is identical to the mRNA, except T instead of U.
+:::
 
+## Before Leaving the Nucleus: Splicing
 
-## Slide 24
+![](img/splicing.svg){width="88%" fig-align="center" fig-alt="The pre-mRNA contains exons and introns. Splicing cuts out the introns and joins the exons. The mature mRNA also has a cap and a poly-A tail"}
 
-- ACTIVITY
+In **eukaryotes**, **introns** are cut out and **exons** are joined together.
 
-## Slide 25
+::: {.notes}
+Memory trick: EXons are EXpressed (and EXit the nucleus); INtrons stay IN. Recall the pop-up of session 3: introns are about a quarter of our genome, coding exons about 1.5 %. The cap and the poly-A tail protect the mRNA and help it to be translated. Bacteria have no nucleus and, as a rule, no splicing.
+:::
 
+## One Gene, Many Proteins {.smaller}
 
-## Slide 26
+A gene has exons **1 · 2 · 3 · 4**. The cell can join them in different ways:
 
+| mRNA | Result |
+|---|---|
+| 1 · 2 · 3 · 4 | protein A |
+| 1 · 2 · 4 | protein B |
+| 1 · 3 · 4 | protein C |
 
-## Slide 27
+: {tbl-colwidths="[40,60]"}
 
-- SPLICING
+::: {.callout-tip}
+**Think:** humans have only about **20,000** protein-coding genes. How can we make many more kinds of proteins?
+:::
 
-## Recap
+::: {.fragment .ans}
+**Alternative splicing**: most human genes can be spliced in more than one way.
+:::
 
-- Key concepts reviewed
-- Real-world applications explored
-- Ready for assessment
+::: {.notes}
+Link to session 3, "Is the human at the top?": wheat has many more genes than us. Gene number is not everything. More than 90 % of human genes with several exons show alternative splicing.
+:::
+
+# 2. The Genetic Code {background-color="#1d5c9c"}
+
+## Reading in Threes
+
+- RNA has **4** bases, proteins are made of **20** amino acids
+- How many bases are needed to name one amino acid?
+
+::: {.fragment}
+| Letters per "word" | Possible words |
+|---|---|
+| 1 | 4 |
+| 2 | 16 |
+| **3** | **64** → enough! |
+:::
+
+::: {.fragment}
+A group of three bases is a **codon**.
+:::
+
+::: {.notes}
+A nice mathematical argument (4 to the power n must be at least 20). Experiments in 1961 confirmed it: Crick and Brenner showed that the code is read in threes, and Nirenberg and Matthaei decoded the first codon (UUU = phenylalanine).
+:::
+
+## The Codon Chart {.smaller}
+
+```{=html}
+<table class="codons">
+<tr><th rowspan="2">1st base</th><th colspan="4">2nd base</th></tr>
+<tr><th>U</th><th>C</th><th>A</th><th>G</th></tr>
+<tr><th>U</th><td>UUU Phe (F)<br>UUC Phe (F)<br>UUA Leu (L)<br>UUG Leu (L)</td><td>UCU Ser (S)<br>UCC Ser (S)<br>UCA Ser (S)<br>UCG Ser (S)</td><td>UAU Tyr (Y)<br>UAC Tyr (Y)<br><span class="stop">UAA stop</span><br><span class="stop">UAG stop</span></td><td>UGU Cys (C)<br>UGC Cys (C)<br><span class="stop">UGA stop</span><br>UGG Trp (W)</td></tr>
+<tr><th>C</th><td>CUU Leu (L)<br>CUC Leu (L)<br>CUA Leu (L)<br>CUG Leu (L)</td><td>CCU Pro (P)<br>CCC Pro (P)<br>CCA Pro (P)<br>CCG Pro (P)</td><td>CAU His (H)<br>CAC His (H)<br>CAA Gln (Q)<br>CAG Gln (Q)</td><td>CGU Arg (R)<br>CGC Arg (R)<br>CGA Arg (R)<br>CGG Arg (R)</td></tr>
+<tr><th>A</th><td>AUU Ile (I)<br>AUC Ile (I)<br>AUA Ile (I)<br><span class="start">AUG Met (M) start</span></td><td>ACU Thr (T)<br>ACC Thr (T)<br>ACA Thr (T)<br>ACG Thr (T)</td><td>AAU Asn (N)<br>AAC Asn (N)<br>AAA Lys (K)<br>AAG Lys (K)</td><td>AGU Ser (S)<br>AGC Ser (S)<br>AGA Arg (R)<br>AGG Arg (R)</td></tr>
+<tr><th>G</th><td>GUU Val (V)<br>GUC Val (V)<br>GUA Val (V)<br>GUG Val (V)</td><td>GCU Ala (A)<br>GCC Ala (A)<br>GCA Ala (A)<br>GCG Ala (A)</td><td>GAU Asp (D)<br>GAC Asp (D)<br>GAA Glu (E)<br>GAG Glu (E)</td><td>GGU Gly (G)<br>GGC Gly (G)<br>GGA Gly (G)<br>GGG Gly (G)</td></tr>
+</table>
+<div style="text-align:center; font-size:18px;">3rd base: the last letter of each codon</div>
+```
+
+::: {.notes}
+How to read it: first base = row, second base = column, third base = line inside the box. Practise: AUG (Met, start), GGC (Gly), UGG (Trp), UAA (stop). The single letter in brackets is the one-letter code used by scientists; it is needed for the activity.
+:::
+
+## Rules of the Code {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+- **Start** codon: **AUG** (methionine)
+- **Stop** codons: **UAA, UAG, UGA**
+- **Redundant**: several codons can mean the same amino acid
+- **Not ambiguous**: one codon means only one amino acid
+- (Almost) **universal**: bacteria, plants and humans share it
+:::
+::: {.column width="50%"}
+**Try it:** translate
+
+[AUG UUU GGC AAA UAA]{.seq}
+
+::: {.fragment .ans}
+Met – Phe – Gly – Lys – stop
+:::
+
+::: {.callout-note}
+The universal code is why bacteria can make **human insulin**.
+:::
+:::
+::::
+
+::: {.notes}
+61 codons code for amino acids, 3 are stop codons. There are a few small exceptions, for example in mitochondria. Insulin for people with diabetes has been produced in bacteria or yeast since the early 1980s: we will see how in the biotech sessions.
+:::
+
+## How to Read a Codon Chart: Video
+
+{{< video https://www.youtube.com/watch?v=LsEYgwuP6ko width="100%" height="520" >}}
+
+::: {.notes}
+Amoeba Sisters, "How to Read a Codon Chart". Optional if time is short: it is also listed on the material page.
+:::
+
+# 3. Translation {background-color="#1d5c9c"}
+
+## Translation: RNA → Protein
+
+![](img/translation.svg){width="86%" fig-align="center" fig-alt="A ribosome moves along the mRNA; tRNA molecules with matching anticodons bring amino acids, which are joined into a growing protein"}
+
+Each **tRNA** has an **anticodon** that pairs with a codon of the mRNA.
+
+::: {.notes}
+Follow the picture: the ribosome holds the mRNA; a tRNA with the complementary anticodon enters with its amino acid; the amino acid is joined to the chain; the ribosome moves one codon forward and the empty tRNA leaves. The bond between amino acids is the peptide bond.
+:::
+
+## Three Steps Again {.smaller}
+
+| Step | What happens |
+|---|---|
+| **1. Initiation** | the small ribosomal subunit binds the mRNA; the first tRNA (methionine) pairs with **AUG**; the large subunit joins |
+| **2. Elongation** | the ribosome moves **codon by codon**; tRNAs bring amino acids, which are linked into a **polypeptide chain** |
+| **3. Termination** | at a **stop codon** no tRNA fits: a **release factor** frees the protein and the ribosome comes apart |
+
+: {tbl-colwidths="[22,78]"}
+
+The chain then **folds** into a 3D shape: the shape decides the job.
+
+::: {.notes}
+Bacterial ribosomes are a bit different from ours, so several antibiotics (for example tetracyclines) can block them without blocking our own: a useful application of this knowledge.
+:::
+
+## Protein Synthesis: Video
+
+{{< video https://www.youtube.com/watch?v=oefAI2x2CQM width="100%" height="520" >}}
+
+::: {.notes}
+Amoeba Sisters, "Protein Synthesis: Transcription and Translation". Before playing, give two questions: where does each process happen? Which three kinds of RNA are involved?
+:::
+
+## Activity: Decode the Secret Word {.smaller}
+
+Work in pairs. **Transcribe**, then **translate**, using the **one-letter** codes. Ignore the first **M** (start).
+
+| Pair | DNA template strand (3' → 5') |
+|---|---|
+| A | [TAC CCA CTC TTA CTT ACT]{.seq} |
+| B | [TAC GAC TAA AAG CTT ATC]{.seq} |
+| C | [TAC AGA ACA TAG CTT TTG ACG CTC ATT]{.seq} |
+
+: {tbl-colwidths="[10,90]"}
+
+::: {.fragment .ans}
+A: **GENE** · B: **LIFE** · C: **SCIENCE**
+:::
+
+::: {.notes}
+5 to 8 minutes; the codon chart is on the worksheet, part E. A: AUG GGU GAG AAU GAA UGA. B: AUG CUG AUU UUC GAA UAG. C: AUG UCU UGU AUC GAA AAC UGC GAG UAA. Fast pairs invent their own word and swap with another pair (available letters: A C D E F G H I K L M N P Q R S T V W Y).
+:::
+
+## When One Letter Changes {.smaller}
+
+The beginning of the human **β-globin** gene (part of haemoglobin), coding strand:
+
+| | |
+|---|---|
+| Normal DNA | [ATG GTG CAT CTG ACT CCT **GAG** GAG AAG]{.seq} |
+| Normal protein | [Met Val His Leu Thr Pro **Glu** Glu Lys]{.seq} |
+| Mutated DNA | [ATG GTG CAT CTG ACT CCT **GTG** GAG AAG]{.seq} |
+| Mutated protein | [Met Val His Leu Thr Pro **?** Glu Lys]{.seq} |
+
+: {tbl-colwidths="[25,75]"}
+
+::: {.fragment .ans}
+**Val** instead of Glu: this single change causes **sickle-cell disease**.
+:::
+
+::: {.callout-tip}
+**Think:** would a change from **GAG** to **GAA** matter?
+:::
+
+::: {.notes}
+Recall session 3: one copy protects against malaria. GAG to GAA: both code for glutamate, so the protein does not change (a silent mutation, thanks to redundancy). Scientists usually count this as position 6 because the first methionine is removed from the finished protein.
+:::
+
+## Can Information Go Backwards?
+
+- Some viruses, such as **HIV**, copy their **RNA into DNA**
+- Their enzyme is **reverse transcriptase**
+- But information never goes from **protein** back to DNA or RNA
+
+::: {.callout-note}
+**mRNA vaccines** give our cells a temporary message: our ribosomes make a viral protein, and the immune system learns to recognise it. The mRNA does not change our DNA.
+:::
+
+::: {.notes}
+Reverse transcription was discovered in 1970 (Temin and Baltimore, Nobel Prize 1975). It does not contradict Crick's central dogma, which only forbids information leaving protein. A good example of how the popular version "DNA to RNA to protein" is a simplification. The mRNA vaccine work of Karikó and Weissman won the 2023 Nobel Prize.
+:::
+
+## The Language of Processes {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+Scientists describe processes with the **passive**: *be* + past participle.
+
+- DNA **is transcribed** into mRNA.
+- Introns **are removed**.
+- Amino acids **are joined** together.
+:::
+::: {.column width="50%"}
+**Rewrite in the passive:**
+
+1. The ribosome reads the mRNA.
+2. The tRNA brings an amino acid.
+3. A release factor frees the protein.
+
+::: {.fragment .ans}
+→ The mRNA **is read** by the ribosome.<br>
+→ An amino acid **is brought** by the tRNA.<br>
+→ The protein **is freed** by a release factor.
+:::
+:::
+::::
+
+::: {.notes}
+Link to session 4: protocols use the imperative (instructions); descriptions of processes often use the passive, because what happens matters more than who does it.
+:::
+
+## Recap {.smaller}
+
+| | Transcription | Translation |
+|---|---|---|
+| From → to | DNA → mRNA | mRNA → protein |
+| Where (eukaryotes) | [nucleus]{.fragment .ans} | [ribosomes, in the cytoplasm]{.fragment .ans} |
+| Main player | [RNA polymerase]{.fragment .ans} | [ribosome and tRNA]{.fragment .ans} |
+| Building blocks | [RNA nucleotides]{.fragment .ans} | [amino acids]{.fragment .ans} |
+| Start signal | [promoter]{.fragment .ans} | [start codon AUG]{.fragment .ans} |
+| Stop signal | [terminator]{.fragment .ans} | [stop codon]{.fragment .ans} |
+
+: {tbl-colwidths="[28,34,38]"}
+
+::: {.notes}
+Students fill the table from memory before each answer is revealed. Return to the death cap question from the start: no mRNA means no new proteins.
+:::
+
+## Practice: Protein Synthesis {.smaller}
+
+Take the handout **Protein Synthesis** (3 pages) and work in pairs.
+
+1. **DNA → mRNA**
+2. **mRNA → tRNA**
+3. **Codon → amino acid**, with the codon wheel
+4. **All together:** DNA → mRNA → tRNA → amino acids
+
+::: {.callout-tip}
+Read each DNA row as the **template strand** (3' → 5'). Start the codon wheel from the **centre**.
+:::
+
+::: {.notes}
+Print material/protein-synthesis-practice.pdf (not on the website). ANSWER KEY. Page 1, DNA to mRNA (blue, turquoise, yellow, pink): UAC AAG UCU; AUC CUA GGC; CGU AUC AAU; CGG GAU UGC. Page 2, mRNA to tRNA (red, green): UAG CCC UAA GUC GAU; ACU AUU CUG UGA UCA. In the green row UGA and UAA are stop codons: in a real cell no tRNA pairs with them, so treat that row as pairing practice only. Codons: AUG Met, GUA Val, UAC Tyr, CAU His, UUA Leu, GGC Gly, UAG stop, UGA stop, CCC Pro, CAG Gln, AAC Asn. Page 3, first table: mRNA CAU UAU GCU AGC UUG; tRNA GUA AUA CGA UCG AAC; amino acids His – Tyr – Ala – Ser – Leu. Second table: mRNA GUC AUG GCA UGC AUA; tRNA CAG UAC CGU ACG UAU; amino acids Val – Met – Ala – Cys – Ile. These short pieces of a gene have no start or stop codon.
+:::
+
+## Classroom Exercise: From DNA to Protein {.smaller}
+
+:::: {.columns}
+::: {.column width="40%"}
+![](img/worksheet-preview.png){width="100%" fig-align="center"}
+:::
+::: {.column width="60%"}
+Worksheet handed out on paper in class:
+
+- **True or False**: correct 5 statements
+- **Matching**: match 8 terms to their definitions
+- **The language of processes**: the passive
+- **Transcribe and translate**: from DNA to protein
+- **Decode the secret word**, with the codon chart
+- **Think like a scientist**: which mutation is worse?
+:::
+::::
+
+::: {.notes}
+Hand out material/dna-to-protein-worksheet.pdf before the activity (part E). Answer key: material/dna-to-protein-worksheet-solutions.pdf.
+:::

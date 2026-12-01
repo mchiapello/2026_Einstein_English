@@ -39,3 +39,6 @@ EXAM/nops_eval.csv
 EXAM/replaies/
 EXAM/output/
 EXAM/
+
+# Third-party handouts (copyright): never commit
+*[Pp]rotein[- ][Ss]ynthesis*[Pp]ractice*.pdf

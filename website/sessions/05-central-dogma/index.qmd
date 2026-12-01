@@ -1,6 +1,9 @@
 ---
-title: "Central Dogma"
+title: "From DNA to Protein"
+subtitle: "Session 5"
 ---
+
+[Open the slides →](slides.qmd)
 
 ## Start of Class: Review of Session 4 — Live Quiz {.center}
 
@@ -8,11 +11,11 @@ title: "Central Dogma"
 <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=REPLACE_WITH_YOUR_GOOGLE_FORM_LINK" alt="QR code to join the live quiz" width="180" height="180">
 
 ::: {}
-**DNA Extraction — 3 questions**
+**DNA Extraction — 10 questions**
 
-1. Why is detergent used in DNA extraction?
-2. What happens to DNA when it precipitates out of solution?
-3. What role does salt play in the extraction process?
+1. Which part of the cell is broken by grinding?
+2. Why is salt added to the extraction solution?
+3. What happens to DNA in cold ethanol?
 
 [Or open the quiz directly →](REPLACE_WITH_YOUR_GOOGLE_FORM_LINK)
 :::
@@ -20,33 +23,40 @@ title: "Central Dogma"
 
 ## Overview
 
-Understand how genetic information flows from DNA through RNA to create proteins Read through the material below and then watch the presentation.
-
-[→ View the slides](slides.qmd)
+The **central dogma** of molecular biology describes how genetic information flows from **DNA** to **RNA** to **protein**. In **transcription**, the enzyme RNA polymerase copies a gene into messenger RNA. In eukaryotes the mRNA is then **spliced**: introns are removed and exons are joined. In **translation**, a ribosome reads the mRNA three bases at a time and builds a chain of amino acids, which folds into a protein.
 
 ## Key Vocabulary
 
-
 ::: {.vocab-box}
-**Central Dogma** — The principle that information flows from DNA → RNA → Protein
+- **transcription** — copying a gene from DNA into RNA
+- **RNA polymerase** — the enzyme that builds the RNA copy
+- **promoter** — the DNA sequence where transcription starts
+- **messenger RNA (mRNA)** — the copy that carries the instructions from the gene to the ribosome
+- **intron / exon** — a part of a gene that is cut out / that stays in the mature mRNA
+- **splicing** — removing the introns and joining the exons
+- **translation** — building a protein from the instructions in the mRNA
+- **ribosome** — the cell structure where proteins are made
+- **codon** — three bases of the mRNA that mean one amino acid, or stop
+- **transfer RNA (tRNA)** — brings amino acids; its **anticodon** pairs with a codon
+- **amino acid** — the building block of a protein; there are 20
 :::
 
-::: {.vocab-box}
-**Transcription** — The process of copying DNA into RNA
-:::
+## The Code by Numbers
 
-::: {.vocab-box}
-**Translation** — The process of translating RNA into proteins
-:::
+| | |
+|---|---|
+| Possible codons | 64 |
+| Amino acids | 20 |
+| Start codon | AUG (methionine) |
+| Stop codons | UAA, UAG, UGA |
 
-::: {.vocab-box}
-**mRNA** — Messenger RNA, carries instructions from DNA to the ribosome
-:::
+## Watch at Home (optional)
 
-::: {.vocab-box}
-**Ribosome** — The cellular machinery that reads mRNA and assembles proteins
-:::
+- [DNA vs RNA](https://www.youtube.com/watch?v=JQByjprj_mA) — Amoeba Sisters
+- [Protein Synthesis: Transcription and Translation](https://www.youtube.com/watch?v=oefAI2x2CQM) — Amoeba Sisters
+- [How to Read a Codon Chart](https://www.youtube.com/watch?v=LsEYgwuP6ko) — Amoeba Sisters
+- [From DNA to protein, in 3D](https://www.youtube.com/watch?v=gG7uCskUOrA) — yourgenome
 
-::: {.vocab-box}
-**Amino acid** — The building blocks of proteins, linked together in chains
-:::
+## Classroom Material
+
+- [Worksheet: From DNA to Protein (PDF)](material/dna-to-protein-worksheet.pdf)
