@@ -171,9 +171,18 @@ Genetic information flows from **DNA** to **RNA** to **protein**.
 Francis Crick named the central dogma in 1958. His key claim: once information has passed into protein, it cannot go back into nucleic acid. Replication was covered in session 3; today is about the other two arrows.
 :::
 
-## DNA and RNA: Spot the Differences
+## DNA and RNA: Spot the Differences {.smaller}
 
-![](img/dna-vs-rna.svg){width="92%" fig-align="center" fig-alt="DNA has two strands, deoxyribose, bases A T G C and stays in the nucleus. RNA has one strand, ribose, bases A U G C, is short-lived and can leave the nucleus"}
+![](img/dna-vs-rna.svg){width="76%" fig-align="center" fig-alt="DNA has two strands, deoxyribose, bases A T G C and stays in the nucleus. RNA has one strand, ribose, bases A U G C, is short-lived and can leave the nucleus"}
+
+:::: {.columns style="text-align: center;"}
+::: {.column width="50%"}
+**Long-term archive**: stores the genetic information and passes it on to new cells and offspring
+:::
+::: {.column width="50%"}
+**Working copy**: carries the information out of the nucleus and helps to build proteins
+:::
+::::
 
 ::: {.notes}
 Show the diagram and let students find the differences before reading the text. Uracil (U) takes the place of thymine and pairs with A. Ribose has one more oxygen atom than deoxyribose (session 3: "deoxy").
@@ -300,6 +309,70 @@ A group of three bases is a **codon**.
 A nice mathematical argument (4 to the power n must be at least 20). Experiments in 1961 confirmed it: Crick and Brenner showed that the code is read in threes, and Nirenberg and Matthaei decoded the first codon (UUU = phenylalanine).
 :::
 
+## The Structure of an Amino Acid {.smaller}
+
+![](img/amino-acid.svg){width="78%" fig-align="center" fig-alt="A central alpha carbon bonded to an amino group, a carboxyl group, a hydrogen atom and a side chain called R"}
+
+- All 20 amino acids share the **same backbone**; only the **side chain (R)** changes
+- R can be **nonpolar** (Leu), **polar** (Ser), **acidic** (Asp) or **basic** (Lys)
+- A **peptide bond** joins the carboxyl group of one amino acid to the amino group of the next
+
+::: {.notes}
+Ask: which part gives each amino acid its personality? The side chain. Link to sickle-cell disease later: glutamate (acidic) is replaced by valine (nonpolar). In glycine R is just a hydrogen atom. Proline is special: its side chain also bonds to the nitrogen. In the cell the groups are usually charged (NH3+ and COO-).
+:::
+
+## The 20 Amino Acids: Make or Eat? {.smaller}
+
+In **humans**:
+
+:::: {.columns style="font-size: 0.82em;"}
+::: {.column width="33%"}
+**Essential** (9)\
+we must **eat** them
+
+| Name | Code |
+|---|---|
+| Histidine | His (H) |
+| Isoleucine | Ile (I) |
+| Leucine | Leu (L) |
+| Lysine | Lys (K) |
+| Methionine | Met (M) |
+| Phenylalanine | Phe (F) |
+| Threonine | Thr (T) |
+| Tryptophan | Trp (W) |
+| Valine | Val (V) |
+:::
+::: {.column width="34%"}
+**Conditionally essential** (6)\
+sometimes we need **more** than we make
+
+| Name | Code |
+|---|---|
+| Arginine | Arg (R) |
+| Cysteine | Cys (C) |
+| Glutamine | Gln (Q) |
+| Glycine | Gly (G) |
+| Proline | Pro (P) |
+| Tyrosine | Tyr (Y) |
+:::
+::: {.column width="33%"}
+**Non-essential** (5)\
+our body **makes** them
+
+| Name | Code |
+|---|---|
+| Alanine | Ala (A) |
+| Asparagine | Asn (N) |
+| Aspartic acid | Asp (D) |
+| Glutamic acid | Glu (E) |
+| Serine | Ser (S) |
+:::
+::::
+
+::: {.notes}
+"Non-essential" does not mean unimportant: all 20 are needed to build proteins. Conditionally essential: for example in premature babies, illness or severe stress; tyrosine is made from phenylalanine, so people with phenylketonuria must get it from food. Plants and many bacteria can make all 20. Complete protein sources (eggs, milk, meat, soy) contain all the essential ones; cereals plus legumes complement each other.
+:::
+
 ## The Codon Chart {.smaller}
 
 ```{=html}
@@ -403,12 +476,20 @@ Work in pairs. **Transcribe**, then **translate**, using the **one-letter** code
 
 : {tbl-colwidths="[10,90]"}
 
+```{=html}
+<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px; font-size:0.65em; line-height:1.3; margin-top:0.4em;">
+<table style="margin:0; width:auto; border-collapse:collapse; border:1px solid #777;"><tr><td style="padding:1px 6px; white-space:nowrap;">Ala (<b>A</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">GCU GCC GCA GCG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Arg (<b>R</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">CGU CGC CGA CGG AGA AGG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Asn (<b>N</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">AAU AAC</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Asp (<b>D</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">GAU GAC</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Cys (<b>C</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">UGU UGC</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Gln (<b>Q</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">CAA CAG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Glu (<b>E</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">GAA GAG</td></tr></table>
+<table style="margin:0; width:auto; border-collapse:collapse; border:1px solid #777;"><tr><td style="padding:1px 6px; white-space:nowrap;">Gly (<b>G</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">GGU GGC GGA GGG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">His (<b>H</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">CAU CAC</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Ile (<b>I</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">AUU AUC AUA</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Leu (<b>L</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">UUA UUG CUU CUC CUA CUG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Lys (<b>K</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">AAA AAG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Met (<b>M</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">AUG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Phe (<b>F</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">UUU UUC</td></tr></table>
+<table style="margin:0; width:auto; border-collapse:collapse; border:1px solid #777;"><tr><td style="padding:1px 6px; white-space:nowrap;">Pro (<b>P</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">CCU CCC CCA CCG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Ser (<b>S</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">UCU UCC UCA UCG AGU AGC</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Thr (<b>T</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">ACU ACC ACA ACG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Trp (<b>W</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">UGG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Tyr (<b>Y</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">UAU UAC</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;">Val (<b>V</b>)</td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">GUU GUC GUA GUG</td></tr><tr><td style="padding:1px 6px; white-space:nowrap;"><b>Stop</b></td><td style="padding:1px 4px; font-family:monospace; white-space:nowrap; border-left:1px solid #777;">UAA UAG UGA</td></tr></table>
+</div>
+```
+
 ::: {.fragment .ans}
 A: **GENE** · B: **LIFE** · C: **SCIENCE**
 :::
 
 ::: {.notes}
-5 to 8 minutes; the codon chart is on the worksheet, part E. A: AUG GGU GAG AAU GAA UGA. B: AUG CUG AUU UUC GAA UAG. C: AUG UCU UGU AUC GAA AAC UGC GAG UAA. Fast pairs invent their own word and swap with another pair (available letters: A C D E F G H I K L M N P Q R S T V W Y).
+5 to 8 minutes; the table of mRNA codons is on the slide. A: AUG GGU GAG AAU GAA UGA. B: AUG CUG AUU UUC GAA UAG. C: AUG UCU UGU AUC GAA AAC UGC GAG UAA. Fast pairs invent their own word and swap with another pair (available letters: A C D E F G H I K L M N P Q R S T V W Y).
 :::
 
 ## When One Letter Changes {.smaller}
