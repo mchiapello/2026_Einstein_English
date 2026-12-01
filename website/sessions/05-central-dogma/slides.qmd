@@ -14,12 +14,12 @@ format:
 
 :::: {.columns}
 ::: {.column width="45%"}
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=REPLACE_WITH_YOUR_GOOGLE_FORM_LINK" alt="QR code to join the live quiz" width="380" height="380" style="display:block; margin:0 auto;">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=https://forms.gle/senBVwHFzshbET9C9" alt="QR code to join the live quiz" width="380" height="380" style="display:block; margin:0 auto;">
 :::
 ::: {.column width="55%"}
 Scan the QR code to join the live quiz on **DNA Extraction** (10 questions).
 
-[Open the quiz](REPLACE_WITH_YOUR_GOOGLE_FORM_LINK)
+[Open the quiz](https://forms.gle/senBVwHFzshbET9C9)
 :::
 ::::
 
