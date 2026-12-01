@@ -758,7 +758,7 @@
     "href": "sessions/05-central-dogma/slides.html#dna-and-rna-spot-the-differences",
     "title": "From DNA to Protein",
     "section": "DNA and RNA: Spot the Differences",
-    "text": "DNA and RNA: Spot the Differences\n\n\nShow the diagram and let students find the differences before reading the text. Uracil (U) takes the place of thymine and pairs with A. Ribose has one more oxygen atom than deoxyribose (session 3: “deoxy”)."
+    "text": "DNA and RNA: Spot the Differences\n\n\n\nLong-term archive: stores the genetic information and passes it on to new cells and offspring\n\nWorking copy: carries the information out of the nucleus and helps to build proteins\n\n\nShow the diagram and let students find the differences before reading the text. Uracil (U) takes the place of thymine and pairs with A. Ribose has one more oxygen atom than deoxyribose (session 3: “deoxy”)."
   },
   {
     "objectID": "sessions/05-central-dogma/slides.html#three-kinds-of-rna",
@@ -810,6 +810,20 @@
     "text": "Reading in Threes\n\nRNA has 4 bases, proteins are made of 20 amino acids\nHow many bases are needed to name one amino acid?\n\n\n\n\n\nLetters per “word”\nPossible words\n\n\n\n\n1\n4\n\n\n2\n16\n\n\n3\n64 → enough!\n\n\n\n\n\nA group of three bases is a codon.\n\n\nA nice mathematical argument (4 to the power n must be at least 20). Experiments in 1961 confirmed it: Crick and Brenner showed that the code is read in threes, and Nirenberg and Matthaei decoded the first codon (UUU = phenylalanine)."
   },
   {
+    "objectID": "sessions/05-central-dogma/slides.html#the-structure-of-an-amino-acid",
+    "href": "sessions/05-central-dogma/slides.html#the-structure-of-an-amino-acid",
+    "title": "From DNA to Protein",
+    "section": "The Structure of an Amino Acid",
+    "text": "The Structure of an Amino Acid\n\n\nAll 20 amino acids share the same backbone; only the side chain (R) changes\nR can be nonpolar (Leu), polar (Ser), acidic (Asp) or basic (Lys)\nA peptide bond joins the carboxyl group of one amino acid to the amino group of the next\n\n\nAsk: which part gives each amino acid its personality? The side chain. Link to sickle-cell disease later: glutamate (acidic) is replaced by valine (nonpolar). In glycine R is just a hydrogen atom. Proline is special: its side chain also bonds to the nitrogen. In the cell the groups are usually charged (NH3+ and COO-)."
+  },
+  {
+    "objectID": "sessions/05-central-dogma/slides.html#the-20-amino-acids-make-or-eat",
+    "href": "sessions/05-central-dogma/slides.html#the-20-amino-acids-make-or-eat",
+    "title": "From DNA to Protein",
+    "section": "The 20 Amino Acids: Make or Eat?",
+    "text": "The 20 Amino Acids: Make or Eat?\nIn humans:\n\n\nEssential (9)\nwe must eat them\n\n\n\nName\nCode\n\n\n\n\nHistidine\nHis (H)\n\n\nIsoleucine\nIle (I)\n\n\nLeucine\nLeu (L)\n\n\nLysine\nLys (K)\n\n\nMethionine\nMet (M)\n\n\nPhenylalanine\nPhe (F)\n\n\nThreonine\nThr (T)\n\n\nTryptophan\nTrp (W)\n\n\nValine\nVal (V)\n\n\n\n\nConditionally essential (6)\nsometimes we need more than we make\n\n\n\nName\nCode\n\n\n\n\nArginine\nArg (R)\n\n\nCysteine\nCys (C)\n\n\nGlutamine\nGln (Q)\n\n\nGlycine\nGly (G)\n\n\nProline\nPro (P)\n\n\nTyrosine\nTyr (Y)\n\n\n\n\nNon-essential (5)\nour body makes them\n\n\n\nName\nCode\n\n\n\n\nAlanine\nAla (A)\n\n\nAsparagine\nAsn (N)\n\n\nAspartic acid\nAsp (D)\n\n\nGlutamic acid\nGlu (E)\n\n\nSerine\nSer (S)\n\n\n\n\n\n“Non-essential” does not mean unimportant: all 20 are needed to build proteins. Conditionally essential: for example in premature babies, illness or severe stress; tyrosine is made from phenylalanine, so people with phenylketonuria must get it from food. Plants and many bacteria can make all 20. Complete protein sources (eggs, milk, meat, soy) contain all the essential ones; cereals plus legumes complement each other."
+  },
+  {
     "objectID": "sessions/05-central-dogma/slides.html#the-codon-chart",
     "href": "sessions/05-central-dogma/slides.html#the-codon-chart",
     "title": "From DNA to Protein",
@@ -856,7 +870,7 @@
     "href": "sessions/05-central-dogma/slides.html#activity-decode-the-secret-word",
     "title": "From DNA to Protein",
     "section": "Activity: Decode the Secret Word",
-    "text": "Activity: Decode the Secret Word\nWork in pairs. Transcribe, then translate, using the one-letter codes. Ignore the first M (start).\n\n\n\n\n\n\n\nPair\nDNA template strand (3’ → 5’)\n\n\n\n\nA\nTAC CCA CTC TTA CTT ACT\n\n\nB\nTAC GAC TAA AAG CTT ATC\n\n\nC\nTAC AGA ACA TAG CTT TTG ACG CTC ATT\n\n\n\n\nA: GENE · B: LIFE · C: SCIENCE\n\n\n5 to 8 minutes; the codon chart is on the worksheet, part E. A: AUG GGU GAG AAU GAA UGA. B: AUG CUG AUU UUC GAA UAG. C: AUG UCU UGU AUC GAA AAC UGC GAG UAA. Fast pairs invent their own word and swap with another pair (available letters: A C D E F G H I K L M N P Q R S T V W Y)."
+    "text": "Activity: Decode the Secret Word\nWork in pairs. Transcribe, then translate, using the one-letter codes. Ignore the first M (start).\n\n\n\n\n\n\n\nPair\nDNA template strand (3’ → 5’)\n\n\n\n\nA\nTAC CCA CTC TTA CTT ACT\n\n\nB\nTAC GAC TAA AAG CTT ATC\n\n\nC\nTAC AGA ACA TAG CTT TTG ACG CTC ATT\n\n\n\n\n\n\n\n\nAla (A)\nGCU GCC GCA GCG\n\n\nArg (R)\nCGU CGC CGA CGG AGA AGG\n\n\nAsn (N)\nAAU AAC\n\n\nAsp (D)\nGAU GAC\n\n\nCys (C)\nUGU UGC\n\n\nGln (Q)\nCAA CAG\n\n\nGlu (E)\nGAA GAG\n\n\n\n\n\n\n\n\nGly (G)\nGGU GGC GGA GGG\n\n\nHis (H)\nCAU CAC\n\n\nIle (I)\nAUU AUC AUA\n\n\nLeu (L)\nUUA UUG CUU CUC CUA CUG\n\n\nLys (K)\nAAA AAG\n\n\nMet (M)\nAUG\n\n\nPhe (F)\nUUU UUC\n\n\n\n\n\n\n\n\nPro (P)\nCCU CCC CCA CCG\n\n\nSer (S)\nUCU UCC UCA UCG AGU AGC\n\n\nThr (T)\nACU ACC ACA ACG\n\n\nTrp (W)\nUGG\n\n\nTyr (Y)\nUAU UAC\n\n\nVal (V)\nGUU GUC GUA GUG\n\n\nStop\nUAA UAG UGA\n\n\n\n\n\n\nA: GENE · B: LIFE · C: SCIENCE\n\n\n5 to 8 minutes; the table of mRNA codons is on the slide. A: AUG GGU GAG AAU GAA UGA. B: AUG CUG AUU UUC GAA UAG. C: AUG UCU UGU AUC GAA AAC UGC GAG UAA. Fast pairs invent their own word and swap with another pair (available letters: A C D E F G H I K L M N P Q R S T V W Y)."
   },
   {
     "objectID": "sessions/05-central-dogma/slides.html#when-one-letter-changes",
