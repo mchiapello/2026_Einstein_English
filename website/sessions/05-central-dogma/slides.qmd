@@ -471,6 +471,14 @@ The chain then **folds** into a 3D shape: the shape decides the job.
 Bacterial ribosomes are a bit different from ours, so several antibiotics (for example tetracyclines) can block them without blocking our own: a useful application of this knowledge.
 :::
 
+## From Chain to Functional Protein
+
+{{< video img/proteins.mp4 width="900" height="506" >}}
+
+::: {.notes}
+Short animation (10 seconds): the amino acid chain (**primary structure**) folds into helices and sheets (**secondary structure**), then into a 3D shape, and finally several chains can form a **functional protein**. Ask: what decides the final shape? The sequence of amino acids, that is, the DNA. Play it twice if needed.
+:::
+
 ## Protein Synthesis: Video
 
 {{< video https://www.youtube.com/watch?v=oefAI2x2CQM width="100%" height="520" >}}
@@ -546,33 +554,23 @@ Recall session 3: one copy protects against malaria. GAG to GAA: both code for g
 Reverse transcription was discovered in 1970 (Temin and Baltimore, Nobel Prize 1975). It does not contradict Crick's central dogma, which only forbids information leaving protein. A good example of how the popular version "DNA to RNA to protein" is a simplification. The mRNA vaccine work of Karikó and Weissman won the 2023 Nobel Prize.
 :::
 
-## The Language of Processes {.smaller}
+## How an mRNA Vaccine Works {.smaller}
 
-:::: {.columns}
-::: {.column width="50%"}
-Scientists describe processes with the **passive**: *be* + past participle.
+| Step | What happens |
+|---|---|
+| **1. Delivery** | the vaccine contains **mRNA** for one viral protein (the **spike protein**), wrapped in tiny **lipid nanoparticles** that carry it into our cells |
+| **2. Translation** | the cell's **ribosomes** read the mRNA and make the viral protein: only the **translation** step of the central dogma is needed |
+| **3. Immune response** | the immune system sees a **foreign protein** and makes **antibodies** and **memory cells** |
+| **4. Protection** | the mRNA is **broken down** in a few days; the memory cells stay, ready to fight the real virus |
 
-- DNA **is transcribed** into mRNA.
-- Introns **are removed**.
-- Amino acids **are joined** together.
+: {tbl-colwidths="[22,78]"}
+
+::: {.callout-note}
+**No change to our DNA:** the mRNA never enters the **nucleus**, and our cells do not normally copy RNA into DNA. The vaccine contains no virus, only the **recipe** for one protein.
 :::
-::: {.column width="50%"}
-**Rewrite in the passive:**
-
-1. The ribosome reads the mRNA.
-2. The tRNA brings an amino acid.
-3. A release factor frees the protein.
-
-::: {.fragment .ans}
-→ The mRNA **is read** by the ribosome.<br>
-→ An amino acid **is brought** by the tRNA.<br>
-→ The protein **is freed** by a release factor.
-:::
-:::
-::::
 
 ::: {.notes}
-Link to session 4: protocols use the imperative (instructions); descriptions of processes often use the passive, because what happens matters more than who does it.
+Connect to "A Recipe That Never Leaves the Library": the cell reads a recipe (mRNA) and cooks the dish (protein). Here the recipe comes from outside. Why is it safe? mRNA is fragile and short-lived (enzymes break it down), and ribosomes are in the cytoplasm, not in the nucleus. Karikó and Weissman changed one building block of the mRNA (pseudouridine instead of uridine) so that the body does not react too strongly to it: Nobel Prize in Physiology or Medicine 2023. First mRNA vaccines authorised against COVID-19 in 2020. Vocabulary: antibody = protein that recognises and binds a specific target; immune system = the body's defence; lipid = fat. Ask: what is the difference between a vaccine that gives us a protein and one that gives us the mRNA?
 :::
 
 ## Recap {.smaller}

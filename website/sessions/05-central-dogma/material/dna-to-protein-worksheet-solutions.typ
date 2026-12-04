@@ -86,9 +86,9 @@ Transcribe, then translate with the *one-letter* codes (in brackets). Ignore the
 Our pair: #h(4pt) A #h(10pt) B #h(10pt) C
 
 #grid(columns: (1.2cm, 1fr), row-gutter: 9pt,
-  [*A*], [#mono[TAC CCA CTC TTA CTT ACT] \ #text(fill: rgb("#2f6b1f"), weight: "bold")[mRNA AUG GGU GAG AAU GAA UGA → GENE]],
-  [*B*], [#mono[TAC GAC TAA AAG CTT ATC] \ #text(fill: rgb("#2f6b1f"), weight: "bold")[mRNA AUG CUG AUU UUC GAA UAG → LIFE]],
-  [*C*], [#mono[TAC AGA ACA TAG CTT TTG ACG CTC ATT] \ #text(fill: rgb("#2f6b1f"), weight: "bold")[mRNA AUG UCU UGU AUC GAA AAC UGC GAG UAA → SCIENCE]],
+  [*A*], [#mono[TAC ACG CTT GAA AAC ATC] \ #text(fill: rgb("#2f6b1f"), weight: "bold")[mRNA AUG UGC GAA CUU UUG UAG → CELL]],
+  [*B*], [#mono[TAC TGT GCG CGC TAA TGG ACT] \ #text(fill: rgb("#2f6b1f"), weight: "bold")[mRNA AUG ACA CGC GCG AUU ACC UGA → TRAIT]],
+  [*C*], [#mono[TAC TCA GGT GAG TAG ACA CTC ATT] \ #text(fill: rgb("#2f6b1f"), weight: "bold")[mRNA AUG AGU CCA CUC AUC UGU GAG UAA → SPLICE]],
 )
 #v(0.25em)
 mRNA: #line-space \

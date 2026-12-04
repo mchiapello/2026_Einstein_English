@@ -86,9 +86,9 @@ Transcribe, then translate with the *one-letter* codes (in brackets). Ignore the
 Our pair: #h(4pt) A #h(10pt) B #h(10pt) C
 
 #grid(columns: (1.2cm, 1fr), row-gutter: 9pt,
-  [*A*], [#mono[TAC CCA CTC TTA CTT ACT]],
-  [*B*], [#mono[TAC GAC TAA AAG CTT ATC]],
-  [*C*], [#mono[TAC AGA ACA TAG CTT TTG ACG CTC ATT]],
+  [*A*], [#mono[TAC ACG CTT GAA AAC ATC]],
+  [*B*], [#mono[TAC TGT GCG CGC TAA TGG ACT]],
+  [*C*], [#mono[TAC TCA GGT GAG TAG ACA CTC ATT]],
 )
 #v(0.25em)
 mRNA: #line-space \
