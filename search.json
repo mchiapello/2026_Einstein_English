@@ -859,6 +859,13 @@
     "text": "Three Steps Again\n\n\n\n\n\n\n\nStep\nWhat happens\n\n\n\n\n1. Initiation\nthe small ribosomal subunit binds the mRNA; the first tRNA (methionine) pairs with AUG; the large subunit joins\n\n\n2. Elongation\nthe ribosome moves codon by codon; tRNAs bring amino acids, which are linked into a polypeptide chain\n\n\n3. Termination\nat a stop codon no tRNA fits: a release factor frees the protein and the ribosome comes apart\n\n\n\nThe chain then folds into a 3D shape: the shape decides the job.\n\nBacterial ribosomes are a bit different from ours, so several antibiotics (for example tetracyclines) can block them without blocking our own: a useful application of this knowledge."
   },
   {
+    "objectID": "sessions/05-central-dogma/slides.html#from-chain-to-functional-protein",
+    "href": "sessions/05-central-dogma/slides.html#from-chain-to-functional-protein",
+    "title": "From DNA to Protein",
+    "section": "From Chain to Functional Protein",
+    "text": "From Chain to Functional Protein\n\n\nShort animation (10 seconds): the amino acid chain (primary structure) folds into helices and sheets (secondary structure), then into a 3D shape, and finally several chains can form a functional protein. Ask: what decides the final shape? The sequence of amino acids, that is, the DNA. Play it twice if needed."
+  },
+  {
     "objectID": "sessions/05-central-dogma/slides.html#protein-synthesis-video",
     "href": "sessions/05-central-dogma/slides.html#protein-synthesis-video",
     "title": "From DNA to Protein",
@@ -887,11 +894,11 @@
     "text": "Can Information Go Backwards?\n\nSome viruses, such as HIV, copy their RNA into DNA\nTheir enzyme is reverse transcriptase\nBut information never goes from protein back to DNA or RNA\n\n\n\n\n\n\n\nNote\n\n\nmRNA vaccines give our cells a temporary message: our ribosomes make a viral protein, and the immune system learns to recognise it. The mRNA does not change our DNA.\n\n\n\n\nReverse transcription was discovered in 1970 (Temin and Baltimore, Nobel Prize 1975). It does not contradict Crick’s central dogma, which only forbids information leaving protein. A good example of how the popular version “DNA to RNA to protein” is a simplification. The mRNA vaccine work of Karikó and Weissman won the 2023 Nobel Prize."
   },
   {
-    "objectID": "sessions/05-central-dogma/slides.html#the-language-of-processes",
-    "href": "sessions/05-central-dogma/slides.html#the-language-of-processes",
+    "objectID": "sessions/05-central-dogma/slides.html#how-an-mrna-vaccine-works",
+    "href": "sessions/05-central-dogma/slides.html#how-an-mrna-vaccine-works",
     "title": "From DNA to Protein",
-    "section": "The Language of Processes",
-    "text": "The Language of Processes\n\n\nScientists describe processes with the passive: be + past participle.\n\nDNA is transcribed into mRNA.\nIntrons are removed.\nAmino acids are joined together.\n\n\nRewrite in the passive:\n\nThe ribosome reads the mRNA.\nThe tRNA brings an amino acid.\nA release factor frees the protein.\n\n\n→ The mRNA is read by the ribosome. → An amino acid is brought by the tRNA. → The protein is freed by a release factor.\n\n\n\nLink to session 4: protocols use the imperative (instructions); descriptions of processes often use the passive, because what happens matters more than who does it."
+    "section": "How an mRNA Vaccine Works",
+    "text": "How an mRNA Vaccine Works\n\n\n\n\n\n\n\nStep\nWhat happens\n\n\n\n\n1. Delivery\nthe vaccine contains mRNA for one viral protein (the spike protein), wrapped in tiny lipid nanoparticles that carry it into our cells\n\n\n2. Translation\nthe cell’s ribosomes read the mRNA and make the viral protein: only the translation step of the central dogma is needed\n\n\n3. Immune response\nthe immune system sees a foreign protein and makes antibodies and memory cells\n\n\n4. Protection\nthe mRNA is broken down in a few days; the memory cells stay, ready to fight the real virus\n\n\n\n\n\n\n\n\n\nNote\n\n\nNo change to our DNA: the mRNA never enters the nucleus, and our cells do not normally copy RNA into DNA. The vaccine contains no virus, only the recipe for one protein.\n\n\n\n\nConnect to “A Recipe That Never Leaves the Library”: the cell reads a recipe (mRNA) and cooks the dish (protein). Here the recipe comes from outside. Why is it safe? mRNA is fragile and short-lived (enzymes break it down), and ribosomes are in the cytoplasm, not in the nucleus. Karikó and Weissman changed one building block of the mRNA (pseudouridine instead of uridine) so that the body does not react too strongly to it: Nobel Prize in Physiology or Medicine 2023. First mRNA vaccines authorised against COVID-19 in 2020. Vocabulary: antibody = protein that recognises and binds a specific target; immune system = the body’s defence; lipid = fat. Ask: what is the difference between a vaccine that gives us a protein and one that gives us the mRNA?"
   },
   {
     "objectID": "sessions/05-central-dogma/slides.html#recap",
