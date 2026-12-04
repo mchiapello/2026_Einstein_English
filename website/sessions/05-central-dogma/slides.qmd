@@ -558,7 +558,7 @@ Reverse transcription was discovered in 1970 (Temin and Baltimore, Nobel Prize 1
 
 | Step | What happens |
 |---|---|
-| **1. Delivery** | the vaccine contains **mRNA** for one viral protein (the **spike protein**), wrapped in tiny **lipid nanoparticles** that carry it into our cells |
+| **1. Delivery** | the vaccine contains **mRNA** for one **harmless** viral protein (the **spike protein**), wrapped in tiny **lipid nanoparticles** that carry it into our cells |
 | **2. Translation** | the cell's **ribosomes** read the mRNA and make the viral protein: only the **translation** step of the central dogma is needed |
 | **3. Immune response** | the immune system sees a **foreign protein** and makes **antibodies** and **memory cells** |
 | **4. Protection** | the mRNA is **broken down** in a few days; the memory cells stay, ready to fight the real virus |
@@ -566,11 +566,11 @@ Reverse transcription was discovered in 1970 (Temin and Baltimore, Nobel Prize 1
 : {tbl-colwidths="[22,78]"}
 
 ::: {.callout-note}
-**No change to our DNA:** the mRNA never enters the **nucleus**, and our cells do not normally copy RNA into DNA. The vaccine contains no virus, only the **recipe** for one protein.
+**No change to our DNA:** the mRNA never enters the **nucleus**, and our cells do not normally copy RNA into DNA. The vaccine contains no virus, only the **recipe** for one protein. This protein is **not harmful**: alone it cannot cause the disease.
 :::
 
 ::: {.notes}
-Connect to "A Recipe That Never Leaves the Library": the cell reads a recipe (mRNA) and cooks the dish (protein). Here the recipe comes from outside. Why is it safe? mRNA is fragile and short-lived (enzymes break it down), and ribosomes are in the cytoplasm, not in the nucleus. Karikó and Weissman changed one building block of the mRNA (pseudouridine instead of uridine) so that the body does not react too strongly to it: Nobel Prize in Physiology or Medicine 2023. First mRNA vaccines authorised against COVID-19 in 2020. Vocabulary: antibody = protein that recognises and binds a specific target; immune system = the body's defence; lipid = fat. Ask: what is the difference between a vaccine that gives us a protein and one that gives us the mRNA?
+Connect to "A Recipe That Never Leaves the Library": the cell reads a recipe (mRNA) and cooks the dish (protein). Here the recipe comes from outside. Why is it safe? mRNA is fragile and short-lived (enzymes break it down), and ribosomes are in the cytoplasm, not in the nucleus. Karikó and Weissman changed one building block of the mRNA (pseudouridine instead of uridine) so that the body does not react too strongly to it: Nobel Prize in Physiology or Medicine 2023. First mRNA vaccines authorised against COVID-19 in 2020. Vocabulary: antibody = protein that recognises and binds a specific target; immune system = the body's defence; lipid = fat. The viral protein alone cannot infect cells or make copies of the virus: it is only a "face" of the virus that the immune system learns to recognise. Ask: what is the difference between a vaccine that gives us a protein and one that gives us the mRNA?
 :::
 
 ## Recap {.smaller}
