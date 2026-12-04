@@ -162,8 +162,12 @@
 .reveal .ans { color: #2f6b1f; font-weight: 700; }
 .reveal .seq { font-family: monospace; font-size: 1.15em; letter-spacing: 0.08em; white-space: nowrap; }
 .reveal .codons { border-collapse: collapse; margin: 0 auto; font-size: 19px; line-height: 1.15; }
-.reveal .codons th, .reveal .codons td { border: 2px solid #1d5c9c; padding: 2px 12px; text-align: left; vertical-align: middle; }
-.reveal .codons th { background: #1d5c9c; color: #fff; text-align: center; }
+.reveal .codons th, .reveal .codons td { border: 2px solid #1d5c9c; padding: 1px 8px; text-align: left; vertical-align: middle; white-space: nowrap; }
+.reveal .codons th, .reveal .codons td[data-quarto-table-cell-role="th"] { background: #1d5c9c; color: #fff; font-weight: 700; text-align: center; width: 9%; }
+.reveal .codons tbody tr:last-child td, .reveal .codons tbody tr:last-child th { border-bottom: 2px solid #1d5c9c !important; }
+.reveal .codons td { border-top: 1px solid #8fb0d3; border-bottom: 1px solid #8fb0d3; }
+.reveal .codons tr.blk td, .reveal .codons tr.blk th { border-top: 2px solid #1d5c9c !important; }
+.reveal .codons td[data-quarto-table-cell-role="th"] { border-top: 1px solid rgba(255,255,255,0.55); border-bottom: 1px solid rgba(255,255,255,0.55); }
 .reveal .codons .start { color: #2f6b1f; font-weight: 700; }
 .reveal .codons .stop { color: #c1121f; font-weight: 700; }
 </style>
@@ -902,17 +906,11 @@ our body <strong>makes</strong> them</p>
 <section id="the-codon-chart" class="slide level2 smaller">
 <h2>The Codon Chart</h2>
 <table class="codons caption-top" data-quarto-postprocess="true">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <tbody>
 <tr class="odd">
 <td rowspan="2" data-quarto-table-cell-role="th">1st base</td>
 <td colspan="4" data-quarto-table-cell-role="th">2nd base</td>
+<td rowspan="2" data-quarto-table-cell-role="th">3rd base</td>
 </tr>
 <tr class="even">
 <td data-quarto-table-cell-role="th">U</td>
@@ -920,86 +918,124 @@ our body <strong>makes</strong> them</p>
 <td data-quarto-table-cell-role="th">A</td>
 <td data-quarto-table-cell-role="th">G</td>
 </tr>
-<tr class="odd">
+<tr class="blk odd">
+<td rowspan="4" data-quarto-table-cell-role="th">U</td>
+<td>UUU Phe (F)</td>
+<td>UCU Ser (S)</td>
+<td>UAU Tyr (Y)</td>
+<td>UGU Cys (C)</td>
 <td data-quarto-table-cell-role="th">U</td>
-<td>UUU Phe (F)<br>
-UUC Phe (F)<br>
-UUA Leu (L)<br>
-UUG Leu (L)</td>
-<td>UCU Ser (S)<br>
-UCC Ser (S)<br>
-UCA Ser (S)<br>
-UCG Ser (S)</td>
-<td>UAU Tyr (Y)<br>
-UAC Tyr (Y)<br>
-<span class="stop">UAA stop</span><br>
-<span class="stop">UAG stop</span></td>
-<td>UGU Cys (C)<br>
-UGC Cys (C)<br>
-<span class="stop">UGA stop</span><br>
-UGG Trp (W)</td>
 </tr>
 <tr class="even">
+<td>UUC Phe (F)</td>
+<td>UCC Ser (S)</td>
+<td>UAC Tyr (Y)</td>
+<td>UGC Cys (C)</td>
 <td data-quarto-table-cell-role="th">C</td>
-<td>CUU Leu (L)<br>
-CUC Leu (L)<br>
-CUA Leu (L)<br>
-CUG Leu (L)</td>
-<td>CCU Pro (P)<br>
-CCC Pro (P)<br>
-CCA Pro (P)<br>
-CCG Pro (P)</td>
-<td>CAU His (H)<br>
-CAC His (H)<br>
-CAA Gln (Q)<br>
-CAG Gln (Q)</td>
-<td>CGU Arg (R)<br>
-CGC Arg (R)<br>
-CGA Arg (R)<br>
-CGG Arg (R)</td>
 </tr>
 <tr class="odd">
+<td>UUA Leu (L)</td>
+<td>UCA Ser (S)</td>
+<td><span class="stop">UAA stop</span></td>
+<td><span class="stop">UGA stop</span></td>
 <td data-quarto-table-cell-role="th">A</td>
-<td>AUU Ile (I)<br>
-AUC Ile (I)<br>
-AUA Ile (I)<br>
-<span class="start">AUG Met (M) start</span></td>
-<td>ACU Thr (T)<br>
-ACC Thr (T)<br>
-ACA Thr (T)<br>
-ACG Thr (T)</td>
-<td>AAU Asn (N)<br>
-AAC Asn (N)<br>
-AAA Lys (K)<br>
-AAG Lys (K)</td>
-<td>AGU Ser (S)<br>
-AGC Ser (S)<br>
-AGA Arg (R)<br>
-AGG Arg (R)</td>
 </tr>
 <tr class="even">
+<td>UUG Leu (L)</td>
+<td>UCG Ser (S)</td>
+<td><span class="stop">UAG stop</span></td>
+<td>UGG Trp (W)</td>
 <td data-quarto-table-cell-role="th">G</td>
-<td>GUU Val (V)<br>
-GUC Val (V)<br>
-GUA Val (V)<br>
-GUG Val (V)</td>
-<td>GCU Ala (A)<br>
-GCC Ala (A)<br>
-GCA Ala (A)<br>
-GCG Ala (A)</td>
-<td>GAU Asp (D)<br>
-GAC Asp (D)<br>
-GAA Glu (E)<br>
-GAG Glu (E)</td>
-<td>GGU Gly (G)<br>
-GGC Gly (G)<br>
-GGA Gly (G)<br>
-GGG Gly (G)</td>
+</tr>
+<tr class="blk odd">
+<td rowspan="4" data-quarto-table-cell-role="th">C</td>
+<td>CUU Leu (L)</td>
+<td>CCU Pro (P)</td>
+<td>CAU His (H)</td>
+<td>CGU Arg (R)</td>
+<td data-quarto-table-cell-role="th">U</td>
+</tr>
+<tr class="even">
+<td>CUC Leu (L)</td>
+<td>CCC Pro (P)</td>
+<td>CAC His (H)</td>
+<td>CGC Arg (R)</td>
+<td data-quarto-table-cell-role="th">C</td>
+</tr>
+<tr class="odd">
+<td>CUA Leu (L)</td>
+<td>CCA Pro (P)</td>
+<td>CAA Gln (Q)</td>
+<td>CGA Arg (R)</td>
+<td data-quarto-table-cell-role="th">A</td>
+</tr>
+<tr class="even">
+<td>CUG Leu (L)</td>
+<td>CCG Pro (P)</td>
+<td>CAG Gln (Q)</td>
+<td>CGG Arg (R)</td>
+<td data-quarto-table-cell-role="th">G</td>
+</tr>
+<tr class="blk odd">
+<td rowspan="4" data-quarto-table-cell-role="th">A</td>
+<td>AUU Ile (I)</td>
+<td>ACU Thr (T)</td>
+<td>AAU Asn (N)</td>
+<td>AGU Ser (S)</td>
+<td data-quarto-table-cell-role="th">U</td>
+</tr>
+<tr class="even">
+<td>AUC Ile (I)</td>
+<td>ACC Thr (T)</td>
+<td>AAC Asn (N)</td>
+<td>AGC Ser (S)</td>
+<td data-quarto-table-cell-role="th">C</td>
+</tr>
+<tr class="odd">
+<td>AUA Ile (I)</td>
+<td>ACA Thr (T)</td>
+<td>AAA Lys (K)</td>
+<td>AGA Arg (R)</td>
+<td data-quarto-table-cell-role="th">A</td>
+</tr>
+<tr class="even">
+<td><span class="start">AUG Met (M) start</span></td>
+<td>ACG Thr (T)</td>
+<td>AAG Lys (K)</td>
+<td>AGG Arg (R)</td>
+<td data-quarto-table-cell-role="th">G</td>
+</tr>
+<tr class="blk odd">
+<td rowspan="4" data-quarto-table-cell-role="th">G</td>
+<td>GUU Val (V)</td>
+<td>GCU Ala (A)</td>
+<td>GAU Asp (D)</td>
+<td>GGU Gly (G)</td>
+<td data-quarto-table-cell-role="th">U</td>
+</tr>
+<tr class="even">
+<td>GUC Val (V)</td>
+<td>GCC Ala (A)</td>
+<td>GAC Asp (D)</td>
+<td>GGC Gly (G)</td>
+<td data-quarto-table-cell-role="th">C</td>
+</tr>
+<tr class="odd">
+<td>GUA Val (V)</td>
+<td>GCA Ala (A)</td>
+<td>GAA Glu (E)</td>
+<td>GGA Gly (G)</td>
+<td data-quarto-table-cell-role="th">A</td>
+</tr>
+<tr class="even">
+<td>GUG Val (V)</td>
+<td>GCG Ala (A)</td>
+<td>GAG Glu (E)</td>
+<td>GGG Gly (G)</td>
+<td data-quarto-table-cell-role="th">G</td>
 </tr>
 </tbody>
 </table>
-
-<div style="text-align:center; font-size:18px;">3rd base: the last letter of each codon</div>
 <aside class="notes">
 <p>How to read it: first base = row, second base = column, third base = line inside the box. Practise: AUG (Met, start), GGC (Gly), UGG (Trp), UAA (stop). The single letter in brackets is the one-letter code used by scientists; it is needed for the activity.</p>
 <style type="text/css">
