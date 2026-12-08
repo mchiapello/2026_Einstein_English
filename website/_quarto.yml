@@ -30,10 +30,6 @@ website:
           - sessions/04-dna-extraction/index.qmd
           - sessions/05-central-dogma/index.qmd
           - sessions/06-biotech-I/index.qmd
-          - sessions/07-bioinformatics/index.qmd
-          - sessions/08-forensic-dna/index.qmd
-          - sessions/09-life-on-earth/index.qmd
-          - sessions/10-weird-plants/index.qmd
       - quizzes.qmd
   page-footer:
     center: "Liceo Scientifico \"A. Einstein\" — Scientific English course"
