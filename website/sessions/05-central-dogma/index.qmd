@@ -60,3 +60,4 @@ The **central dogma** of molecular biology describes how genetic information flo
 ## Classroom Material
 
 - [Worksheet: From DNA to Protein (PDF)](material/dna-to-protein-worksheet.pdf)
+- [Exercise: Protein Synthesis Practice (PDF)](material/protein-synthesis-practice.pdf)

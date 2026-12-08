@@ -63,3 +63,4 @@ Biotechnology uses a small set of tools to work with DNA. **PCR** makes millions
 ## Classroom Material
 
 - [Worksheet: The DNA Toolbox (PDF)](material/dna-toolbox-worksheet.pdf)
+- [Exercise: miniPCR – PCR Basics (PDF)](material/minipcr-pcr-basics-worksheet.pdf)
