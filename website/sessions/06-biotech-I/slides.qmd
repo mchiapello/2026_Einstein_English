@@ -459,6 +459,14 @@ The idea was born in 1997 over a drink at the Panton Arms pub in Cambridge (pict
 Follow the picture: DNA is cut into fragments, adaptors are added, the fragments stick to a glass slide (flow cell), each one is copied into a small cluster (by a kind of PCR!), then in every cycle the polymerase adds ONE coloured base, a camera takes a photo, and the colour is removed. The colour of each cluster in each photo = the next base.
 :::
 
+## Sequencing by Synthesis: Video
+
+{{< video https://www.youtube.com/watch?v=fCd6B5HRaZ8 width="100%" height="520" >}}
+
+::: {.notes}
+Illumina, "Overview of Illumina Sequencing by Synthesis Workflow" (official company animation). The language is technical: play it after the picture on the previous slide, and pause at each stage. Before playing, give a listening task: find the three steps (1. library preparation: cut the DNA and add adaptors; 2. cluster generation: each fragment is copied many times on the flow cell; 3. sequencing: one coloured base per cycle, a photo, then the colour is removed). Ask: which step is like PCR? Which is like Sanger (coloured, blocked nucleotides)?
+:::
+
 ## The Cost of a Human Genome
 
 | | Human Genome Project | Today |
