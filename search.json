@@ -2019,6 +2019,13 @@
     "text": "Sequencing by Synthesis\n\n\nFollow the picture: DNA is cut into fragments, adaptors are added, the fragments stick to a glass slide (flow cell), each one is copied into a small cluster (by a kind of PCR!), then in every cycle the polymerase adds ONE coloured base, a camera takes a photo, and the colour is removed. The colour of each cluster in each photo = the next base."
   },
   {
+    "objectID": "sessions/06-biotech-I/slides.html#sequencing-by-synthesis-video",
+    "href": "sessions/06-biotech-I/slides.html#sequencing-by-synthesis-video",
+    "title": "Biotech I: The DNA Toolbox",
+    "section": "Sequencing by Synthesis: Video",
+    "text": "Sequencing by Synthesis: Video\n\n\nIllumina, “Overview of Illumina Sequencing by Synthesis Workflow” (official company animation). The language is technical: play it after the picture on the previous slide, and pause at each stage. Before playing, give a listening task: find the three steps (1. library preparation: cut the DNA and add adaptors; 2. cluster generation: each fragment is copied many times on the flow cell; 3. sequencing: one coloured base per cycle, a photo, then the colour is removed). Ask: which step is like PCR? Which is like Sanger (coloured, blocked nucleotides)?"
+  },
+  {
     "objectID": "sessions/06-biotech-I/slides.html#the-cost-of-a-human-genome",
     "href": "sessions/06-biotech-I/slides.html#the-cost-of-a-human-genome",
     "title": "Biotech I: The DNA Toolbox",
