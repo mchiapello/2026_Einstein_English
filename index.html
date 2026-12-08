@@ -189,20 +189,35 @@ ul.task-list li input[type="checkbox"] {
   </div>
 </li>
           <li class="sidebar-item">
- <span class="menu-text">6. Biotech I</span>
-  </li>
+  <div class="sidebar-item-container"> 
+  <a href="./sessions/06-biotech-I/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Biotech I: The DNA Toolbox</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
- <span class="menu-text">7. Bioinformatics</span>
-  </li>
+  <div class="sidebar-item-container"> 
+  <a href="./sessions/07-bioinformatics/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bioinformatics</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
- <span class="menu-text">8. Forensic DNA</span>
-  </li>
+  <div class="sidebar-item-container"> 
+  <a href="./sessions/08-forensic-dna/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Forensic DNA</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
- <span class="menu-text">9. Life on Earth</span>
-  </li>
+  <div class="sidebar-item-container"> 
+  <a href="./sessions/09-life-on-earth/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Life on Earth</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
- <span class="menu-text">10. Weird Plants</span>
-  </li>
+  <div class="sidebar-item-container"> 
+  <a href="./sessions/10-weird-plants/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Weird Plants</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item">
@@ -326,7 +341,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/mchiapello\.github\.io\/2026_Einstein_English\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
