@@ -1,5 +1,5 @@
 ---
-title: "Biotech I"
+title: "Biotech I: The DNA Toolbox"
 subtitle: "Session 6 — Scientific English"
 format:
   revealjs:
@@ -12,215 +12,782 @@ format:
 
 ## Warm-up: Review of Session 5 — Live Quiz {.center}
 
-Start of class: scan the QR code on the [session 5 material page](../05-central-dogma/index.qmd) to join the live quiz on the previous lesson.
+:::: {.columns}
+::: {.column width="45%"}
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=https://forms.gle/sxpCFdghw69K1DR9A" alt="QR code to join the live quiz" width="380" height="380" style="display:block; margin:0 auto;">
+:::
+::: {.column width="55%"}
+Scan the QR code to join the live quiz on **From DNA to Protein** (10 questions).
+
+[Open the quiz](https://forms.gle/sxpCFdghw69K1DR9A)
+:::
+::::
 
 ::: {.notes}
 Every lesson starts with an assessment of the previous class. Display the QR code, run the quiz, then discuss the answers before moving on.
 :::
 
-## Biotech I {.center}
+## Session 5 Worksheet: Let's Correct It {.center .smaller}
 
-Explore how biotechnology tools use DNA to solve real-world problems
+<style>
+.reveal .ans { color: #2f6b1f; font-weight: 700; }
+.reveal .seq { font-family: monospace; font-size: 1.1em; letter-spacing: 0.06em; white-space: nowrap; }
+</style>
+
+:::: {.columns}
+::: {.column width="40%"}
+![](../05-central-dogma/img/worksheet-preview.png){width="100%"}
+:::
+::: {.column width="60%"}
+Take out your worksheet **From DNA to Protein** and a pen of a different colour.
+
+1. **True or False** (1–5)
+2. **Matching** (1–8)
+3. **The language of processes**: the passive
+4. **Transcribe and translate**
+5. **Decode the secret word**
+6. **Think like a scientist**
+:::
+::::
 
 ::: {.notes}
-Welcome to the session on Biotech I. This is an important topic in biology and science. Throughout this session, we'll explore key concepts, look at real-world examples, and think about why this matters.
+Students mark their own answers with a different colour pen. Ask a student to say the answer and WHY before revealing it. Answer key: material/dna-to-protein-worksheet-solutions.pdf in session 5.
 :::
 
-## Slide 2
+## Worksheet — True or False {.smaller}
 
+| # | Statement | Answer |
+|---|---|---|
+| 1 | Transcription takes place on the ribosome. | [False → in the **nucleus**; translation is on the ribosome]{.fragment .ans} |
+| 2 | RNA contains uracil instead of thymine. | [True]{.fragment .ans} |
+| 3 | During splicing, exons are removed from the pre-mRNA. | [False → **introns** are removed; exons are joined]{.fragment .ans} |
+| 4 | A codon is a group of three bases. | [True]{.fragment .ans} |
+| 5 | Each amino acid has only one codon. | [False → most amino acids have **several** codons]{.fragment .ans} |
 
-![](img/slide02_img0.png){width="70%" fig-align="center"}
+: {tbl-colwidths="[5,48,47]"}
 
-## Slide 3
+## Worksheet — Matching {.smaller}
 
-- Understanding DNA is of paramount importance for several reasons:
-- Basis of Life: DNA is the fundamental building block of life
-Genetic Information: DNA encodes the genetic information that determines an organism's traits.
-Medical Advances: Knowledge of DNA has led to breakthroughs in medicine
-Evolutionary Studies: DNA provides crucial evidence for understanding evolutionary relationships among species.
+| # | Term | Answer |
+|---|---|---|
+| 1 | promoter | [**f** — the DNA sequence where transcription starts]{.fragment .ans} |
+| 2 | RNA polymerase | [**d** — the enzyme that builds mRNA]{.fragment .ans} |
+| 3 | intron | [**c** — a part of a gene that is cut out of the mRNA]{.fragment .ans} |
+| 4 | exon | [**h** — a part of a gene that stays in the mature mRNA]{.fragment .ans} |
+| 5 | codon | [**g** — three bases of the mRNA that mean one amino acid or stop]{.fragment .ans} |
+| 6 | anticodon | [**b** — three bases of a tRNA that pair with the mRNA]{.fragment .ans} |
+| 7 | ribosome | [**e** — the cell structure where proteins are made]{.fragment .ans} |
+| 8 | amino acid | [**a** — the building block of a protein]{.fragment .ans} |
 
-## Slide 4
+: {tbl-colwidths="[6,26,68]"}
 
-- Understanding DNA is of paramount importance for several reasons:
-- Forensic Science: DNA profiling is a powerful tool in forensic investigations
-Biotechnology and Agriculture: DNA technologies are extensively used in biotechnology for genetic engineering
-Drug Development: Understanding DNA is crucial in drug discovery and development.
+## Worksheet — The Passive {.smaller}
 
-## Slide 5
+*be* + past participle
 
-- Understanding DNA is of paramount importance for several reasons:
-- Environmental Studies: DNA analysis is employed in environmental studies to assess biodiversity, identify species, and monitor ecosystems
-Disease Research: Many diseases have a genetic component
+a. The cell removes the introns.\
+[→ The introns **are removed** (by the cell).]{.fragment .ans}
 
-## Slide 6
+b. The ribosome joins the amino acids.\
+[→ The amino acids **are joined** by the ribosome.]{.fragment .ans}
 
-- Polymerase Chain Reaction (PCR)
-DNA Sequencing
-- Overview
+c. The mRNA carries the message to the cytoplasm.\
+[→ The message **is carried** to the cytoplasm by the mRNA.]{.fragment .ans}
 
-## Slide 7
+::: {.notes}
+Scientific texts often use the passive because the process is more important than who does it. You will meet it again today: "the DNA is copied", "the fragments are separated".
+:::
 
-- Polymerase Chain Reaction (PCR)
+## Worksheet — Transcribe, Translate, Decode {.smaller}
 
-## Slide 8
+**D.** Template [3'– TAC AAA CCG TTC GGA ATT –5']{.seq}
 
-- Kary Mullis
-- Mullis practiced clandestine chemistry throughout his graduate studies, specializing in the synthesis of LSD
-Mullis publicly recounted his belief in various paranormal activities and his direct participation in some of them
+- mRNA: [AUG UUU GGC AAG CCU UAA]{.seq .fragment .ans}
+- Coding strand: [ATG TTT GGC AAG CCT TAA]{.seq .fragment .ans}
+- Protein: [Met – Phe – Gly – Lys – Pro – stop]{.fragment .ans}
 
-## Slide 9
+**E.** Secret words: [A: **CELL** · B: **TRAIT** · C: **SPLICE**]{.fragment .ans}
 
+**F.** GAA → GAG or GAA → UAA: which is worse?
 
-## Slide 10
+::: {.fragment .ans}
+**GAA → UAA**: UAA is a **stop** codon, so the protein is too short. GAA → GAG is **silent** (both mean Glu).
+:::
 
+::: {.notes}
+E mRNAs. A: AUG UGC GAA CUU UUG UAG. B: AUG ACA CGC GCG AUU ACC UGA. C: AUG AGU CCA CUC AUC UGU GAG UAA. A mutation that creates a stop codon early in a gene is called a nonsense mutation.
+:::
 
-## Slide 11
+# Today: The DNA Toolbox {background-color="#1d5c9c"}
 
-- Gel Electrophoresis 
-DNA's Race Track
+::: {.notes}
+Hook: in 2020 the whole world was tested for SARS-CoV-2 with PCR, a technique invented by a surfer-chemist while driving at night. Ask: who has had a PCR test? What do you think the machine was looking for? Return to the question at the end of part 1.
+:::
 
-## Slide 12
+## Why Should We Study DNA?
 
-- Gel Electrophoresis
-- Gel electrophoresis is a technique used to separate DNA fragments by size.
-It's like a race where DNA fragments run through a gel, with the smallest fragments moving the fastest.
-This allows us to "see" the different sizes of DNA and compare them.
+:::: {.columns}
+::: {.column width="50%"}
+- **Medicine**: diagnosing and treating diseases
+- **Forensic science**: identifying people from a tiny sample
+- **Agriculture**: better and stronger crops
+:::
+::: {.column width="50%"}
+- **Drugs**: making medicines such as **insulin**
+- **Environment**: finding species from DNA in water or soil
+- **Evolution**: how species are related
+:::
+::::
 
-![](img/slide12_img0.png){width="70%" fig-align="center"}
+::: {.callout-tip}
+**Think (1 minute, in pairs):** to do any of this, what do scientists need to be able to do with DNA?
+:::
 
-## Slide 13
+::: {.notes}
+Collect ideas on the board. Guide students to the four verbs of today: copy, sort, read, cut and paste.
+:::
 
-- How Does it Work?
-- DNA samples are loaded into wells (small holes) in a gel.
-An electric current is applied, and the negatively charged DNA moves towards the positive electrode.
+## Four Tools for Four Jobs
 
-![](img/slide13_img0.png){width="70%" fig-align="center"}
+| Job | Tool |
+|---|---|
+| **Copy** a piece of DNA millions of times | **PCR** |
+| **Sort** DNA pieces by size | **Gel electrophoresis** |
+| **Read** the sequence of bases | **DNA sequencing** |
+| **Cut and paste** genes | **Recombinant DNA** and **CRISPR** |
 
-## Slide 14
+: {tbl-colwidths="[55,45]"}
 
-- How Does it Work?
-- Smaller DNA fragments move faster and farther through the gel, while larger fragments move slower.
-This creates a pattern of bands, with each band representing a different size of DNA.
+::: {.callout-note}
+Many of these tools were **borrowed from bacteria**. Look for them today!
+:::
 
-![](img/slide14_img0.png){width="70%" fig-align="center"}
+::: {.notes}
+Taq polymerase (a bacterium from hot springs), restriction enzymes (bacteria use them to cut viral DNA), plasmids (bacterial DNA rings) and Cas9 (a bacterial immune system). Ask students to raise a hand each time a bacterium appears.
+:::
 
-## Slide 15
+# 1. PCR: The DNA Photocopier {background-color="#1d5c9c"}
 
-- The Gel: A Molecular Sieve
-- The gel is made of a special substance called agarose.   
-Agarose is a natural polymer derived from seaweed.   
-It forms a porous matrix, like a sponge, with tiny holes and channels.   
-These pores allow DNA fragments to move through the gel, but the smaller fragments navigate the maze faster!
+## The Problem: Too Little DNA
 
-## Slide 16
+- A crime scene: one hair. A patient: a few viruses in a swab.
+- There is **too little DNA** to study.
 
-- PCR Exercises
+::: {.fragment}
+**PCR** (Polymerase Chain Reaction) makes **millions of copies** of one chosen piece of DNA, in a few hours.
+:::
 
-## Slide 17
+::: {.notes}
+PCR does not copy the whole genome: only the piece between two primers. That is why it is so useful: it "zooms in" on one gene or one virus.
+:::
 
-- DNA Sequencing
+## Kary Mullis
 
-## Slide 18
+:::: {.columns}
+::: {.column width="35%"}
+![](img/slide08_img0.jpg){width="100%"}
+:::
+::: {.column width="65%"}
+- American chemist (1944–2019)
+- **1983**: the idea came to him while **driving at night** in California
+- **1993**: Nobel Prize in Chemistry
+- A famous **surfer** and an unusual, often controversial, character
+:::
+::::
 
-- Nobel Prize for determining the base sequence of nucleic acids awarded to Frederick Sanger
-- Frederick Sanger
-- Frederick Sanger won the Nobel Prize in chemistry twice, the first time in 1958 and again in 1980
+::: {.notes}
+Mullis wrote an autobiography, "Dancing Naked in the Mind Field" (Italian: "Ballando nudi nel campo della mente"). He also held strange views outside his field: a reminder that a great discovery does not make someone an expert on everything. Link to session 2: science is checked by evidence, not by authority.
+:::
 
-![](img/slide18_img0.png){width="70%" fig-align="center"}
+## The Recipe for PCR {.smaller}
 
-## Slide 19
+| Ingredient | Its role |
+|---|---|
+| **Template DNA** | the DNA that contains the piece we want to copy |
+| **Primers** | two short pieces of DNA (about 20 bases) that mark the **start** and the **end** of the piece |
+| **Taq polymerase** | the enzyme that builds the new DNA strands; it survives high temperatures |
+| **Nucleotides** (A, T, G, C) | the building blocks of the new strands |
+| **Buffer** | a salty liquid that keeps the right conditions for the enzyme |
 
+: {tbl-colwidths="[25,75]"}
 
-![](img/slide19_img0.png){width="70%" fig-align="center"}
+::: {.callout-note}
+**Taq** comes from *Thermus aquaticus*, a bacterium that lives in **hot springs** in Yellowstone Park (USA).
+:::
 
-## Slide 20
+::: {.notes}
+Link to session 3: DNA polymerase needs a primer to start, and builds 5' to 3'. A normal polymerase would be destroyed at 95 °C; Taq is not. Bacterium number 1 of today!
+:::
 
+## Three Steps, Three Temperatures
 
-![](img/slide20_img0.png){width="70%" fig-align="center"}
+![](img/pcr-cycle.svg){width="95%" fig-align="center" fig-alt="PCR cycle: denaturation at 95 degrees separates the strands; annealing at about 55 degrees lets the primers stick; extension at 72 degrees, Taq polymerase builds the new strands. Repeat 30 times."}
 
-## Slide 21
+::: {.notes}
+A machine called a thermal cycler changes the temperature automatically. One cycle takes a few minutes; 30 cycles take about 1–2 hours. Vocabulary: to denature = to separate the strands; to anneal = to stick together; to extend = to make longer.
+:::
 
-- Shankar Balasubramanian and David Klenerman
-- Sequencing by synthesis
+## Doubling Every Cycle
 
-![](img/slide21_img0.png){width="70%" fig-align="center"}
+| Cycle | 1 | 2 | 3 | 4 | 5 | 10 | 20 | 30 |
+|---|---|---|---|---|---|---|---|---|
+| Copies | 2 | 4 | 8 | [16]{.fragment .ans} | [32]{.fragment .ans} | [1,024]{.fragment .ans} | [≈ 1 million]{.fragment .ans} | [≈ 1 billion]{.fragment .ans} |
 
-## Slide 22
+::: {.callout-tip}
+**Think:** is it a straight line or a curve? Copies after *n* cycles = 2^n^
+:::
 
+::: {.notes}
+Exponential growth: 2 to the 30 is 1,073,741,824. In a real tube the reaction slows down after 25–35 cycles, because primers and nucleotides run out. Link: the same maths as an epidemic, or as folding a sheet of paper.
+:::
 
-![](img/slide22_img0.png){width="70%" fig-align="center"}
+## Try It: Be the Polymerase {.smaller}
 
-## Slide 23
+Primer: [5'– G A T A C –3']{.seq} &nbsp;&nbsp; Pairing rules: **A–T**, **G–C**
 
+1. Where does the primer bind? *Look for the bases that pair with G A T A C.*
+2. Build the new strand from the primer, in the **5' → 3'** direction.
 
-## Slide 24
+```{=html}
+<table style="border-collapse:collapse;margin:0.4em auto;font-family:monospace;font-size:0.82em;line-height:1.1;"><tr><td style="border:none;padding:2px 8px;text-align:right;font-family:Lato,sans-serif;font-size:0.8em;color:#555;white-space:nowrap;"><span style="font-size:0.8em;">base</span></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">1</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">2</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">3</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">4</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">5</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">6</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">7</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">8</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">9</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">10</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">11</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">12</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">13</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">14</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">15</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">16</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">17</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">18</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">19</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">20</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">21</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">22</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">23</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">24</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">25</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">26</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">27</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">28</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">29</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-size:0.45em;color:#999;">30</td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td></tr><tr><td style="border:none;padding:2px 8px;text-align:right;font-family:Lato,sans-serif;font-size:0.8em;color:#555;white-space:nowrap;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#c1121f;font-weight:700;" class="fragment" data-fragment-index="2">✗</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#c1121f;font-weight:700;" class="fragment" data-fragment-index="2">✗</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#c1121f;font-weight:700;" class="fragment" data-fragment-index="2">✗</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">▼</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">▼</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">▼</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">▼</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">▼</td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td></tr><tr><td style="border:none;padding:2px 8px;text-align:right;font-family:Lato,sans-serif;font-size:0.8em;color:#555;white-space:nowrap;">Template</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#888;">3'</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#222;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#222;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#222;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-weight:700;">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-weight:700;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-weight:700;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-weight:700;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;font-weight:700;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#888;">5'</td></tr><tr><td style="border:none;padding:2px 8px;text-align:right;font-family:Lato,sans-serif;font-size:0.8em;color:#555;white-space:nowrap;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#e09f1f;" class="fragment" data-fragment-index="0">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;" class="fragment" data-fragment-index="1">|</td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td></tr><tr><td style="border:none;padding:2px 8px;text-align:right;font-family:Lato,sans-serif;font-size:0.8em;color:#555;white-space:nowrap;"><span class="fragment" data-fragment-index="1">New strand</span></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;"></td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#888;" class="fragment" data-fragment-index="0">5'</td><td style="border:none;width:29px;text-align:center;padding:2px 0;background:#e09f1f;color:#fff;font-weight:700;border-radius:3px;" class="fragment" data-fragment-index="0">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;background:#e09f1f;color:#fff;font-weight:700;border-radius:3px;" class="fragment" data-fragment-index="0">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;background:#e09f1f;color:#fff;font-weight:700;border-radius:3px;" class="fragment" data-fragment-index="0">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;background:#e09f1f;color:#fff;font-weight:700;border-radius:3px;" class="fragment" data-fragment-index="0">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;background:#e09f1f;color:#fff;font-weight:700;border-radius:3px;" class="fragment" data-fragment-index="0">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">G</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">A</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">T</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#2f8a3a;font-weight:700;" class="fragment" data-fragment-index="1">C</td><td style="border:none;width:29px;text-align:center;padding:2px 0;color:#888;" class="fragment" data-fragment-index="1">3'</td></tr></table>
+```
 
-- Challenge 1
-- AGCTCG
-- Key: Red = A, Yellow = G, Green = C, Blue = T
+::: {.fragment fragment-index=0 .ans}
+**Step 1:** the primer binds to [C T A T G]{.seq} (bases 4–8): G–C, A–T, T–A, A–T, C–G.
+:::
 
-## Slide 25
+::: {.fragment fragment-index=1 .ans}
+**Step 2:** the polymerase adds the bases after the primer (green), always **5' → 3'**.
+:::
 
-- Challenge 1
-- TCAGAG
-- Key: Red = A, Yellow = G, Green = C, Blue = T
+::: {.fragment fragment-index=2}
+::: {.callout-note}
+Bases 1–3 ([T A G]{style="color:#c1121f;font-weight:700"}, marked ✗) are **not copied**: the polymerase can only start from a primer and builds only towards the 5' end of the template.
+:::
+:::
 
-## Slide 26
+::: {.notes}
+Click 1 shows where the primer binds (orange): read the primer 5' to 3' (G A T A C) against the template read 3' to 5' (C T A T G). The two strands are antiparallel, so the primer lines up from left to right under the template. Click 2 shows the polymerase extending the primer (green). Click 3: why the first three bases are not copied. Real primers are about 20 bases long; here 5 bases to keep it simple. This is page 1 of the PCR handout.
+:::
 
-- Challenge 2
-- TAGCTAGC
-- Key: Blue = T, Yellow = A, Green = G, Red = C
+## PCR: Video
 
-## Slide 27
+{{< video https://www.youtube.com/watch?v=a5jmdh9AnS4 width="100%" height="520" >}}
 
-- Challenge 2
-- GCTAGCTA
-- Key: Blue = T, Yellow = A, Green = G, Red = C
+::: {.notes}
+Amoeba Sisters, "PCR (Polymerase Chain Reaction)". Before playing: listen for two examples of what PCR is used for. Return to the hook: a COVID test first turns the viral RNA into DNA with reverse transcriptase (session 5!), then copies it with PCR. If the virus is there, the copies are detected.
+:::
 
-## Slide 28
+## Practice: PCR Basics {.smaller}
 
-- Challenge 3
-- CATGACTGCA
-- Key: Green = C, Yellow = A, Red = T, Blue = G
+Take the handout **PCR Basics** (3 pages) and work in pairs.
 
-## Slide 29
+1. **Write your PCR recipe**: ingredients and their roles
+2. **Be the polymerase**: build the new strand
+3. **PCR primers**: box where each primer binds; how long is the product?
+4. **Exponential growth**: fill in the table and draw the graph
 
-- Challenge 3
-- GTACAGTCAT
-- Key: Green = C, Yellow = A, Red = T, Blue = G
+::: {.notes}
+Print material/minipcr-pcr-basics-worksheet.pdf (third-party, not on the website). ANSWER KEY. Page 1: recipe = template DNA, primers, Taq polymerase, nucleotides (dNTPs), buffer (with magnesium); roles as in the recipe slide. Be the polymerase: primer binds to CTATG (template bases 4–8); new strand 5'-GATACGCCTGGAGTACGTAATCTCATC-3'. Page 2: the forward primer CTATCGTGACGTATCGGC matches the top strand at bases 15–32 (it binds to the bottom strand); the reverse primer TGCTACGCAATCCGAACG binds to the top strand at bases 267–284 (its reverse complement CGTTCGGATTGCGTAGCA is in the top strand). Product = 284 − 15 + 1 = 270 bp. Page 3: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768 (cycle 15); cycle 20 = 1,048,576; cycle 30 = 1,073,741,824, about one billion copies for each starting molecule. The graph is an exponential curve.
+:::
 
-## Slide 30
+# 2. Gel Electrophoresis: DNA's Race Track {background-color="#1d5c9c"}
 
-- Challenge 4
-- AGCTCGCATTGC
-- Key: Red = A, Blue = G, Yellow = C, Green = T
+## Sorting DNA by Size
 
-## Slide 31
+![](img/gel.svg){width="85%" fig-align="center" fig-alt="DNA is loaded in wells at the negative end of a gel. It moves towards the positive electrode. Large fragments move slowly and stay near the wells, small fragments move fast and travel further."}
 
-- Challenge 4
-- TCGAGCGTAACG
-- Key: Red = A, Blue = G, Yellow = C, Green = T
+- DNA is **negatively** charged (phosphate groups) → it moves towards the **positive** electrode
+- **Smaller** fragments move **faster** and **farther**
 
-## Slide 32
+::: {.notes}
+Link to session 3: the backbone is made of sugar and phosphate; each phosphate carries a negative charge. The DNA is invisible: a dye makes the bands glow under UV or blue light. Comparatives appear naturally here: smaller, faster, farther, slower. They will be on the worksheet.
+:::
 
-- CRISPR-Cas9
+## The Gel: A Molecular Sieve
 
-## Slide 33
+:::: {.columns}
+::: {.column width="45%"}
+![](img/slide15_img0.jpg){width="100%"}
+:::
+::: {.column width="55%"}
+- The gel is made of **agarose**, a natural polymer from **seaweed**
+- It forms a **porous** net, like a sponge
+- Small fragments find their way through the holes **more easily** than large ones
+:::
+::::
 
-- Emmanuelle Charpentier and Jennifer Doudna
+::: {.notes}
+The picture is agarose under an electron microscope (scale bar 1 micrometre). Analogy: running through a crowded school corridor. A small first-year student slips through faster than someone carrying a big backpack.
+:::
 
-## Slide 34
+## A DNA Ladder: The Ruler of the Gel
 
+:::: {.columns}
+::: {.column width="45%"}
+![](img/slide12_img0.png){width="85%"}
+:::
+::: {.column width="55%"}
+- Lane 1: the **ladder**, pieces of known size
+- We compare our bands with the ladder to find their **size**
+- Size is measured in **base pairs (bp)**
+:::
+::::
 
-## Slide 35
+::: {.notes}
+A real gel. Ask: which lane has the smallest fragment? Which samples look the same? In session 8 (Forensic DNA) we will use gels to compare suspects with a crime scene sample.
+:::
 
+## Try It: Read the Gel
 
-## Slide 36
+![](img/gel-read.svg){width="62%" fig-align="center" fig-alt="A gel with a ladder from 100 to 1000 base pairs. Sample 1 has one band at 400 bp, sample 2 one band at 200 bp, sample 3 two bands at 700 and 300 bp."}
 
-- The vital data you flush down the toilet
+1. How big is the fragment in **Sample 1**? And in **Sample 2**? [400 bp · 200 bp]{.fragment .ans}
+2. Which sample travelled **the farthest**? Why? [Sample 2: it is the **smallest**]{.fragment .ans}
+3. Why does **Sample 3** have two bands? [it contains **two** fragments: 700 bp and 300 bp]{.fragment .ans}
 
-## Recap
+::: {.notes}
+Keep question 3 in mind: in part 4 we will see that a 1000 bp piece cut once by a restriction enzyme can give exactly these two bands (700 + 300 = 1000).
+:::
 
-- Key concepts reviewed
-- Real-world applications explored
-- Ready for assessment
+# 3. DNA Sequencing: Reading the Code {background-color="#1d5c9c"}
+
+## Frederick Sanger
+
+:::: {.columns}
+::: {.column width="35%"}
+![](img/slide18_img0.png){width="100%"}
+:::
+::: {.column width="65%"}
+- British biochemist (1918–2013)
+- **Two** Nobel Prizes in Chemistry:
+  - **1958**: the sequence of a protein, **insulin**
+  - **1980**: a method to read the bases of **DNA** (1977)
+:::
+::::
+
+::: {.notes}
+Sanger was the first person to win two Nobel Prizes in Chemistry (only Barry Sharpless has done it since, in 2001 and 2022). Insulin will come back in part 4! The Wellcome Sanger Institute near Cambridge, one of the biggest genome centres in the world, is named after him.
+:::
+
+## Sanger (1): What Goes in the Mix {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+| Ingredient | Its role |
+|---|---|
+| **Template** | the DNA strand we want to read |
+| **Primer** | where the copy starts |
+| **DNA polymerase** | builds the copy |
+| **Normal nucleotides** (dNTPs), **many** | make the copy grow |
+| **Stop nucleotides** (ddNTPs), **few**, coloured | stop the copy, colour its end |
+
+: {tbl-colwidths="[50,50]"}
+
+::: {.vocab-box}
+**dNTP** = deoxynucleoside triphosphate (N = A, T, G or C); **dd** = di-deoxy: **no –OH** at the 3' end
+:::
+:::
+::: {.column width="42%"}
+![](img/sanger-ddntp.svg){.nostretch width="100%" fig-alt="A normal nucleotide has an OH group at the 3' end of its sugar, where the next base attaches. A stop nucleotide (ddNTP) has only an H there and carries a coloured dye: nothing can attach and the copy stops."}
+:::
+::::
+
+::: {.notes}
+The mix is almost the same as PCR: template, primer, polymerase, nucleotides. The only new ingredient is the ddNTPs. Link to session 3: each new nucleotide is joined to the 3'-OH of the previous one; that is why DNA grows 5' to 3'. A ddNTP can be added to the chain (its 5' phosphate is normal), but then there is no OH for the NEXT nucleotide: the chain is blocked. Each of the four ddNTPs carries a different fluorescent dye: A green, C blue, G black, T red. Ask: what happens if we put ONLY ddNTPs in the tube? (Every copy stops after one base.) And if we forget them? (Every copy is complete: no information.)
+:::
+
+## Sanger (2): Copies That Stop {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+![](img/sanger-stops.svg){.nostretch width="100%" fig-alt="Eight copies of the same template. Each copy starts at the primer, grows with normal bases, and stops at a different position when a coloured stop base is added: copy 1 stops after 1 base, copy 2 after 2 bases, and so on."}
+:::
+::: {.column width="40%"}
+- At each position the polymerase takes a **normal** nucleotide (likely) or a **stop** one (rare): **chance**
+- **Millions** of copies → some stop at **every** position
+- The **colour** at the end = the **last base**
+:::
+::::
+
+::: {.notes}
+Point at the template: under T the polymerase must put A. It can take a normal A (grey: the copy continues) or a stop A (green: the copy ends here). Copy 1 stopped at the first position, copy 2 at the second, and so on. Each copy is one base longer than the previous one, and its last base is coloured. The ratio is about 1 stop nucleotide for every 100 normal ones, so most copies are long enough to read about 800–1000 bases. Ask: why does copy 4 end with T? (The template has A at position 4.)
+:::
+
+## Sanger (3): Reading the Sequence {.smaller}
+
+![](img/sanger-reading.svg){.nostretch width="70%" fig-align="center" fig-alt="The copies are sorted by size, shortest first, in a thin capillary. A laser reads the colour at the end of each copy, giving one coloured peak per fragment: A C G T T G C A. This is the new strand, 5' to 3'; the template is its complement, 3' T G C A A C G T 5'."}
+
+A thin **capillary** sorts the copies by size, **shortest first**; a **laser** reads each colour → the **new strand** (5' → 3'). Pairing rules → the **template**.
+
+::: {.fragment}
+**Try it:** ends from shortest to longest: [G]{style="color:#222;font-weight:700"} [A]{style="color:#2a9d3f;font-weight:700"} [T]{style="color:#d62828;font-weight:700"} [T]{style="color:#d62828;font-weight:700"} [C]{style="color:#1d5cc4;font-weight:700"} [A]{style="color:#2a9d3f;font-weight:700"}. Template? [3'– C T A A G T –5']{.fragment .seq .ans}
+:::
+
+::: {.notes}
+The shortest copy stopped at the first base after the primer, so the first peak is the first base of the new strand; the second peak is the second base, and so on. The machine reads the NEW strand: to get the template, apply the pairing rules. Sanger published the method in 1977; the Human Genome Project (1990–2003) used it on millions of short pieces. Originally there were four tubes (one for each ddNTP), radioactive labels and a slab gel (picture in img/slide19_img0.png); since the 1990s, four coloured dyes in one tube and thin capillaries. Today Sanger sequencing is still used to check short pieces of DNA, for example to confirm a mutation found in a patient.
+:::
+
+## From One Gene to Millions of Reads {.smaller}
+
+:::: {.columns}
+::: {.column width="45%"}
+![](img/slide21_img1.png){width="100%"}
+:::
+::: {.column width="55%"}
+**Shankar Balasubramanian** and **David Klenerman**, University of Cambridge
+
+- **Sequencing by synthesis** (Illumina)
+- Millions of DNA pieces are read **at the same time**
+- Each new base gives a **flash of colour**, photographed by a camera
+:::
+::::
+
+::: {.notes}
+The idea was born in 1997 over a drink at the Panton Arms pub in Cambridge (pictures in the 2025 slides: img/slide20_img0.png). They received the Breakthrough Prize in Life Sciences in 2022. Most of the DNA sequenced in the world today is read with their method.
+:::
+
+## Sequencing by Synthesis
+
+![](img/slide22_img0.png){width="78%" fig-align="center"}
+
+::: {.notes}
+Follow the picture: DNA is cut into fragments, adaptors are added, the fragments stick to a glass slide (flow cell), each one is copied into a small cluster (by a kind of PCR!), then in every cycle the polymerase adds ONE coloured base, a camera takes a photo, and the colour is removed. The colour of each cluster in each photo = the next base.
+:::
+
+## The Cost of a Human Genome
+
+| | Human Genome Project | Today |
+|---|---|---|
+| Time | 13 years (1990–2003) | about **1 day** |
+| Cost | about **3 billion** dollars | **a few hundred** dollars |
+| Method | Sanger | sequencing by synthesis and newer methods |
+
+: {tbl-colwidths="[18,41,41]"}
+
+::: {.callout-tip}
+**Think:** if a genome costs less than a smartphone, what could change in medicine? What could go wrong?
+:::
+
+::: {.notes}
+Good uses: diagnosis of rare diseases in newborns, choosing the right cancer drug. Risks: privacy, insurance, discrimination. This opens session 7 (Bioinformatics): once we have billions of letters, we need computers to read them.
+:::
+
+## Challenge: Be the Sequencer (1/2) {.smaller}
+
+Each flash of colour is one new base added in one cycle. Read the colours with the **key**, then write the **template** strand.
+
+**Challenge 1** — key: <span style="color:#d62828;font-weight:700">Red</span> = A · <span style="color:#f2c200;font-weight:700">Yellow</span> = G · <span style="color:#2a9d3f;font-weight:700">Green</span> = C · <span style="color:#1d5cc4;font-weight:700">Blue</span> = T
+
+```{=html}
+<div style="display:flex; gap:10px; justify-content:center; background:#111; padding:12px 14px 6px; border-radius:10px; margin:0.2em 0 0.3em;"><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#d62828;margin:0 auto;box-shadow:0 0 10px #d62828;"></div><div style="font-size:0.5em;color:#666;">1</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">2</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">3</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">4</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">5</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">6</div></div></div>
+```
+
+::: {.fragment .ans}
+Read: [5'– A G C T C G –3']{.seq}\
+Template: [3'– T C G A G C –5']{.seq}
+:::
+
+**Challenge 2** — key: <span style="color:#1d5cc4;font-weight:700">Blue</span> = T · <span style="color:#f2c200;font-weight:700">Yellow</span> = A · <span style="color:#2a9d3f;font-weight:700">Green</span> = G · <span style="color:#d62828;font-weight:700">Red</span> = C
+
+```{=html}
+<div style="display:flex; gap:10px; justify-content:center; background:#111; padding:12px 14px 6px; border-radius:10px; margin:0.2em 0 0.3em;"><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">1</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">2</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">3</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#d62828;margin:0 auto;box-shadow:0 0 10px #d62828;"></div><div style="font-size:0.5em;color:#666;">4</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">5</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">6</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">7</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#d62828;margin:0 auto;box-shadow:0 0 10px #d62828;"></div><div style="font-size:0.5em;color:#666;">8</div></div></div>
+```
+
+::: {.fragment .ans}
+Read: [5'– T A G C T A G C –3']{.seq}\
+Template: [3'– A T C G A T C G –5']{.seq}
+:::
+
+::: {.notes}
+WATCH THE KEY: it changes in every challenge, as different machines use different dyes. Students write the read sequence, then the complementary template strand (pairing rules of session 3). Template = complement, written 3' → 5'.
+:::
+
+## Challenge: Be the Sequencer (2/2) {.smaller}
+
+Each flash of colour is one new base added in one cycle. Read the colours with the **key**, then write the **template** strand.
+
+**Challenge 3** — key: <span style="color:#2a9d3f;font-weight:700">Green</span> = C · <span style="color:#f2c200;font-weight:700">Yellow</span> = A · <span style="color:#d62828;font-weight:700">Red</span> = T · <span style="color:#1d5cc4;font-weight:700">Blue</span> = G
+
+```{=html}
+<div style="display:flex; gap:10px; justify-content:center; background:#111; padding:12px 14px 6px; border-radius:10px; margin:0.2em 0 0.3em;"><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">1</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">2</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#d62828;margin:0 auto;box-shadow:0 0 10px #d62828;"></div><div style="font-size:0.5em;color:#666;">3</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">4</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">5</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">6</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#d62828;margin:0 auto;box-shadow:0 0 10px #d62828;"></div><div style="font-size:0.5em;color:#666;">7</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">8</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">9</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">10</div></div></div>
+```
+
+::: {.fragment .ans}
+Read: [5'– C A T G A C T G C A –3']{.seq}\
+Template: [3'– G T A C T G A C G T –5']{.seq}
+:::
+
+**Challenge 4** — key: <span style="color:#d62828;font-weight:700">Red</span> = A · <span style="color:#1d5cc4;font-weight:700">Blue</span> = G · <span style="color:#f2c200;font-weight:700">Yellow</span> = C · <span style="color:#2a9d3f;font-weight:700">Green</span> = T
+
+```{=html}
+<div style="display:flex; gap:10px; justify-content:center; background:#111; padding:12px 14px 6px; border-radius:10px; margin:0.2em 0 0.3em;"><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#d62828;margin:0 auto;box-shadow:0 0 10px #d62828;"></div><div style="font-size:0.5em;color:#666;">1</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">2</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">3</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">4</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">5</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">6</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">7</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#d62828;margin:0 auto;box-shadow:0 0 10px #d62828;"></div><div style="font-size:0.5em;color:#666;">8</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">9</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#2a9d3f;margin:0 auto;box-shadow:0 0 10px #2a9d3f;"></div><div style="font-size:0.5em;color:#666;">10</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#1d5cc4;margin:0 auto;box-shadow:0 0 10px #1d5cc4;"></div><div style="font-size:0.5em;color:#666;">11</div></div><div style="text-align:center;"><div style="width:46px;height:46px;border-radius:50%;background:#f2c200;margin:0 auto;box-shadow:0 0 10px #f2c200;"></div><div style="font-size:0.5em;color:#666;">12</div></div></div>
+```
+
+::: {.fragment .ans}
+Read: [5'– A G C T C G C A T T G C –3']{.seq}\
+Template: [3'– T C G A G C G T A A C G –5']{.seq}
+:::
+
+::: {.notes}
+WATCH THE KEY: it changes in every challenge, as different machines use different dyes. Students write the read sequence, then the complementary template strand (pairing rules of session 3). Template = complement, written 3' → 5'.
+:::
+
+# 4. Cut and Paste: Recombinant DNA {background-color="#1d5c9c"}
+
+## Molecular Scissors and Glue {.smaller}
+
+**Scissors:** the restriction enzyme **EcoRI** cuts [GAATTC]{.seq} on both strands → **sticky ends**
+
+![](img/ecori-cut.svg){.nostretch width="60%" fig-align="center" fig-alt="EcoRI recognises GAATTC on both strands and cuts between G and A on each strand. The cut is staggered, so each piece keeps a short single-stranded tail, AATT or TTAA: the sticky ends."}
+
+::: {.fragment}
+**Glue:** a gene cut by the **same** enzyme fits; **DNA ligase** seals the joins
+
+![](img/ecori-paste.svg){.nostretch width="72%" fig-align="center" fig-alt="A human insulin gene (green) with AATT and TTAA sticky ends pairs with the sticky ends of a plasmid (blue) cut with EcoRI. DNA ligase seals the four joins, marked in purple."}
+:::
+
+::: {.notes}
+Bacterium number 2: EcoRI was found in E. coli. Bacteria use restriction enzymes to cut the DNA of viruses that attack them (their own DNA is protected by chemical tags). Point at the orange site: GAATTC on the top strand, read 5' to 3'; the bottom strand, read 5' to 3' (right to left), is also GAATTC. It is a palindrome, like "level" or "radar". The cut is between G and A on BOTH strands, so it is staggered (red line): each piece keeps 4 unpaired bases, AATT or TTAA. They are "sticky" because they can pair with any other end cut by the same enzyme (A–T, T–A). Click: the green insulin gene, cut with EcoRI, slides into the opened plasmid (blue). The sticky ends pair, but the backbone is still broken in four places (purple): DNA ligase seals them. Ligase is the same enzyme that joins the Okazaki fragments in DNA replication (session 3). The result is recombinant DNA: human + bacterial DNA in one molecule. Next slide: students cut a sequence themselves.
+:::
+
+## Try It: Cut with EcoRI
+
+```{=html}
+<div style="display:flex;align-items:center;gap:14px;justify-content:center;margin:8px 0 22px;font-size:26px">
+  <span>EcoRI reads</span>
+  <div style="display:flex;gap:4px;align-items:center;padding:6px 10px;border:3px solid #e09f1f;border-radius:12px;background:#fff6e3">
+    <div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#ececec;border:2px solid #222;color:#222;font:700 30px/42px monospace;text-align:center">G</div><span style="color:#c1121f;font-size:30px;font-weight:700;margin:0 2px">✂</span><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e3ecfa;border:2px solid #1d5cc4;color:#1d5cc4;font:700 30px/42px monospace;text-align:center">C</div>
+  </div>
+  <span>and cuts <b>after the G</b></span>
+</div>
+<div style="text-align:center;font-size:24px;margin:0 0 30px"><b>Your turn:</b> find the site in this DNA. Where is the cut? How many fragments?</div>
+<div style="display:flex;justify-content:center;gap:12px">
+  <div style="font:700 22px monospace;color:#555;align-self:center">5'</div>
+  <div style="position:relative;width:748px">
+    <div style="display:flex;gap:8px;margin-bottom:4px"><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">1</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">2</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">3</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">4</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">5</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">6</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">7</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">8</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">9</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">10</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">11</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">12</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">13</div><div style="width:46px;flex:none;text-align:center;font-size:16px;color:#888">14</div></div>
+    <div style="display:flex;gap:8px"><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#ececec;border:2px solid #222;color:#222;font:700 30px/42px monospace;text-align:center">G</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e3ecfa;border:2px solid #1d5cc4;color:#1d5cc4;font:700 30px/42px monospace;text-align:center">C</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e3ecfa;border:2px solid #1d5cc4;color:#1d5cc4;font:700 30px/42px monospace;text-align:center">C</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#ececec;border:2px solid #222;color:#222;font:700 30px/42px monospace;text-align:center">G</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#ececec;border:2px solid #222;color:#222;font:700 30px/42px monospace;text-align:center">G</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e3ecfa;border:2px solid #1d5cc4;color:#1d5cc4;font:700 30px/42px monospace;text-align:center">C</div></div>
+    <div class="fragment" data-fragment-index="1" style="position:absolute;left:101px;top:20px;width:330px;height:60px;border:4px solid #e09f1f;border-radius:12px;box-sizing:border-box"></div>
+    <div class="fragment" data-fragment-index="1" style="position:absolute;left:101px;top:86px;width:330px;text-align:center;color:#e09f1f;font-weight:700;font-size:20px">EcoRI site</div>
+    <div class="fragment" data-fragment-index="2" style="position:absolute;left:156px;top:4px;width:0;height:86px;border-left:4px dashed #c1121f"></div>
+    <div class="fragment" data-fragment-index="2" style="position:absolute;left:139px;top:-34px;color:#c1121f;font-size:30px">✂</div>
+  </div>
+  <div style="font:700 22px monospace;color:#555;align-self:center">3'</div>
+</div>
+<div class="fragment" data-fragment-index="3" style="display:flex;justify-content:center;align-items:flex-start;gap:60px;margin-top:58px">
+  <div style="text-align:center"><div style="display:flex;gap:8px"><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#ececec;border:2px solid #222;color:#222;font:700 30px/42px monospace;text-align:center">G</div></div><div style="margin-top:6px;font-size:20px;color:#2f6b1f"><b>Fragment 1</b>: 3 bases</div></div>
+  <div style="text-align:center"><div style="display:flex;gap:8px"><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e3ecfa;border:2px solid #1d5cc4;color:#1d5cc4;font:700 30px/42px monospace;text-align:center">C</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e3ecfa;border:2px solid #1d5cc4;color:#1d5cc4;font:700 30px/42px monospace;text-align:center">C</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#ececec;border:2px solid #222;color:#222;font:700 30px/42px monospace;text-align:center">G</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#fbe5e5;border:2px solid #d62828;color:#d62828;font:700 30px/42px monospace;text-align:center">T</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e6f4e8;border:2px solid #2a9d3f;color:#2a9d3f;font:700 30px/42px monospace;text-align:center">A</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#ececec;border:2px solid #222;color:#222;font:700 30px/42px monospace;text-align:center">G</div><div style="width:46px;height:46px;flex:none;box-sizing:border-box;border-radius:8px;background:#e3ecfa;border:2px solid #1d5cc4;color:#1d5cc4;font:700 30px/42px monospace;text-align:center">C</div></div><div style="margin-top:6px;font-size:20px;color:#2f6b1f"><b>Fragment 2</b>: 11 bases</div></div>
+</div>
+```
+
+::: {.callout-tip title="Think"}
+A piece of DNA has **two** EcoRI sites. How many fragments? [→ **3** (two cuts)]{.fragment fragment-index=4 style="color:#2f6b1f"}
+:::
+
+::: {.notes}
+Two sites give three fragments (if the DNA is linear). Link back to the gel: a 1000 bp piece cut once gives two bands, as in Sample 3 (700 + 300). In a circular plasmid, one cut gives one linear piece.
+:::
+
+## A Restriction Map of a Plasmid {.smaller}
+
+:::: {.columns}
+::: {.column width="70%"}
+![](img/plasmid-map.svg){.nostretch width="100%" fig-alt="Circular map of a 3000 bp plasmid. Red lines mark where enzymes cut: EcoRI at 400, BamHI at 430 and HindIII at 460, all inside the multiple cloning site (MCS, purple), and PstI at 2100. The AmpR gene (orange arrow, 1000 to 1900) gives antibiotic resistance; ori (green, 2350 to 2800) is where copying starts."}
+:::
+::: {.column width="30%"}
+- [**Red**]{style="color:#c1121f"} = cut site (bp)
+- [**MCS**]{style="color:#7b3fa0"} = the gene goes here
+- [**AmpR**]{style="color:#b87800"} = antibiotic resistance
+- [**ori**]{style="color:#1f7a30"} = copying starts
+
+::: {style="border-left:5px solid #2f6b1f;background:#eef6ea;padding:8px 12px;margin-top:18px"}
+**Try it:** cut with **EcoRI** + **PstI**. Fragments? Sizes?
+
+[**2**: **1700** + **1300 bp**]{.fragment style="color:#2f6b1f"}
+:::
+:::
+::::
+
+::: {.notes}
+This is a made-up but typical cloning vector (real ones, like pUC19, look very similar). Read it like a clock: position 0 at the top, numbers in base pairs going clockwise. Each red line is a site that appears only once, so the enzyme cuts the circle in one place. The MCS (multiple cloning site, or polylinker) is a short piece of DNA packed with sites for different enzymes: scientists choose the enzyme that does not cut inside their gene. AmpR = ampicillin resistance: after transformation, bacteria are grown on ampicillin, and only those that took up the plasmid survive (selection). ori = origin of replication: the bacterium makes many copies. Try it: a circle cut twice gives 2 pieces (a line cut twice gives 3). From 400 to 2100 = 1700 bp; the rest of the circle = 1300 bp. On a gel: two bands, at 1700 and 1300. Next: we put the insulin gene into the MCS.
+:::
+
+## Check on the Gel: EcoRI + PstI {.smaller}
+
+:::: {.columns}
+::: {.column width="58%"}
+```{=html}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 0 560 350" style="width:100%;max-height:520px" font-family="Lato, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect x="190" y="40" width="330" height="300" rx="6" fill="#eef3f7" stroke="#9fb6c8" stroke-width="2"/>
+<text x="548" y="74" font-size="30" font-weight="700" fill="#222">−</text>
+<text x="548" y="335" font-size="30" font-weight="700" fill="#c1121f">+</text>
+<rect x="206" y="60" width="48" height="9" fill="#5d7489"/>
+<text x="230" y="32" font-size="17" font-weight="700" fill="#333">ladder</text>
+<rect x="316" y="60" width="48" height="9" fill="#5d7489"/>
+<text x="340" y="14" font-size="17" font-weight="700" fill="#333">EcoRI</text>
+<text x="340" y="32" font-size="17" font-weight="700" fill="#333">only</text>
+<rect x="426" y="60" width="48" height="9" fill="#5d7489"/>
+<text x="450" y="14" font-size="17" font-weight="700" fill="#333">EcoRI</text>
+<text x="450" y="32" font-size="17" font-weight="700" fill="#333">+ PstI</text>
+<rect x="206" y="87" width="48" height="6" rx="2" fill="#4b3a8c"/>
+<text x="178" y="95" font-size="15" text-anchor="end" fill="#333">3000 bp</text>
+<rect x="206" y="135" width="48" height="6" rx="2" fill="#4b3a8c"/>
+<text x="178" y="143" font-size="15" text-anchor="end" fill="#333">2000 bp</text>
+<rect x="206" y="168" width="48" height="6" rx="2" fill="#4b3a8c"/>
+<text x="178" y="176" font-size="15" text-anchor="end" fill="#333">1500 bp</text>
+<rect x="206" y="216" width="48" height="6" rx="2" fill="#4b3a8c"/>
+<text x="178" y="224" font-size="15" text-anchor="end" fill="#333">1000 bp</text>
+<rect x="206" y="258" width="48" height="6" rx="2" fill="#4b3a8c"/>
+<text x="178" y="266" font-size="15" text-anchor="end" fill="#333">700 bp</text>
+<rect x="206" y="297" width="48" height="6" rx="2" fill="#4b3a8c"/>
+<text x="178" y="305" font-size="15" text-anchor="end" fill="#333">500 bp</text>
+<g class="fragment" data-fragment-index="1"><rect x="316" y="86" width="48" height="8" rx="2" fill="#4b3a8c"/></g>
+<g class="fragment" data-fragment-index="2"><rect x="426" y="153" width="48" height="8" rx="2" fill="#4b3a8c"/><rect x="426" y="184" width="48" height="8" rx="2" fill="#4b3a8c"/><text x="532" y="163" font-size="18" font-weight="700" text-anchor="start" fill="#2f6b1f">1700 bp</text><text x="532" y="194" font-size="18" font-weight="700" text-anchor="start" fill="#2f6b1f">1300 bp</text></g>
+</svg>
+```
+:::
+::: {.column width="42%"}
+We cut the **3000 bp** plasmid and run it on a gel.
+
+::: {.fragment fragment-index=1}
+**EcoRI only:** 1 cut in a **circle** → 1 linear piece: **3000 bp**
+:::
+
+::: {.fragment fragment-index=2}
+**EcoRI + PstI:** 2 cuts → **2 pieces**
+
+- 2100 − 400 = **1700 bp**
+- 3000 − 1700 = **1300 bp**
+:::
+
+::: {.fragment fragment-index=3 style="color:#2f6b1f"}
+**Check:** 1700 + 1300 = 3000 ✓
+:::
+:::
+::::
+
+::: {.notes}
+Answer to the Try it on the previous slide. Lane 1 is the ladder (sizes known). Lane 2: EcoRI cuts the circle once, so the plasmid simply opens into one straight piece of 3000 bp: one band, at the 3000 ladder band. Lane 3: two cuts give two pieces. From EcoRI (400) to PstI (2100) = 1700 bp; the rest of the circle (2100 to 3000, then 0 to 400) = 900 + 400 = 1300 bp. Small pieces run further, so 1300 is lower than 1700. The sizes must add up to the whole plasmid. Ask: what would you see with BamHI + HindIII? (Two pieces: 30 bp, too small to see on this gel, and 2970 bp.)
+:::
+
+## Human Insulin from Bacteria
+
+![](img/insulin.svg){width="98%" fig-align="center" fig-alt="1. Cut the insulin gene and a plasmid with the same restriction enzyme. 2. DNA ligase pastes the gene into the plasmid. 3. The recombinant plasmid enters a bacterium. 4. Billions of bacteria grow in a fermenter. 5. Human insulin is collected and purified."}
+
+DNA made of pieces from **two different organisms** is called **recombinant DNA**.
+
+::: {.notes}
+Insulin is a hormone that lowers blood sugar. People with type 1 diabetes cannot make it. Before the 1980s, insulin came from the pancreas of pigs and cows: about 8,000 pounds of pancreas glands for 1 pound of insulin, and some patients reacted to the animal insulin. 1978: human insulin made in E. coli; 1982: Humulin, the first approved medicine made with recombinant DNA. Today it is made in bacteria or yeast. This closes the promise of session 5: the universal genetic code is why a bacterium can read a human gene.
+:::
+
+## Think Like a Scientist: The Intron Problem {.smaller}
+
+- The human insulin gene contains **introns**
+- Bacteria **cannot do splicing**
+
+::: {.callout-tip}
+**Think (2 minutes, in pairs):** what goes wrong if we put the human gene in a bacterium? How could we solve the problem? *Hint: session 5.*
+:::
+
+::: {.fragment .ans}
+The bacterium would translate the introns too → the **wrong protein**. Solution: take the **mature mRNA** (already spliced) and copy it back into DNA with **reverse transcriptase**: a gene **without introns**.
+:::
+
+::: {.notes}
+This copy is called cDNA (complementary DNA). Reverse transcriptase is the enzyme of HIV that we saw in session 5: another tool borrowed from nature. Today scientists can also simply synthesise the gene chemically.
+:::
+
+# 5. CRISPR: Editing the Code {background-color="#1d5c9c"}
+
+## Emmanuelle Charpentier and Jennifer Doudna
+
+:::: {.columns}
+::: {.column width="45%"}
+![](img/slide33_img0.png){width="100%"}
+:::
+::: {.column width="55%"}
+- **2012**: they show how to use **CRISPR-Cas9** to cut DNA **exactly where we want**
+- **2020**: Nobel Prize in Chemistry
+- The first Nobel in science shared by **two women** only
+:::
+::::
+
+::: {.notes}
+Charpentier is French, Doudna American. CRISPR is a bacterial immune system: bacteria keep pieces of viral DNA in their genome (the CRISPR "memory") and use Cas9 to cut the virus if it comes back. Bacterium number 4!
+:::
+
+## How CRISPR-Cas9 Works {.smaller}
+
+![](img/crispr.svg){width="95%" fig-align="center" fig-alt="The guide RNA inside the Cas9 protein pairs with 20 matching bases of the target DNA. Cas9 cuts both strands. The cell repairs the cut, and the gene is switched off, corrected or replaced."}
+
+| Part | Job |
+|---|---|
+| **Guide RNA** | the GPS: finds the matching sequence in the genome |
+| **Cas9** | the scissors: cuts **both** strands of the DNA |
+
+: {tbl-colwidths="[25,75]"}
+
+::: {.notes}
+The guide RNA pairs with the DNA using the same base-pairing rules as always (with U instead of T). Restriction enzymes always cut the same short sequence; with CRISPR we choose the target by changing the guide RNA. That is the revolution: cheap, fast and precise.
+:::
+
+## CRISPR in Medicine: Sickle-Cell Disease {.smaller}
+
+- **2023**: the first CRISPR medicine (**Casgevy**) is approved in the UK and in the USA
+- Doctors take the patient's **blood stem cells**, edit them with CRISPR, and put them back
+- The cells make a working form of **haemoglobin** again
+
+::: {.callout-tip}
+**Discuss:** in 2018 a scientist edited the genes of two **babies** before birth. He was sent to prison. Should we edit the DNA of embryos? Of adults? Why or why not?
+:::
+
+::: {.notes}
+Link to session 5: the GAG to GUG mutation in beta-globin. Casgevy does not correct that mutation directly: it switches off a gene (BCL11A) that normally turns off fetal haemoglobin after birth, so the cells make fetal haemoglobin, which works well. Also approved for beta-thalassaemia, which is common in Italy. The 2018 case: He Jiankui, China, sentenced to three years. Key difference: editing body cells affects only the patient; editing embryos changes the DNA passed on to future generations. Let students use: "I think... because...", "On the one hand... on the other hand...".
+:::
+
+## CRISPR: Video
+
+{{< video https://www.youtube.com/watch?v=TdBAHexVYzc width="100%" height="520" >}}
+
+::: {.notes}
+Jennifer Doudna, "How CRISPR lets us edit our DNA", TEDGlobal 2015 (about 16 minutes). If time is short, play the first 6 minutes (how CRISPR works) and the last 3 (the ethics). English subtitles are available.
+:::
+
+## Recap {.smaller}
+
+| Tool | Job | Key words |
+|---|---|---|
+| **PCR** | [copies one piece of DNA millions of times]{.fragment .ans} | [primers, Taq polymerase, 95 · 55 · 72 °C]{.fragment .ans} |
+| **Gel electrophoresis** | [sorts DNA fragments by size]{.fragment .ans} | [agarose, ladder, small = fast]{.fragment .ans} |
+| **Sequencing** | [reads the order of the bases]{.fragment .ans} | [Sanger, sequencing by synthesis]{.fragment .ans} |
+| **Recombinant DNA** | [puts a gene into another organism]{.fragment .ans} | [restriction enzyme, ligase, plasmid]{.fragment .ans} |
+| **CRISPR-Cas9** | [cuts DNA at a chosen place]{.fragment .ans} | [guide RNA, Cas9]{.fragment .ans} |
+
+: {tbl-colwidths="[22,40,38]"}
+
+::: {.notes}
+Students fill the table from memory before each answer is revealed. Count the bacteria of the day: Thermus aquaticus (Taq), E. coli (EcoRI, plasmids, insulin factory), Streptococcus (Cas9).
+:::
+
+## Classroom Exercise: The DNA Toolbox {.smaller}
+
+:::: {.columns}
+::: {.column width="40%"}
+![](img/worksheet-preview.png){width="100%" fig-align="center"}
+:::
+::: {.column width="60%"}
+Worksheet handed out on paper in class:
+
+- **True or False**: correct 5 statements
+- **Matching**: match 8 terms to their definitions
+- **The language of comparison**: comparatives
+- **PCR**: be the polymerase, count the copies
+- **Read the gel**
+- **Cut with EcoRI**
+- **Think like a scientist**: genome editing
+:::
+::::
+
+::: {.notes}
+Hand out material/dna-toolbox-worksheet.pdf. Answer key: material/dna-toolbox-worksheet-solutions.pdf.
+:::

@@ -1,52 +1,65 @@
 ---
-title: "Biotech I"
+title: "Biotech I: The DNA Toolbox"
+subtitle: "Session 6"
 ---
+
+[Open the slides →](slides.qmd)
 
 ## Start of Class: Review of Session 5 — Live Quiz {.center}
 
 ::: {.qr-block}
-<img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=REPLACE_WITH_YOUR_GOOGLE_FORM_LINK" alt="QR code to join the live quiz" width="180" height="180">
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://forms.gle/sxpCFdghw69K1DR9A" alt="QR code to join the live quiz" width="180" height="180">
 
 ::: {}
-**Central Dogma — 3 questions**
+**From DNA to Protein — 10 questions**
 
-1. What is the Central Dogma and why is it important?
-2. What is the difference between transcription and translation?
-3. What role does mRNA play in protein synthesis?
+1. Which base is found in RNA but not in DNA?
+2. What happens during splicing?
+3. Which codon starts translation?
 
-[Or open the quiz directly →](REPLACE_WITH_YOUR_GOOGLE_FORM_LINK)
+[Or open the quiz directly →](https://forms.gle/sxpCFdghw69K1DR9A)
 :::
 :::
 
 ## Overview
 
-Explore how biotechnology tools use DNA to solve real-world problems Read through the material below and then watch the presentation.
-
-[→ View the slides](slides.qmd)
+Biotechnology uses a small set of tools to work with DNA. **PCR** makes millions of copies of one piece of DNA. **Gel electrophoresis** sorts DNA fragments by size. **DNA sequencing** reads the order of the bases. **Restriction enzymes** and **DNA ligase** cut and paste genes, so that bacteria can make human **insulin**. **CRISPR-Cas9** cuts DNA at a place we choose, and it is already used to treat sickle-cell disease. Many of these tools were borrowed from bacteria.
 
 ## Key Vocabulary
 
-
 ::: {.vocab-box}
-**Restriction enzyme** — A protein that cuts DNA at specific sequences
+- **PCR (polymerase chain reaction)** — a technique that makes millions of copies of one piece of DNA
+- **primer** — a short piece of DNA that shows the polymerase where to start
+- **Taq polymerase** — a heat-resistant enzyme that builds new DNA in PCR
+- **denaturation / annealing / extension** — the three steps of a PCR cycle (95 °C / about 55 °C / 72 °C)
+- **gel electrophoresis** — a technique that separates DNA fragments by size
+- **agarose** — a jelly made from seaweed, through which DNA moves
+- **DNA ladder** — a set of DNA fragments of known size, used as a ruler
+- **base pair (bp)** — the unit used to measure the length of DNA
+- **DNA sequencing** — reading the order of the bases in DNA
+- **restriction enzyme** — a protein that cuts DNA at a specific sequence
+- **DNA ligase** — an enzyme that joins two pieces of DNA together
+- **plasmid** — a small circle of DNA found in bacteria
+- **recombinant DNA** — DNA made of pieces from two different organisms
+- **CRISPR-Cas9** — a tool that cuts DNA at a place chosen by a guide RNA
 :::
 
-::: {.vocab-box}
-**DNA ligase** — An enzyme that glues DNA fragments together
-:::
+## The Toolbox by Numbers
 
-::: {.vocab-box}
-**Plasmid** — A small circular piece of DNA found in bacteria
-:::
+| | |
+|---|---|
+| Copies after 30 PCR cycles | about 1 billion |
+| First human genome (2003) | 13 years, about 3 billion dollars |
+| A human genome today | about 1 day, a few hundred dollars |
+| First medicine made with recombinant DNA | human insulin, 1982 |
+| First CRISPR medicine approved | 2023, for sickle-cell disease |
 
-::: {.vocab-box}
-**Gene cloning** — Making multiple identical copies of a gene
-:::
+## Watch at Home (optional)
 
-::: {.vocab-box}
-**PCR** — Polymerase Chain Reaction - a technique to amplify DNA
-:::
+- [PCR (Polymerase Chain Reaction)](https://www.youtube.com/watch?v=a5jmdh9AnS4) — Amoeba Sisters
+- [How CRISPR lets us edit our DNA](https://www.youtube.com/watch?v=TdBAHexVYzc) — Jennifer Doudna, TED
+- [The vital data you flush down the toilet](https://www.youtube.com/watch?v=XqRMV8ICMiM) — Newsha Ghaeli, TED: what DNA in wastewater tells us about a whole city
 
-::: {.vocab-box}
-**Recombinant DNA** — DNA from two different sources joined together
-:::
+## Classroom Material
+
+- [Worksheet: The DNA Toolbox (PDF)](material/dna-toolbox-worksheet.pdf)

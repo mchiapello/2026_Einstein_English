@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 625 440" font-family="Lato, Helvetica, Arial, sans-serif" text-anchor="middle">
+<text x="50" y="46" font-size="16" font-weight="700" fill="#333">Template</text>
+<text x="98" y="46" font-size="16" fill="#888">3'</text>
+<rect x="110" y="20" width="136" height="36" rx="4" fill="#fff" stroke="#e09f1f" stroke-width="2" stroke-dasharray="5 3"/><text x="180.0" y="44" font-size="14" fill="#b37400">primer site</text>
+<rect x="250" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="268" y="45" font-size="19" font-weight="700" fill="#333">T</text>
+<rect x="290" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="308" y="45" font-size="19" font-weight="700" fill="#333">G</text>
+<rect x="330" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="348" y="45" font-size="19" font-weight="700" fill="#333">C</text>
+<rect x="370" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="388" y="45" font-size="19" font-weight="700" fill="#333">A</text>
+<rect x="410" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="428" y="45" font-size="19" font-weight="700" fill="#333">A</text>
+<rect x="450" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="468" y="45" font-size="19" font-weight="700" fill="#333">C</text>
+<rect x="490" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="508" y="45" font-size="19" font-weight="700" fill="#333">G</text>
+<rect x="530" y="20" width="36" height="36" rx="4" fill="#fff" stroke="#555" stroke-width="2"/><text x="548" y="45" font-size="19" font-weight="700" fill="#333">T</text>
+<text x="582" y="46" font-size="16" fill="#888">5'</text>
+<line x1="110" y1="68" x2="570" y2="68" stroke="#ccc" stroke-width="2"/>
+<text x="50" y="104" font-size="15" fill="#555">copy 1</text>
+<rect x="110" y="80" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="102" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="80" width="36" height="32" rx="4" fill="#2a9d3f"/><text x="268" y="102" font-size="17" font-weight="700" fill="#fff">A</text>
+<line x1="292" y1="78" x2="292" y2="114" stroke="#c1121f" stroke-width="4"/>
+
+<text x="50" y="148" font-size="15" fill="#555">copy 2</text>
+<rect x="110" y="124" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="146" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="124" width="36" height="32" rx="4" fill="#c9ced3"/><text x="268" y="146" font-size="17" font-weight="700" fill="#555">A</text>
+<rect x="290" y="124" width="36" height="32" rx="4" fill="#1d5cc4"/><text x="308" y="146" font-size="17" font-weight="700" fill="#fff">C</text>
+<line x1="332" y1="122" x2="332" y2="158" stroke="#c1121f" stroke-width="4"/>
+
+<text x="50" y="192" font-size="15" fill="#555">copy 3</text>
+<rect x="110" y="168" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="190" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="168" width="36" height="32" rx="4" fill="#c9ced3"/><text x="268" y="190" font-size="17" font-weight="700" fill="#555">A</text>
+<rect x="290" y="168" width="36" height="32" rx="4" fill="#c9ced3"/><text x="308" y="190" font-size="17" font-weight="700" fill="#555">C</text>
+<rect x="330" y="168" width="36" height="32" rx="4" fill="#222222"/><text x="348" y="190" font-size="17" font-weight="700" fill="#fff">G</text>
+<line x1="372" y1="166" x2="372" y2="202" stroke="#c1121f" stroke-width="4"/>
+
+<text x="50" y="236" font-size="15" fill="#555">copy 4</text>
+<rect x="110" y="212" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="234" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="212" width="36" height="32" rx="4" fill="#c9ced3"/><text x="268" y="234" font-size="17" font-weight="700" fill="#555">A</text>
+<rect x="290" y="212" width="36" height="32" rx="4" fill="#c9ced3"/><text x="308" y="234" font-size="17" font-weight="700" fill="#555">C</text>
+<rect x="330" y="212" width="36" height="32" rx="4" fill="#c9ced3"/><text x="348" y="234" font-size="17" font-weight="700" fill="#555">G</text>
+<rect x="370" y="212" width="36" height="32" rx="4" fill="#d62828"/><text x="388" y="234" font-size="17" font-weight="700" fill="#fff">T</text>
+<line x1="412" y1="210" x2="412" y2="246" stroke="#c1121f" stroke-width="4"/>
+
+<text x="50" y="280" font-size="15" fill="#555">copy 5</text>
+<rect x="110" y="256" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="278" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="256" width="36" height="32" rx="4" fill="#c9ced3"/><text x="268" y="278" font-size="17" font-weight="700" fill="#555">A</text>
+<rect x="290" y="256" width="36" height="32" rx="4" fill="#c9ced3"/><text x="308" y="278" font-size="17" font-weight="700" fill="#555">C</text>
+<rect x="330" y="256" width="36" height="32" rx="4" fill="#c9ced3"/><text x="348" y="278" font-size="17" font-weight="700" fill="#555">G</text>
+<rect x="370" y="256" width="36" height="32" rx="4" fill="#c9ced3"/><text x="388" y="278" font-size="17" font-weight="700" fill="#555">T</text>
+<rect x="410" y="256" width="36" height="32" rx="4" fill="#d62828"/><text x="428" y="278" font-size="17" font-weight="700" fill="#fff">T</text>
+<line x1="452" y1="254" x2="452" y2="290" stroke="#c1121f" stroke-width="4"/>
+
+<text x="50" y="324" font-size="15" fill="#555">copy 6</text>
+<rect x="110" y="300" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="322" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="300" width="36" height="32" rx="4" fill="#c9ced3"/><text x="268" y="322" font-size="17" font-weight="700" fill="#555">A</text>
+<rect x="290" y="300" width="36" height="32" rx="4" fill="#c9ced3"/><text x="308" y="322" font-size="17" font-weight="700" fill="#555">C</text>
+<rect x="330" y="300" width="36" height="32" rx="4" fill="#c9ced3"/><text x="348" y="322" font-size="17" font-weight="700" fill="#555">G</text>
+<rect x="370" y="300" width="36" height="32" rx="4" fill="#c9ced3"/><text x="388" y="322" font-size="17" font-weight="700" fill="#555">T</text>
+<rect x="410" y="300" width="36" height="32" rx="4" fill="#c9ced3"/><text x="428" y="322" font-size="17" font-weight="700" fill="#555">T</text>
+<rect x="450" y="300" width="36" height="32" rx="4" fill="#222222"/><text x="468" y="322" font-size="17" font-weight="700" fill="#fff">G</text>
+<line x1="492" y1="298" x2="492" y2="334" stroke="#c1121f" stroke-width="4"/>
+
+<text x="50" y="368" font-size="15" fill="#555">copy 7</text>
+<rect x="110" y="344" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="366" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="344" width="36" height="32" rx="4" fill="#c9ced3"/><text x="268" y="366" font-size="17" font-weight="700" fill="#555">A</text>
+<rect x="290" y="344" width="36" height="32" rx="4" fill="#c9ced3"/><text x="308" y="366" font-size="17" font-weight="700" fill="#555">C</text>
+<rect x="330" y="344" width="36" height="32" rx="4" fill="#c9ced3"/><text x="348" y="366" font-size="17" font-weight="700" fill="#555">G</text>
+<rect x="370" y="344" width="36" height="32" rx="4" fill="#c9ced3"/><text x="388" y="366" font-size="17" font-weight="700" fill="#555">T</text>
+<rect x="410" y="344" width="36" height="32" rx="4" fill="#c9ced3"/><text x="428" y="366" font-size="17" font-weight="700" fill="#555">T</text>
+<rect x="450" y="344" width="36" height="32" rx="4" fill="#c9ced3"/><text x="468" y="366" font-size="17" font-weight="700" fill="#555">G</text>
+<rect x="490" y="344" width="36" height="32" rx="4" fill="#1d5cc4"/><text x="508" y="366" font-size="17" font-weight="700" fill="#fff">C</text>
+<line x1="532" y1="342" x2="532" y2="378" stroke="#c1121f" stroke-width="4"/>
+
+<text x="50" y="412" font-size="15" fill="#555">copy 8</text>
+<rect x="110" y="388" width="136" height="32" rx="4" fill="#e09f1f"/><text x="180.0" y="410" font-size="14" fill="#fff" font-weight="700">primer</text>
+<rect x="250" y="388" width="36" height="32" rx="4" fill="#c9ced3"/><text x="268" y="410" font-size="17" font-weight="700" fill="#555">A</text>
+<rect x="290" y="388" width="36" height="32" rx="4" fill="#c9ced3"/><text x="308" y="410" font-size="17" font-weight="700" fill="#555">C</text>
+<rect x="330" y="388" width="36" height="32" rx="4" fill="#c9ced3"/><text x="348" y="410" font-size="17" font-weight="700" fill="#555">G</text>
+<rect x="370" y="388" width="36" height="32" rx="4" fill="#c9ced3"/><text x="388" y="410" font-size="17" font-weight="700" fill="#555">T</text>
+<rect x="410" y="388" width="36" height="32" rx="4" fill="#c9ced3"/><text x="428" y="410" font-size="17" font-weight="700" fill="#555">T</text>
+<rect x="450" y="388" width="36" height="32" rx="4" fill="#c9ced3"/><text x="468" y="410" font-size="17" font-weight="700" fill="#555">G</text>
+<rect x="490" y="388" width="36" height="32" rx="4" fill="#c9ced3"/><text x="508" y="410" font-size="17" font-weight="700" fill="#555">C</text>
+<rect x="530" y="388" width="36" height="32" rx="4" fill="#2a9d3f"/><text x="548" y="410" font-size="17" font-weight="700" fill="#fff">A</text>
+<line x1="572" y1="386" x2="572" y2="422" stroke="#c1121f" stroke-width="4"/>
+
+</svg>
