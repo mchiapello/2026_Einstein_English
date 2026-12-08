@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 440" font-family="Lato, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect x="5" y="5" width="430" height="205" rx="14" fill="#eef6ec" stroke="#2f8a3a" stroke-width="2"/>
+<text x="220" y="32" font-size="19" font-weight="700" fill="#2f6b1f">Normal nucleotide (dNTP)</text>
+<circle cx="30" cy="115" r="16" fill="#f0c36d" stroke="#b37400" stroke-width="2"/><text x="30" y="121" font-size="15" font-weight="700" fill="#7a4f00">P</text>
+<line x1="46" y1="115" x2="75" y2="115" stroke="#555" stroke-width="3"/>
+<polygon points="115,85 148,104 136,143 94,143 82,104" fill="#cfe0f2" stroke="#1d5c9c" stroke-width="3"/>
+<text x="115" y="120" font-size="13" fill="#1d5c9c" font-weight="700">sugar</text>
+<line x1="115" y1="85" x2="115" y2="65" stroke="#555" stroke-width="3"/>
+<rect x="90" y="43" width="50" height="22" rx="4" fill="#ddd" stroke="#777"/><text x="115" y="59" font-size="14" fill="#333">base</text>
+<line x1="136" y1="143" x2="152" y2="165" stroke="#555" stroke-width="3"/>
+<text x="96" y="165" font-size="13" fill="#555">3'</text>
+<text x="170" y="177" font-size="21" font-weight="700" fill="#2f8a3a">OH</text>
+<text x="330" y="105" font-size="15" fill="#2f6b1f">the next base</text>
+<text x="330" y="124" font-size="15" fill="#2f6b1f">attaches to OH ✓</text>
+<text x="330" y="150" font-size="14" fill="#555">the copy grows</text>
+<rect x="5" y="225" width="430" height="205" rx="14" fill="#fdecec" stroke="#c1121f" stroke-width="2"/>
+<text x="220" y="252" font-size="19" font-weight="700" fill="#c1121f">Stop nucleotide (ddNTP)</text>
+<circle cx="30" cy="335" r="16" fill="#f0c36d" stroke="#b37400" stroke-width="2"/><text x="30" y="341" font-size="15" font-weight="700" fill="#7a4f00">P</text>
+<line x1="46" y1="335" x2="75" y2="335" stroke="#555" stroke-width="3"/>
+<polygon points="115,305 148,324 136,363 94,363 82,324" fill="#cfe0f2" stroke="#1d5c9c" stroke-width="3"/>
+<text x="115" y="340" font-size="13" fill="#1d5c9c" font-weight="700">sugar</text>
+<line x1="115" y1="305" x2="115" y2="285" stroke="#555" stroke-width="3"/>
+<rect x="90" y="263" width="50" height="22" rx="4" fill="#ddd" stroke="#777"/><text x="115" y="279" font-size="14" fill="#333">base</text>
+<line x1="136" y1="363" x2="152" y2="385" stroke="#555" stroke-width="3"/>
+<text x="96" y="385" font-size="13" fill="#555">3'</text>
+<text x="170" y="397" font-size="21" font-weight="700" fill="#c1121f">H</text>
+<circle cx="158" cy="273" r="11" fill="#d62828"/><text x="190" y="278" font-size="14" fill="#d62828" font-weight="700">dye</text>
+<text x="330" y="325" font-size="15" fill="#c1121f">no OH: nothing</text>
+<text x="330" y="344" font-size="15" fill="#c1121f">can attach ✗</text>
+<text x="330" y="370" font-size="14" fill="#555">the copy STOPS</text>
+</svg>
