@@ -121,7 +121,7 @@ E mRNAs. A: AUG UGC GAA CUU UUG UAG. B: AUG ACA CGC GCG AUU ACC UGA. C: AUG AGU 
 # Today: The DNA Toolbox {background-color="#1d5c9c"}
 
 ::: {.notes}
-Hook: in 2020 the whole world was tested for SARS-CoV-2 with PCR, a technique invented by a surfer-chemist while driving at night. Ask: who has had a PCR test? What do you think the machine was looking for? Return to the question at the end of part 1.
+Time plan: PCR is the main focus (including the PCR Basics handout, about 20 minutes), DNA sequencing is the second focus, recombinant DNA and CRISPR are bonus sections at the end, if time allows. Hook: in 2020 the whole world was tested for SARS-CoV-2 with PCR, a technique invented by a surfer-chemist while driving at night. Ask: who has had a PCR test? What do you think the machine was looking for? Return to the question at the end of part 1.
 :::
 
 ## Why Should We Study DNA?
@@ -149,14 +149,16 @@ Collect ideas on the board. Guide students to the four verbs of today: copy, sor
 
 ## Four Tools for Four Jobs
 
+::: {style="font-size:0.85em"}
 | Job | Tool |
 |---|---|
 | **Copy** a piece of DNA millions of times | **PCR** |
 | **Sort** DNA pieces by size | **Gel electrophoresis** |
 | **Read** the sequence of bases | **DNA sequencing** |
-| **Cut and paste** genes | **Recombinant DNA** and **CRISPR** |
+| **Cut and paste** genes *(bonus)* | **Recombinant DNA**, **CRISPR** |
 
-: {tbl-colwidths="[55,45]"}
+: {tbl-colwidths="[56,44]"}
+:::
 
 ::: {.callout-note}
 Many of these tools were **borrowed from bacteria**. Look for them today!
@@ -280,7 +282,9 @@ Amoeba Sisters, "PCR (Polymerase Chain Reaction)". Before playing: listen for tw
 
 ## Practice: PCR Basics {.smaller}
 
-Take the handout **PCR Basics** (3 pages) and work in pairs.
+Take the handout **PCR Basics** (3 pages) and work in pairs: this is **today's main exercise**.
+
+[⬇ Download the worksheet (PDF, miniPCR bio)](https://minipcr.com/wp-content/uploads/miniPCR_PCRBasicsWorksheet_V1.1.pdf){target="_blank"}
 
 1. **Write your PCR recipe**: ingredients and their roles
 2. **Be the polymerase**: build the new strand
@@ -288,7 +292,7 @@ Take the handout **PCR Basics** (3 pages) and work in pairs.
 4. **Exponential growth**: fill in the table and draw the graph
 
 ::: {.notes}
-Print material/minipcr-pcr-basics-worksheet.pdf (third-party, not on the website). ANSWER KEY. Page 1: recipe = template DNA, primers, Taq polymerase, nucleotides (dNTPs), buffer (with magnesium); roles as in the recipe slide. Be the polymerase: primer binds to CTATG (template bases 4–8); new strand 5'-GATACGCCTGGAGTACGTAATCTCATC-3'. Page 2: the forward primer CTATCGTGACGTATCGGC matches the top strand at bases 15–32 (it binds to the bottom strand); the reverse primer TGCTACGCAATCCGAACG binds to the top strand at bases 267–284 (its reverse complement CGTTCGGATTGCGTAGCA is in the top strand). Product = 284 − 15 + 1 = 270 bp. Page 3: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768 (cycle 15); cycle 20 = 1,048,576; cycle 30 = 1,073,741,824, about one billion copies for each starting molecule. The graph is an exponential curve.
+Print material/minipcr-pcr-basics-worksheet.pdf (third-party, not on the website). The slide links to miniPCR's official download (V1.1, 2025): same exercises on pages 1–3, plus two extra pages (DNA replication vs PCR, glossary) that we skip. ANSWER KEY. Page 1: recipe = template DNA, primers, Taq polymerase, nucleotides (dNTPs), buffer (with magnesium); roles as in the recipe slide. Be the polymerase: primer binds to CTATG (template bases 4–8); new strand 5'-GATACGCCTGGAGTACGTAATCTCATC-3'. Page 2: the forward primer CTATCGTGACGTATCGGC matches the top strand at bases 15–32 (it binds to the bottom strand); the reverse primer TGCTACGCAATCCGAACG binds to the top strand at bases 267–284 (its reverse complement CGTTCGGATTGCGTAGCA is in the top strand). Product = 284 − 15 + 1 = 270 bp. Page 3: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768 (cycle 15); cycle 20 = 1,048,576; cycle 30 = 1,073,741,824, about one billion copies for each starting molecule. The graph is an exponential curve.
 :::
 
 # 2. Gel Electrophoresis: DNA's Race Track {background-color="#1d5c9c"}
@@ -533,7 +537,11 @@ Template: [3'– T C G A G C G T A A C G –5']{.seq}
 WATCH THE KEY: it changes in every challenge, as different machines use different dyes. Students write the read sequence, then the complementary template strand (pairing rules of session 3). Template = complement, written 3' → 5'.
 :::
 
-# 4. Cut and Paste: Recombinant DNA {background-color="#1d5c9c"}
+# Bonus 1: Cut and Paste, Recombinant DNA {background-color="#1d5c9c"}
+
+::: {.notes}
+BONUS SECTION: only if there is time after PCR (main focus) and sequencing (second focus). Do it before Bonus 2 (CRISPR). If short of time, jump to the Recap.
+:::
 
 ## Molecular Scissors and Glue {.smaller}
 
@@ -697,7 +705,11 @@ The bacterium would translate the introns too → the **wrong protein**. Solutio
 This copy is called cDNA (complementary DNA). Reverse transcriptase is the enzyme of HIV that we saw in session 5: another tool borrowed from nature. Today scientists can also simply synthesise the gene chemically.
 :::
 
-# 5. CRISPR: Editing the Code {background-color="#1d5c9c"}
+# Bonus 2: CRISPR, Editing the Code {background-color="#1d5c9c"}
+
+::: {.notes}
+BONUS SECTION: only if there is time after PCR (main focus) and sequencing (second focus). If short of time, jump to the Recap.
+:::
 
 ## Emmanuelle Charpentier and Jennifer Doudna
 
@@ -716,19 +728,41 @@ This copy is called cDNA (complementary DNA). Reverse transcriptase is the enzym
 Charpentier is French, Doudna American. CRISPR is a bacterial immune system: bacteria keep pieces of viral DNA in their genome (the CRISPR "memory") and use Cas9 to cut the virus if it comes back. Bacterium number 4!
 :::
 
-## How CRISPR-Cas9 Works {.smaller}
+## CRISPR (1): The Two Parts {.smaller}
 
-![](img/crispr.svg){width="95%" fig-align="center" fig-alt="The guide RNA inside the Cas9 protein pairs with 20 matching bases of the target DNA. Cas9 cuts both strands. The cell repairs the cut, and the gene is switched off, corrected or replaced."}
+![](img/crispr-parts.svg){.nostretch width="95%" fig-align="center" fig-alt="Cas9, a protein that works as scissors and is always the same, plus a guide RNA of 20 bases that works as a GPS and is written to match our gene, together make the editing tool."}
 
-| Part | Job |
-|---|---|
-| **Guide RNA** | the GPS: finds the matching sequence in the genome |
-| **Cas9** | the scissors: cuts **both** strands of the DNA |
-
-: {tbl-colwidths="[25,75]"}
+::: {.fragment}
+::: {style="border-left:5px solid #e09f1f;background:#fff6e3;padding:10px 16px"}
+**The trick:** to cut a **different** gene, we change only the **guide RNA**.\
+EcoRI always cuts [GAATTC]{.seq}; Cas9 cuts **wherever the guide tells it**.
+:::
+:::
 
 ::: {.notes}
-The guide RNA pairs with the DNA using the same base-pairing rules as always (with U instead of T). Restriction enzymes always cut the same short sequence; with CRISPR we choose the target by changing the guide RNA. That is the revolution: cheap, fast and precise.
+CRISPR comes from bacteria (bacterium number 4!): they keep pieces of viral DNA and use Cas9 with a guide RNA to cut the virus if it attacks again. Charpentier and Doudna turned this immune system into a tool. Two parts only. Cas9 is a protein: it cuts DNA, but it does not know where. The guide RNA is a short RNA, about 20 bases, that scientists design on a computer and order: it matches the gene we want to edit. Comparison with the previous section: a restriction enzyme can only read its own 6 letters; with CRISPR we can choose any 20-letter address in the genome. GPS analogy: you type an address, the car goes there.
+:::
+
+## CRISPR (2): Find and Cut {.smaller}
+
+```{=html}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 375" style="width:100%" font-family="Lato, Helvetica, Arial, sans-serif" text-anchor="middle"><g transform="translate(0,0)"><rect x="0" y="0" width="290" height="270" rx="14" fill="#f6f8fb" stroke="#d5dde6" stroke-width="2"/><line x1="15" y1="190" x2="275" y2="190" stroke="#666" stroke-width="7" stroke-linecap="round"/><line x1="15" y1="224" x2="275" y2="224" stroke="#1d5c9c" stroke-width="7" stroke-linecap="round"/><line x1="25" y1="195" x2="25" y2="219" stroke="#bbb" stroke-width="3"/><line x1="45" y1="195" x2="45" y2="219" stroke="#bbb" stroke-width="3"/><line x1="65" y1="195" x2="65" y2="219" stroke="#bbb" stroke-width="3"/><line x1="85" y1="195" x2="85" y2="219" stroke="#bbb" stroke-width="3"/><line x1="105" y1="195" x2="105" y2="219" stroke="#bbb" stroke-width="3"/><line x1="125" y1="195" x2="125" y2="219" stroke="#bbb" stroke-width="3"/><line x1="145" y1="195" x2="145" y2="219" stroke="#bbb" stroke-width="3"/><line x1="165" y1="195" x2="165" y2="219" stroke="#bbb" stroke-width="3"/><line x1="185" y1="195" x2="185" y2="219" stroke="#bbb" stroke-width="3"/><line x1="205" y1="195" x2="205" y2="219" stroke="#bbb" stroke-width="3"/><line x1="225" y1="195" x2="225" y2="219" stroke="#bbb" stroke-width="3"/><line x1="245" y1="195" x2="245" y2="219" stroke="#bbb" stroke-width="3"/><line x1="265" y1="195" x2="265" y2="219" stroke="#bbb" stroke-width="3"/><ellipse cx="120" cy="110" rx="80" ry="52" fill="#1d5c9c" fill-opacity="0.18" stroke="#1d5c9c" stroke-width="3"/><text x="120" y="84" font-size="20" font-weight="700" fill="#1d5c9c" text-anchor="middle">Cas9</text><path d="M70 125 L140 125 C165 125 155 95 180 95" fill="none" stroke="#e09f1f" stroke-width="7" stroke-linecap="round"/><path d="M215 110 L262 110" stroke="#1d5c9c" stroke-width="5"/><polygon points="262,100 280,110 262,120" fill="#1d5c9c"/><text x="112" y="150" font-size="15" fill="#b37400">guide RNA</text><circle cx="30" cy="300" r="17" fill="#1d5c9c"/><text x="30" y="307" font-size="20" font-weight="700" fill="#fff">1</text><text x="58" y="307" font-size="22" font-weight="700" fill="#222" text-anchor="start">Search</text><text x="145" y="338" font-size="18" fill="#444">Cas9 carries the guide</text><text x="145" y="362" font-size="18" fill="#444">along the DNA</text></g><polygon points="298,125 312,135 298,145" fill="#999"/><g class="fragment" data-fragment-index="1" transform="translate(320,0)"><rect x="0" y="0" width="290" height="270" rx="14" fill="#f6f8fb" stroke="#d5dde6" stroke-width="2"/><ellipse cx="145" cy="120" rx="128" ry="100" fill="#1d5c9c" fill-opacity="0.12" stroke="#1d5c9c" stroke-width="3"/><text x="145" y="45" font-size="20" font-weight="700" fill="#1d5c9c">Cas9</text><path d="M12 222 L36 222 C56 222 46 92 74 92 L216 92 C244 92 234 222 254 222 L278 222" fill="none" stroke="#666" stroke-width="7" stroke-linecap="round"/><line x1="12" y1="256" x2="278" y2="256" stroke="#1d5c9c" stroke-width="7" stroke-linecap="round"/><line x1="20" y1="227" x2="20" y2="251" stroke="#bbb" stroke-width="3"/><line x1="30" y1="227" x2="30" y2="251" stroke="#bbb" stroke-width="3"/><line x1="262" y1="227" x2="262" y2="251" stroke="#bbb" stroke-width="3"/><line x1="272" y1="227" x2="272" y2="251" stroke="#bbb" stroke-width="3"/><text x="89" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">T</text><line x1="89" y1="121" x2="89" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="89" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">A</text><text x="105" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">A</text><line x1="105" y1="121" x2="105" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="105" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">U</text><text x="121" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">C</text><line x1="121" y1="121" x2="121" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="121" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">G</text><text x="137" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">G</text><line x1="137" y1="121" x2="137" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="137" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">C</text><text x="153" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">G</text><line x1="153" y1="121" x2="153" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="153" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">C</text><text x="169" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">C</text><line x1="169" y1="121" x2="169" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="169" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">G</text><text x="185" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">T</text><line x1="185" y1="121" x2="185" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="185" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">A</text><text x="201" y="116" font-size="17" font-family="monospace" font-weight="700" fill="#333">A</text><line x1="201" y1="121" x2="201" y2="133" stroke="#e09f1f" stroke-width="3"/><text x="201" y="150" font-size="17" font-family="monospace" font-weight="700" fill="#b37400">U</text><line x1="80" y1="158" x2="210" y2="158" stroke="#e09f1f" stroke-width="7" stroke-linecap="round"/><text x="145" y="184" font-size="15" fill="#b37400">guide RNA</text><circle cx="30" cy="300" r="17" fill="#1d5c9c"/><text x="30" y="307" font-size="20" font-weight="700" fill="#fff">2</text><text x="58" y="307" font-size="22" font-weight="700" fill="#222" text-anchor="start">Match</text><text x="145" y="338" font-size="18" fill="#444">the guide pairs with</text><text x="145" y="362" font-size="18" fill="#444">its 20 matching bases</text></g><g class="fragment" data-fragment-index="2"><polygon points="618,125 632,135 618,145" fill="#999"/></g><g class="fragment" data-fragment-index="2" transform="translate(640,0)"><rect x="0" y="0" width="290" height="270" rx="14" fill="#f6f8fb" stroke="#d5dde6" stroke-width="2"/><line x1="15" y1="190" x2="128" y2="190" stroke="#666" stroke-width="7" stroke-linecap="round"/><line x1="15" y1="224" x2="128" y2="224" stroke="#1d5c9c" stroke-width="7" stroke-linecap="round"/><line x1="25" y1="195" x2="25" y2="219" stroke="#bbb" stroke-width="3"/><line x1="45" y1="195" x2="45" y2="219" stroke="#bbb" stroke-width="3"/><line x1="65" y1="195" x2="65" y2="219" stroke="#bbb" stroke-width="3"/><line x1="85" y1="195" x2="85" y2="219" stroke="#bbb" stroke-width="3"/><line x1="105" y1="195" x2="105" y2="219" stroke="#bbb" stroke-width="3"/><line x1="162" y1="190" x2="275" y2="190" stroke="#666" stroke-width="7" stroke-linecap="round"/><line x1="162" y1="224" x2="275" y2="224" stroke="#1d5c9c" stroke-width="7" stroke-linecap="round"/><line x1="172" y1="195" x2="172" y2="219" stroke="#bbb" stroke-width="3"/><line x1="192" y1="195" x2="192" y2="219" stroke="#bbb" stroke-width="3"/><line x1="212" y1="195" x2="212" y2="219" stroke="#bbb" stroke-width="3"/><line x1="232" y1="195" x2="232" y2="219" stroke="#bbb" stroke-width="3"/><line x1="252" y1="195" x2="252" y2="219" stroke="#bbb" stroke-width="3"/><line x1="145" y1="160" x2="145" y2="240" stroke="#c1121f" stroke-width="4" stroke-dasharray="6 5"/><text x="145" y="145" font-size="40" fill="#c1121f">✂</text><text x="145" y="75" font-size="20" font-weight="700" fill="#c1121f">both strands cut</text><circle cx="30" cy="300" r="17" fill="#1d5c9c"/><text x="30" y="307" font-size="20" font-weight="700" fill="#fff">3</text><text x="58" y="307" font-size="22" font-weight="700" fill="#222" text-anchor="start">Cut</text><text x="145" y="338" font-size="18" fill="#444">Cas9 cuts the DNA</text><text x="145" y="362" font-size="18" fill="#444">in that exact place</text></g></svg>
+```
+
+::: {.notes}
+Click by click. 1. Search: Cas9 holds the guide RNA and moves along the DNA (in reality it also checks for a short signal next to the target, called PAM: not needed for students). 2. Match: Cas9 opens the double helix; if the bases of the guide RNA pair with the DNA, it stops. Same pairing rules as always, with U instead of T: ask students to check T-A, A-U, C-G, G-C. 20 bases is long enough to be unique among 3 billion. 3. Cut: Cas9 cuts both strands, so the DNA is broken in two. Unlike EcoRI, the cut is blunt (no sticky ends). Now the cell must repair it: next slide.
+:::
+
+## CRISPR (3): The Cell Repairs the Cut {.smaller}
+
+![](img/crispr-repair.svg){.nostretch width="92%" fig-align="center" fig-alt="After the cut, the cell repairs the DNA in one of two ways. A: quick repair glues the ends but often adds or loses a few bases, so the gene is switched off. B: scientists add a piece of correct DNA and the cell copies it into the gap, so the gene is corrected or a new gene is added."}
+
+::: {.fragment style="text-align:center"}
+CRISPR **cuts**; the **cell** does the editing.
+:::
+
+::: {.notes}
+A cut DNA molecule is an emergency for the cell, so it repairs it at once. A: the fast way (end joining) glues the two ends together but is sloppy: a few bases are added or lost. Link to session 5: a missing or extra base shifts the reading frame, all codons after it change, so the protein no longer works: the gene is switched OFF ("knock-out"). Useful to study what a gene does, or to switch off a harmful gene (as Casgevy does: next slide). B: if scientists add a piece of DNA with the right sequence, the cell can use it as a model and copy it into the gap: a mutation is corrected or a new gene is added. Like "find and replace" in a word processor.
 :::
 
 ## CRISPR in Medicine: Sickle-Cell Disease {.smaller}
@@ -760,8 +794,8 @@ Jennifer Doudna, "How CRISPR lets us edit our DNA", TEDGlobal 2015 (about 16 min
 | **PCR** | [copies one piece of DNA millions of times]{.fragment .ans} | [primers, Taq polymerase, 95 · 55 · 72 °C]{.fragment .ans} |
 | **Gel electrophoresis** | [sorts DNA fragments by size]{.fragment .ans} | [agarose, ladder, small = fast]{.fragment .ans} |
 | **Sequencing** | [reads the order of the bases]{.fragment .ans} | [Sanger, sequencing by synthesis]{.fragment .ans} |
-| **Recombinant DNA** | [puts a gene into another organism]{.fragment .ans} | [restriction enzyme, ligase, plasmid]{.fragment .ans} |
-| **CRISPR-Cas9** | [cuts DNA at a chosen place]{.fragment .ans} | [guide RNA, Cas9]{.fragment .ans} |
+| **Recombinant DNA** *(bonus)* | [puts a gene into another organism]{.fragment .ans} | [restriction enzyme, ligase, plasmid]{.fragment .ans} |
+| **CRISPR-Cas9** *(bonus)* | [cuts DNA at a chosen place]{.fragment .ans} | [guide RNA, Cas9]{.fragment .ans} |
 
 : {tbl-colwidths="[22,40,38]"}
 
