@@ -45,17 +45,51 @@ Forward primer: #monob[5'– G A T A C –3'] pairs with #monob[3'– C T A T G 
 #ans[New strand: 5'– GATACGCCTGGAGTACGTAATCTCATC –3'] (27 nt: 5 from the primer + 22 added by Taq). \
 #text(9pt)[The first three template bases (TAG) are not copied: they are on the 5' side of the primer, and the polymerase only extends towards the template's 5' end.]
 
+#pagebreak()
 #section[3. PCR primers]
-#grid(columns: (1fr), row-gutter: 5pt,
-  [*Forward primer* #monob[5'CTATCGTGACGTATCGGC 3'] is identical to the *top strand, bases 15–32* (row 1), so it *binds to the bottom strand* there:],
-  [#pad(left: 1em)[#mono[5' ACCGTAGCTATATG]#hl(mono[CTATCGTGACGTATCGGC])#mono[GCATTAATCGGGATCGAT 3'] \
-   #mono[3' TGGCATCGATATAC]#hl(mono[GATAGCACTGCATAGCCG])#mono[CGTAATTAGCCCTAGCTA 5']]],
-  [*Reverse primer* #monob[5'TGCTACGCAATCCGAACG 3'] — read backwards and complemented it is #monob[CGTTCGGATTGCGTAGCA], found in the *top strand, bases 267–284* (row 6), so it *binds to the top strand* there:],
-  [#pad(left: 1em)[#mono[5' TGCATGTGCTATGCAA]#hl(mono[CGTTCGGATTGCGTAGCA])#mono[GTAATAGCGCCGATTG 3'] \
-   #mono[3' ACGTACACGATACGTT]#hl(mono[GCAAGCCTAACGCATCGT])#mono[CATTATCGCGGCTAAC 5']]],
+Boxes show where each primer binds. #box(width: 1.4em, height: 0.8em, stroke: 1.2pt + green) = the strand the primer *binds to* (its complement); #box(width: 1.4em, height: 0.8em, stroke: (paint: green, thickness: 0.8pt, dash: "dashed")) = the same sequence as the primer, on the other strand. Students who box either one have found the right place.
+#v(0.4em)
+#let seqfont = ("Menlo", "Courier New")
+#let rows = (
+  ("ACCGTAGCTATATGCTATCGTGACGTATCGGCGCATTAATCGGGATCGAT", "TGGCATCGATATACGATAGCACTGCATAGCCGCGTAATTAGCCCTAGCTA"),
+  ("AGCTCGCTAGCAGGAGAGATATCGCTCATAGCTCCGATCGATGCCGCTAA", "TCGAGCGATCGTCCTCTCTATAGCGAGTATCGAGGCTAGCTACGGCGATT"),
+  ("TATAGCTCTCTGCGGATATCGCATATACCAAGGCCCTACGTATGTAGCTA", "ATATCGAGAGACGCCTATAGCGTATATGGTTCCGGGATGCATACATCGAT"),
+  ("TGCGTATATCGGAGAGTCCTGGATATGGAGCTTGACTGCAGAGAGCTCGA", "ACGCATATAGCCTCTCAGGACCTATACCTCGAACTGACGTCTCTCGAGCT"),
+  ("TATGCGCTTAGGCCGTATATGCTTGGGGAAAGCTCTATGTATGCTATGTG", "ATACGCGAATCCGGCATATACGAACCCCTTTCGAGATACATACGATACAC"),
+  ("TGCATGTGCTATGCAACGTTCGGATTGCGTAGCAGTAATAGCGCCGATTG", "ACGTACACGATACGTTGCAAGCCTAACGCATCGTCATTATCGCGGCTAAC"),
 )
-#text(9pt)[Each primer binds to only one strand; the boxes show the binding region on both strands of the double helix.]
-#v(0.2em)
+// (row index, strand "top"/"bot", first base 1-based within row, last base, solid?)
+#let marks = (
+  (0, "top", 15, 32, false), (0, "bot", 15, 32, true),
+  (5, "top", 17, 34, true), (5, "bot", 17, 34, false),
+)
+#let st(x) = text(font: seqfont, size: 9.5pt, tracking: 1.6pt, x)
+#let strand(seq, r, which) = {
+  let m = marks.filter(k => k.at(0) == r and k.at(1) == which)
+  if m.len() == 0 { st(seq) } else {
+    let (_, _, a, b, solid) = m.first()
+    let stroke = if solid { 1.2pt + green } else { (paint: green, thickness: 0.8pt, dash: "dashed") }
+    st(seq.slice(0, a - 1))
+    box(stroke: stroke, outset: (x: 0.5pt, y: 3pt), text(fill: green, weight: "bold", st(seq.slice(a - 1, b))))
+    st(seq.slice(b))
+  }
+}
+#let ticks = range(1, 51).map(i => if calc.rem(i, 5) == 0 { "|" } else { "·" }).join()
+#block(stroke: 0.8pt + blue, inset: (x: 10pt, y: 10pt), width: 100%)[
+  #for (r, pair) in rows.enumerate() [
+    #grid(columns: (1.8em, auto, 1.8em, 1fr), column-gutter: 3pt, row-gutter: 0pt, align: (left, left, left, right + horizon),
+      st[5'], strand(pair.at(0), r, "top"), st[3'], grid.cell(rowspan: 3, text(9.5pt)[#((r + 1) * 50)]),
+      [], text(fill: rgb("#b0b0b0"), st(ticks)), [],
+      st[3'], strand(pair.at(1), r, "bot"), st[5'],
+    )
+    #v(0.55em)
+  ]
+  #align(center)[#st[Forward Primer #h(1em) 5'CTATCGTGACGTATCGGC 3'] \ #st[Reverse Primer #h(1em) 5'TGCTACGCAATCCGAACG 3']]
+]
+#v(0.4em)
+- *Forward primer* (5'CTATCGTGACGTATCGGC 3') has the same sequence as the *top strand, bases 15–32* (row 1), so it *binds to the bottom strand* there and is extended to the right.
+- *Reverse primer* (5'TGCTACGCAATCCGAACG 3'): its reverse complement, 5'CGTTCGGATTGCGTAGCA 3', is the *top strand, bases 267–284* (row 6), so it *binds to the top strand* there and is extended to the left.
+#v(0.3em)
 Expected PCR product: #ans[284 − 15 + 1 = 270 bp] (from the first base of the forward primer to the last base of the reverse primer site).
 
 #pagebreak()
