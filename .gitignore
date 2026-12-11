@@ -46,3 +46,5 @@ EXAM/
 # Exceptions: these two are published on the Quizzes & Material page
 !website/sessions/05-central-dogma/material/protein-synthesis-practice.pdf
 !website/sessions/06-biotech-I/material/minipcr-pcr-basics-worksheet.pdf
+# Our own answer key for the miniPCR worksheet (teacher copy)
+!website/sessions/06-biotech-I/material/minipcr-pcr-basics-worksheet-solutions.pdf
