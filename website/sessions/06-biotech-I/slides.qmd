@@ -230,7 +230,7 @@ Link to session 3: DNA polymerase needs a primer to start, and builds 5' to 3'. 
 
 ::: {.fragment}
 ❌ **Normal polymerase:** **destroyed** by the heat (like a cooked egg) → fresh enzyme after **every** cycle\
-✅ **Taq** (from a hot-spring bacterium): **survives 95 °C** → add it **once**, the machine does 30 cycles alone
+✅ **Taq** (from a hot-spring bacterium): **stable at 95 °C** and **fastest at 72 °C**, which is why extension is done at 72 °C → add it **once**, the machine does 30 cycles alone
 :::
 :::
 
