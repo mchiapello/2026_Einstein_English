@@ -221,12 +221,23 @@ Mullis wrote an autobiography, "Dancing Naked in the Mind Field" (Italian: "Ball
 Link to session 3: DNA polymerase needs a primer to start, and builds 5' to 3'. A normal polymerase would be destroyed at 95 °C; Taq is not. Bacterium number 1 of today!
 :::
 
-## Three Steps, Three Temperatures
+## Three Steps, Three Temperatures {.smaller}
 
-![](img/pcr-cycle.svg){width="95%" fig-align="center" fig-alt="PCR cycle: denaturation at 95 degrees separates the strands; annealing at about 55 degrees lets the primers stick; extension at 72 degrees, Taq polymerase builds the new strands. Repeat 30 times."}
+![](img/pcr-cycle.svg){.nostretch width="72%" fig-align="center" fig-alt="PCR cycle: denaturation at 95 degrees separates the strands; annealing at about 55 degrees lets the primers stick; extension at 72 degrees, Taq polymerase builds the new strands. Repeat 30 times."}
+
+::: {style="border-left:5px solid #c1121f;background:#fdf1f1;padding:6px 16px;font-size:0.9em"}
+**Why Taq?** Every cycle heats the tube to **95 °C**. What happens to a normal polymerase?
+
+::: {.fragment}
+❌ **Normal polymerase:** **destroyed** by the heat (like a cooked egg) → fresh enzyme after **every** cycle\
+✅ **Taq** (from a hot-spring bacterium): **survives 95 °C** → add it **once**, the machine does 30 cycles alone
+:::
+:::
 
 ::: {.notes}
 A machine called a thermal cycler changes the temperature automatically. One cycle takes a few minutes; 30 cycles take about 1–2 hours. Vocabulary: to denature = to separate the strands; to anneal = to stick together; to extend = to make longer.
+
+Why Taq: ask the question before clicking. Enzymes are proteins; at 95 °C a normal protein unfolds and loses its shape (it is also "denatured", like the cooked egg white: same word as the DNA step!), and an enzyme without its shape no longer works. History: in the first PCR experiments (1985) scientists used the polymerase of E. coli and had to open the tube and add fresh enzyme by hand after every heating step: 30 cycles meant hours of pipetting. In 1988 they switched to Taq polymerase, from Thermus aquaticus (Yellowstone hot springs, about 70 °C): it is stable at 95 °C and fastest at 72 °C, which is why extension is done at 72 °C. This made PCR automatic, and the thermal cycler possible. Link to the recipe slide (Taq survives high temperatures) and to the bacteria count of the day.
 :::
 
 ## Doubling Every Cycle
